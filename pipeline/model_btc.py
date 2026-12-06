@@ -115,7 +115,8 @@ def halving_peaks(px: pd.Series) -> list:
     days = [pd.Timestamp(d) for d in HALVINGS]
     for a, b in zip(days, days[1:]):
         seg = px[(px.index >= a) & (px.index < b)]
-        if len(seg) < 30:
+        # 가격 이력(2014-09~)이 반감기 시점을 덮지 못하면(2012 반감기) 건너뛴다.
+        if len(seg) < 30 or (seg.index[0] - a).days > 30:
             continue
         top_t = seg.idxmax()
         out.append(
