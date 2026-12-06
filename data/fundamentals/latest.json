@@ -1,8 +1,8 @@
 {
- "as_of": "2026-12-06",
+ "as_of": "2026-12-07",
  "data": {
   "BTC-USD": {
-   "marketCap": 887568334848,
+   "marketCap": 930931802112,
    "trailingPE": null,
    "forwardPE": null,
    "priceToBook": null,
@@ -21,7 +21,7 @@
    "recommendationKey": null,
    "currentPrice": null,
    "fiftyTwoWeekHigh": 97860.6,
-   "fiftyTwoWeekLow": 41949.035,
+   "fiftyTwoWeekLow": 40863.93,
    "dividendYield": null,
    "enterpriseToEbitda": null,
    "freeCashflow": null,
