@@ -449,6 +449,7 @@ def main(argv=None) -> int:
         "fundamentals",
         "news",
         "analysts",
+        "onchain",
     ]
     if "holdings" in steps:
         try:
@@ -473,6 +474,18 @@ def main(argv=None) -> int:
         n = fetch_news()
         _write_json(DATA / "news_raw" / ("%s.json" % day), n)
         print("news", {k: len(v) for k, v in n["by_key"].items()})
+    from . import profile as _p
+
+    if "onchain" in steps and _p.KIND == "btc":
+        from .onchain import fetch_onchain
+
+        prev = DATA / "fundamentals" / "onchain.json"
+        o = fetch_onchain()
+        if not o.get("indicators") and prev.exists():  # 자료원 전부 장애: 전날 값 유지
+            print("onchain 수집 실패, 이전 값 사용:", o.get("errors"))
+        else:
+            _write_json(prev, o)
+        print("onchain", [r["name"] for r in o.get("indicators", [])], o.get("errors") or "")
     if "analysts" in steps:
         a = fetch_analyst_actions()
         _write_json(DATA / "research" / "analyst_actions.json", {"as_of": day, "data": a})

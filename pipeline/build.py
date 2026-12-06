@@ -600,6 +600,29 @@ def members_with_segment(fv: dict) -> list:
     return mem
 
 
+def _onchain() -> dict | None:
+    p = DATA / "fundamentals" / "onchain.json"
+    if KIND != "btc" or not p.exists():
+        return None
+    try:
+        return json.loads(p.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+
+
+def _with_onchain(view: dict) -> dict:
+    """비트코인: 자동 수집 온체인·채굴·심리·레버리지 지표를 업황 지표 앞에 붙인다(pipeline/onchain.py)."""
+    oc = _onchain()
+    if not oc:
+        return view
+    from .onchain import merge_indicators
+
+    view = dict(view)
+    view["indicators"] = merge_indicators(view.get("indicators") or [], oc)
+    view["onchain_as_of"] = oc.get("as_of")
+    return view
+
+
 def main() -> int:
     today = (dt.datetime.utcnow() + dt.timedelta(hours=9)).date().isoformat()
     close = pd.read_csv(
@@ -663,9 +686,9 @@ def main() -> int:
             "analysis_fresh": a_day == today,
         },
         "names": names,
-        "analysis": {
-            k: v for k, v in (analysis or {}).items() if k not in ("news", "scores")
-        },
+        "analysis": _with_onchain(
+            {k: v for k, v in (analysis or {}).items() if k not in ("news", "scores")}
+        ),
         "scores": (analysis or {}).get("scores", {}),
         "news": news_items,
         "news_raw": raw,

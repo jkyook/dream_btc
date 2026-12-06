@@ -1,0 +1,104 @@
+{
+ "as_of": "2026-12-07",
+ "errors": {},
+ "mvrv": {
+  "date": "2026-12-05",
+  "value": 0.8269551709070944,
+  "d30": 1.4043567489032636,
+  "realized_price": 51798.990118641894,
+  "price": 42835.4427263764
+ },
+ "hashrate": {
+  "date": "2026-12-05",
+  "eh7": 972.6450414906242,
+  "ribbon": 0.9735496698397175,
+  "chg90": 0.037300136117019767
+ },
+ "difficulty": {
+  "next_change": -0.05766082896472991,
+  "prev_change": 0.0761371412391162,
+  "remaining_blocks": 691,
+  "eta": "2026-12-12",
+  "progress": 0.6572420634920636
+ },
+ "puell": {
+  "date": "2026-12-05",
+  "value": 0.5944117518533496,
+  "d30": 0.9703287843684377,
+  "revenue_usd": 21243240.590785835
+ },
+ "futures": {
+  "funding_30d_ann": 0.049668348333333334,
+  "funding_7d_ann": 0.047328507142857135,
+  "oi_usd": 4940337087.056,
+  "oi_chg30": -0.3239469805581301
+ },
+ "fear_greed": {
+  "value": 8,
+  "label": "Extreme Fear",
+  "d7": 11,
+  "d30": 28
+ },
+ "stablecoins": {
+  "date": "2026-12-06",
+  "usd": 278113564095.03,
+  "chg30": -0.04453945119513614,
+  "chg90": -0.07231541537922259
+ },
+ "indicators": [
+  {
+   "name": "MVRV(시장가÷실현가)",
+   "value": "0.83 · 실현가 약 $51,800 (12-05)",
+   "trend": "down",
+   "note": "시장가가 실현가(평균 매입가) 아래 — 과거 바닥권. 2018~ MVRV<1 뒤 12개월 상승 11/11개월(중앙값 +79%), 2.5 초과 땐 40%. 바닥 국면 표본 2번뿐.",
+   "source": "CoinMetrics(자동)",
+   "url": "https://charts.coinmetrics.io/crypto-data/",
+   "auto": true
+  },
+  {
+   "name": "해시레이트·채굴 난이도",
+   "value": "해시 973 EH/s(90일 +4%) · 다음 난이도 -5.8%(12-12)",
+   "trend": "down",
+   "note": "30일 평균 해시가 60일 평균 아래 — 채굴자 항복(채산성 악화로 장비 끄는 중). 가격 예측력은 약해(2018~ 상관 −0.2) 채굴 업황 설명용.",
+   "source": "CoinMetrics·mempool.space(자동)",
+   "url": "https://mempool.space/mining",
+   "auto": true
+  },
+  {
+   "name": "Puell 배수(채굴수입÷1년평균)",
+   "value": "0.59 · 하루 채굴수입 $21백만",
+   "trend": "down",
+   "note": "채굴 수입이 1년 평균보다 크게 낮음 — 과거 바닥권. 2018~ 0.6 미만 9개월 모두 12개월 뒤 상승, 2 초과 땐 5개월 중 1개월. MVRV 와 겹치는 신호.",
+   "source": "blockchain.com(자동)",
+   "url": "https://www.blockchain.com/explorer/charts/miners-revenue",
+   "auto": true
+  },
+  {
+   "name": "선물 펀딩비·미결제약정",
+   "value": "펀딩 연 +4.7%(7일) · OI $49억(30일 -32%)",
+   "trend": "flat",
+   "note": "레버리지 중립. 바이낸스 BTCUSDT 기준(우리 거래 상품). 장기 예측력은 검증 이력이 짧아 상황 설명용.",
+   "source": "바이낸스 공개 API(자동)",
+   "url": "https://www.binance.com/en/futures/funding-history/perpetual/real-time-funding-rate",
+   "auto": true
+  },
+  {
+   "name": "공포·탐욕 지수",
+   "value": "8(극단 공포) · 1주 전 11, 1달 전 28",
+   "trend": "down",
+   "note": "심리 참고용. 2018~ 20 이하 뒤 12개월 상승 56%로 역발상 신호로는 약함.",
+   "source": "alternative.me(자동)",
+   "url": "https://alternative.me/crypto/fear-and-greed-index/",
+   "auto": true
+  },
+  {
+   "name": "스테이블코인 시가총액",
+   "value": "$2781억 · 30일 -4.5%, 90일 -7.2%",
+   "trend": "down",
+   "note": "암호화폐 안 대기 자금(유동성). 늘면 매수 여력. 이후 수익과 관계는 약해 상황 설명용.",
+   "source": "DefiLlama(자동)",
+   "url": "https://defillama.com/stablecoins",
+   "auto": true
+  }
+ ]
+}

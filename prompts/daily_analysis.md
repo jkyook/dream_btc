@@ -9,6 +9,9 @@
 3. `data/research/outlooks.json`(IB·자산운용사 디지털자산 리서치, 온체인 분석가 전망 목록)
 4. `site/data/latest.json` 의 `btc`(가격·사상 최고가 대비·200주선·반감기 위치·나스닥 상관·실질금리), `cycle_heat`, `basket.cycle`, `macro`, `horizons` — 정량 모델 상태
 5. `data/industry_series.json` — 비트코인 가격 전망 시리즈(실적은 자동, 너는 forecast 점만 관리)
+6. `data/fundamentals/onchain.json` — 오늘 자동 수집한 온체인·채굴·심리·레버리지 지표(MVRV·실현가, Puell 배수, 해시레이트·다음 난이도 조정, 바이낸스 펀딩비·미결제약정, 공포·탐욕, 스테이블코인 시가총액). 숫자는 이 파일 값을 그대로 쓴다.
+   - 사이트에 이 6개 항목이 자동으로 표시되므로 `indicators` 에는 **넣지 않는다**(중복은 자동으로 지워진다). 대신 판단(`industry_score`·요인·시나리오)에 반영한다.
+   - 타당성(2018~ 이후 12개월 수익과의 관계): MVRV·Puell 은 가치 평가로 쓸 만하다(MVRV<1 뒤 12개월 상승 11/11개월, 2.5 초과 40%; Puell<0.6 9/9개월). 단 독립 바닥 국면은 2018·2022 두 번뿐이라 단독 근거로 쓰지 말고, 해시리본·공포탐욕·스테이블코인·펀딩은 예측력이 약해 상황 설명으로만 쓴다.
 
 ## 조사 (WebSearch / WebFetch)
 헤드라인만 믿지 말고 최소 8회 이상 검색해 1차 출처(현물 ETF 일별 순유입(Farside·SoSoValue·운용사 공시), 연준 FOMC, 미 재무부·SEC·의회 발표, CME·바이낸스 선물 미결제약정·펀딩, Glassnode·CryptoQuant 온체인, Reuters, Bloomberg, FT, WSJ, CoinDesk, The Block)를 확인한다.
@@ -53,7 +56,7 @@ UTF-8 JSON, 한국어. 스키마:
 ```
 - `scores` 는 `BTC` 하나만. p12·p36 은 달러/BTC 숫자. 위 숫자는 예시일 뿐이니 오늘 가격과 근거로 정한다.
 - `industry_score`, `news`, `impact`: 비트코인 가격 기준 −2(매우 부정) ~ +2(매우 긍정), 0.5 단위.
-- `indicators` 6~10개: 현물 ETF 순유입, 정책금리·유동성, 달러인덱스, 선물 미결제약정·펀딩비, 거래소 잔고·장기보유자 동향, 해시레이트·채굴자 매도, 기업·국가 보유, 나스닥 상관.
+- `indicators` 4~7개(자동 지표 6개 외): 현물 ETF 순유입, 정책금리·유동성, 달러인덱스, 거래소 잔고·장기보유자 동향, 채굴자 매도(해시프라이스), 기업·국가 보유, 나스닥 상관. MVRV·Puell·해시레이트·난이도·펀딩비·미결제약정·공포탐욕·스테이블코인은 자동 지표라 넣지 않는다.
 - `news` 15~30개, 중요도 순. 링크는 실제 확인한 URL 만.
 
 ## 비트코인 전망 갱신 — `data/industry_series.json` (Edit 로 필요한 부분만)
