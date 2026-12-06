@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-06",
+  "headline": "양자 공포 투매로 $44k, 실현가격 하회 — 금리 인상 속 바닥 다지기",
+  "summary": "비트코인은 $44,095로 사상 최고가 대비 −65%, 200주선($68.5k)의 0.64배까지 밀렸고 반감기 후 31.5개월로 과거 약세장 후반부에 해당한다. NSA 양자내성 암호 전환 권고와 AI 암호 해독 루머로 한 달 새 반토막이 났고, 11월 ETF 유출 사상 최대(약 $62억)·연준 12/9 인상 전망·10년물 5%가 수요를 누른다. 시장 실현가격(~$52.5k) 하회와 사상 최대 실현손실은 과거 바닥 구간 신호지만 과거 바닥(−77~−85%, $19~29k)까지는 여지가 남아 있다. 6~12개월은 변동성 큰 바닥 다지기, 3년 관점은 2028년 4월 반감기를 앞둔 회복을 기본으로 본다.",
+  "regime": "약세장 후반 투매(항복) — 바닥 다지기 초입",
+  "industry_score": -1,
+  "indicators": [
+    {"name": "현물 ETF 순유입", "value": "11월 −$62억(월간 최대), 12/4 주간 −$18억", "trend": "down", "note": "12/2 하루 유입 뒤 다시 대규모 유출 — 기관 수요가 매도 주체로 돌아섬", "source": "SoSoValue·Farside(코인텔레그래프·crypto.news 인용)", "url": "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow"},
+    {"name": "정책금리·10년물", "value": "12/9 FOMC 0.25%p 인상 ~90% 반영, 10년물 5.02%", "trend": "down", "note": "긴축 사이클 재개 — 유동성 역풍, 실질금리 약 2.95%", "source": "CME FedWatch(TheStreet·Chase 인용), 야후", "url": "https://www.thestreet.com/fed/fed-december-interest-rate-decision-november-jobs-report"},
+    {"name": "달러인덱스", "value": "104.9(1개월 +3.3%, 1년 +6.5%)", "trend": "up", "note": "달러 강세는 비트코인에 역풍", "source": "야후(모델 macro)", "url": "https://finance.yahoo.com/quote/DX-Y.NYB/"},
+    {"name": "선물 미결제약정·펀딩비", "value": "OI 약 $350억, 펀딩비 중립~소폭 음(−0.001%/8h)", "trend": "down", "note": "30일간 OI 9% 이상 청산(2023 이후 최대 롱 청산) — 레버리지 상당 부분 정리", "source": "CoinGlass, Glassnode(크립토브리핑 인용)", "url": "https://cryptobriefing.com/bitcoin-long-liquidations-highest-since-2023/"},
+    {"name": "실현가격·장기보유자 원가", "value": "실현가격 ~$52.5k 하회, LTH 원가 ~$48k", "trend": "down", "note": "하루 실현손실 약 $40억(사상 최대) — 항복 신호, Glassnode 하단 지표 CVDD $49k·밸런스 $38k", "source": "Glassnode(BigGo·cryptonews 인용)", "url": "https://finance.biggo.com/news/1548a310-789c-4afc-9beb-a2fd988524f1"},
+    {"name": "해시프라이스·채굴자", "value": "해시프라이스 $20~23/PH/일 사상 최저, 해시레이트 −7%", "trend": "down", "note": "12/11 전후 난이도 −5~6% 조정 예상 — 채굴자 항복은 과거 바닥 부근 현상", "source": "Luxor(Phemex·Blockspace 인용)", "url": "https://blockspace.media/short/as-bitcoin-crashes-this-key-bitcoin-mining-metric-just-hit-a-record-low/"},
+    {"name": "기업 보유(Strategy)", "value": "약 85만 BTC, 평균 원가 ~$75.5k 대비 −42%", "trend": "down", "note": "매수 둔화·우선주(STRC) 액면 하회 — mNAV 1 하회 시 매도 가능성 언급이 꼬리위험", "source": "24/7 Wall St.·야후 파이낸스", "url": "https://247wallst.com/investing/2026/11/13/michael-saylors-entire-64-billion-bitcoin-pile-is-underwater-so-what-happens-next/"},
+    {"name": "나스닥 상관(1년)", "value": "0.31, 나스닥100 1개월 −5.4%", "trend": "flat", "note": "AI 투자 붐이 자본을 빨아들이며 위험자산 내에서도 비트코인 소외", "source": "모델 계산(야후)", "url": "https://finance.yahoo.com/quote/%5ENDX/"},
+    {"name": "양자 보안 이슈", "value": "NSA 12/2 양자내성 전환 권고, BIP-360 병합", "trend": "down", "note": "실제 해독 사례는 없음 — 서사 충격이나 구형 지갑(공개키 노출) 이전 논쟁이 장기화될 수 있음", "source": "Bitcoin.com News·Cointelegraph", "url": "https://news.bitcoin.com/security/nsa-urges-immediate-post-quantum-shift-bitcoin-devs-race-secure-network/"}
+  ],
+  "drivers_bull": [
+    "항복 신호 누적: 실현가격(~$52.5k) 하회는 이번 약세장 처음이며 하루 실현손실 약 $40억으로 Glassnode 집계 사상 최대 — 과거 2015·2018·2022 바닥과 같은 패턴",
+    "200주선 대비 0.64배: 이 영역은 과거 바닥 구간에서만 나타났고, 모델의 12개월 상승 확률 62%·36개월 중앙값 약 $79.6k",
+    "레버리지 정리: 30일간 미결제약정 9% 이상 청산, 펀딩비 중립~음 — 추가 강제청산 연료가 줄어듦",
+    "채굴자 항복과 난이도 하향(12/11 전후 −5~6% 예상)은 과거 매도 압력 소진 신호",
+    "양자 위협은 아직 실증 사례 없음(오픈AI·앤트로픽·바이낸스 '즉각적 위협 아님'), 개발자들은 BIP-360 등 이전 경로를 진행 중 — 서사 진정 시 반등 여지"
+  ],
+  "drivers_bear": [
+    "연준 긴축 재개: 12/9 0.25%p 인상(~90% 반영)·2027년 추가 인상 논의, 10년물 5% 상회, 달러인덱스 105 — 유동성 역풍이 이어짐",
+    "ETF 수요 역전: 11월 −$62억(월간 최대)·12월 첫 주 −$18억, 평균 ETF 매수자 손실 구간 진입으로 손절 매도 연쇄 위험",
+    "과거 약세장 바닥은 고점 대비 −77~−85%($19k~$29k)로 현재 −65%보다 깊다; Glassnode 밸런스 가격 $38k",
+    "Strategy 평균 원가 ~$75.5k로 크게 손실, 우선주 액면 하회·mNAV 하락 시 매도 가능성 거론 — 최대 보유자 리스크",
+    "양자·AI 보안 서사: 스탠다드차타드가 전 구간 목표를 절반으로 낮춤, 구형 지갑 처리(동결·이전) 논쟁이 장기 불확실성으로 남을 수 있음"
+  ],
+  "watch": [
+    "12/9 FOMC 금리 결정과 점도표(2027년 인상 경로)",
+    "12/10 미국 11월 CPI, 12/11 정부 예산 시한",
+    "12/11 전후 비트코인 난이도 조정 폭과 해시레이트 회복 여부",
+    "현물 ETF 일별 흐름 — 연속 유입 전환 여부(SoSoValue·Farside)",
+    "Strategy 주간 8-K(매수·매도 여부)와 mNAV 1배 유지 여부, 2027년 1월 말 비트코인 개발자 양자내성 제안"
+  ],
+  "scores": {
+    "BTC": {
+      "name_ko": "비트코인",
+      "news": -1,
+      "comment": "양자 공포 투매와 연준 인상, 기록적 ETF 유출이 겹쳐 단기 수요는 여전히 약하다. 다만 실현가격 하회·사상 최대 실현손실·채굴자 항복·레버리지 정리는 과거 바닥 국면의 전형적 신호라서, 12개월은 추가 하락 꼬리를 남긴 채 바닥 다지기를 기본으로 보고 36개월은 2028년 반감기 전후 회복에 무게를 둔다.",
+      "scenarios": {
+        "bull": {"p": 0.2, "p12": 85000, "p36": 160000, "why": "양자 우려 진정·연준 인상 종료 신호·ETF 재유입으로 200주선($68k) 회복, 2028 반감기 전후 신고가"},
+        "base": {"p": 0.5, "p12": 52000, "p36": 80000, "why": "긴축 정점 확인까지 $35~60k 박스권 바닥 다지기, 이후 완만한 회복"},
+        "bear": {"p": 0.3, "p12": 25000, "p36": 30000, "why": "연준 추가 인상·ETF 지속 유출·Strategy 매도 또는 양자 이전 논쟁 장기화로 과거 약세장 낙폭(−80%) 재현"}
+      }
+    }
+  },
+  "experts": {
+    "summary": "IB 목표치는 일제히 하향 중이다: 스탠다드차타드는 12/4 양자·AI 위험을 이유로 2026년 말 $60k·2027년 $100k·2030년 $250k로 절반 삭감했고, 씨티도 11월 12개월 목표를 $99.5k로 낮췄다. 갤럭시는 '약세장 종료' 판단을 철회했고 CryptoQuant는 약세 국면 복귀를 선언한 반면, K33·Glassnode는 극단적 과매도와 '딥 밸류'를 들어 장기 매수 구간으로 본다. 번스타인($150k, 2027 중반)·비트와이즈(2036년 $1.6M) 등 장기 낙관론은 유지되지만 현재 가격과 괴리가 크다. 우리는 공개 목표치보다 보수적으로, 12개월 기본 시나리오를 $52k로 두고 과거 사이클 수준의 하락 꼬리(30%)를 더 크게 본다."
+  },
+  "news": [
+    {"date": "2026-12-05", "company": "BTC", "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears", "source": "CNBC", "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html", "summary": "비트코인이 토요일 장중 $40,907(코인메트릭스)까지 밀려 한 달 새 반토막. AI·양자 암호 해독 공포가 투매를 촉발했다.", "impact": -1.5},
+    {"date": "2026-12-05", "company": "BTC", "title": "Bitcoin Rebounds to $44,600 After 25% Weekly Slide on Quantum Fears; OpenAI, Anthropic Say Threat Isn't Immediate", "source": "Bloomingbit(CoinDesk 인용)", "url": "https://en.bloomingbit.io/feed/news/126014", "summary": "오픈AI·앤트로픽이 위협이 즉각적이지 않다고 밝히자 $41.4k 저점에서 $44.6k로 반등. 주간 낙폭은 약 25%.", "impact": 0.5},
+    {"date": "2026-12-04", "company": "INDUSTRY", "title": "Bitcoin ETFs lose $1.8B as BlackRock's rebound lasts one day", "source": "crypto.news", "url": "https://crypto.news/bitcoin-etf-outflows-december-4-2026/", "summary": "12/4 하루 −$5.36억(IBIT −$5.28억), 주간 −$18억. 하루 유입 뒤 다시 대규모 유출로 기관 수요 이탈이 지속된다.", "impact": -1.5},
+    {"date": "2026-12-04", "company": "INDUSTRY", "title": "Bitcoin ETFs shed $716 million as volume spikes amid 'largest capitulation day ever'", "source": "The Block", "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147", "summary": "12/3 ETF −$7.16억과 거래량 급증, '사상 최대 항복일' 평가. 항복은 바닥 형성의 필요조건이지만 충분조건은 아니다.", "impact": -1},
+    {"date": "2026-12-01", "company": "INDUSTRY", "title": "BTC ETF November worst month: $6.2 billion outflow", "source": "Cointelegraph", "url": "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow", "summary": "11월 현물 ETF 순유출 약 $62억으로 6월 기록($45억)을 37% 웃돈 사상 최대. 비트코인 11월 −23%.", "impact": -1.5},
+    {"date": "2026-12-04", "company": "BTC", "title": "Standard Chartered Cuts Bitcoin Forecast To $60,000", "source": "Bitcoin Magazine", "url": "https://bitcoinmagazine.com/news/standard-chartered-bitcoin-forecast-60000", "summary": "스탠다드차타드가 2026년 말 $60k·2027년 $100k·2030년 $250k로 전 구간 목표를 절반 하향. 양자 위험을 공식 가격 요인으로 반영한 첫 대형 IB.", "impact": -1},
+    {"date": "2026-12-03", "company": "INDUSTRY", "title": "NSA Urges 'Immediate' Post-Quantum Shift as Bitcoin Devs Race to Secure Network", "source": "Bitcoin.com News", "url": "https://news.bitcoin.com/security/nsa-urges-immediate-post-quantum-shift-bitcoin-devs-race-secure-network/", "summary": "NSA가 12/2 양자내성 암호(CNSA 2.0) 즉시 전환을 권고, 비트코인 개발자들의 이전 작업이 가속. 서사 충격의 직접 계기.", "impact": -1},
+    {"date": "2026-12-04", "company": "BTC", "title": "Bitcoin Plunges Below Realized Price for First Time in 3 Years; Next Threshold Is $49,000", "source": "BigGo Finance", "url": "https://finance.biggo.com/news/1548a310-789c-4afc-9beb-a2fd988524f1", "summary": "실현가격(~$52.5k) 하회는 3년 만. Glassnode는 CVDD $49k·밸런스 가격 $38k를 하단 후보로, 장기 투자자에겐 '딥 밸류'로 평가.", "impact": 0},
+    {"date": "2026-12-05", "company": "BTC", "title": "Bitcoin Plunges Below $42,000: How Far Below Its Realized Price Has Bitcoin Fallen in Past Crashes?", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-plunges-below-42-000-175720896.html", "summary": "과거 약세장에서는 실현가격 아래로 추가 하락한 뒤 바닥을 만들었다는 비교. 하단 여지를 시사한다.", "impact": -0.5},
+    {"date": "2026-12-05", "company": "BTC", "title": "Bitcoin keeps crashing after OpenAI denies Martin Shkreli's quantum rumor", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html", "summary": "오픈AI가 양자 관련 루머를 부인했음에도 $42k 아래로 추가 하락. 펀더멘털보다 서사·포지션 주도 매도임을 보여준다.", "impact": -0.5},
+    {"date": "2026-12-04", "company": "INDUSTRY", "title": "Bitcoin long liquidations hit highest level since 2023, Glassnode says", "source": "Crypto Briefing", "url": "https://cryptobriefing.com/bitcoin-long-liquidations-highest-since-2023/", "summary": "30일간 선물 OI의 9% 이상이 청산돼 2023년 이후 최대 롱 플러시. 레버리지 정리는 중기 바닥 조건 중 하나.", "impact": 0.5},
+    {"date": "2026-12-04", "company": "INDUSTRY", "title": "Crypto crash breaks a 2022 record as 21 top-100 tokens hit all-time lows", "source": "Crypto Briefing", "url": "https://cryptobriefing.com/crypto-crash-21-tokens-all-time-lows", "summary": "상위 100개 중 21개 토큰이 사상 최저가 — 2022년 기록 경신. 시장 전반의 항복 강도가 높다.", "impact": -0.5},
+    {"date": "2026-12-04", "company": "INDUSTRY", "title": "Bitcoin Hashprice Hits Record Low $23.08: Miner Margins Collapse", "source": "Phemex(Luxor 데이터)", "url": "https://phemex.com/news/article/bitcoin-hashprice-crashes-to-record-low-as-miners-face-worst-margins-in-history-105573", "summary": "해시프라이스 사상 최저, 해시레이트 약 −7%, 다음 난이도 약 −5% 예상. 채굴자 매도 압력과 항복이 동시에 진행.", "impact": -0.5},
+    {"date": "2026-12-04", "company": "INDUSTRY", "title": "As bitcoin crashes, this key bitcoin mining metric just hit a record low", "source": "Blockspace", "url": "https://blockspace.media/short/as-bitcoin-crashes-this-key-bitcoin-mining-metric-just-hit-a-record-low/", "summary": "해시프라이스 $22/PH/일 사상 최저, 난이도 −6.25% 조정 예상. 과거 채굴자 항복은 바닥 부근에서 나타났다.", "impact": 0},
+    {"date": "2026-12-05", "company": "INDUSTRY", "title": "Fed December rate decision hinges on November jobs report", "source": "TheStreet", "url": "https://www.thestreet.com/fed/fed-december-interest-rate-decision-november-jobs-report", "summary": "12/8~9 FOMC에서 0.25%p 인상(4.00~4.25%)이 기본, 0.5%p 가능성도 일부 반영. 긴축이 유동성 역풍을 강화.", "impact": -1},
+    {"date": "2026-12-04", "company": "INDUSTRY", "title": "Will the Fed 'Shock People' With a 50-Basis-Point Hike at Its December 2026 Meeting?", "source": "Chase", "url": "https://www.chase.com/personal/investments/learning-and-insights/article/will-the-federal-reserve-hike-rates-at-december-2026-fomc-meeting", "summary": "월러 이사가 추가 긴축 신호 없이는 0.5%p 인상을 주장. 점도표상 2027년 인상 경로가 핵심 변수.", "impact": -0.5},
+    {"date": "2026-11-13", "company": "BTC", "title": "Michael Saylor's Entire $64 Billion Bitcoin Pile Is Underwater, So What Happens Next?", "source": "24/7 Wall St.", "url": "https://247wallst.com/investing/2026/11/13/michael-saylors-entire-64-billion-bitcoin-pile-is-underwater-so-what-happens-next/", "summary": "Strategy 평균 원가 약 $75.5k로 보유분 전체가 손실. 현재 $44k에선 손실이 더 커져 매수 여력 축소와 매도 가능성이 꼬리위험.", "impact": -1},
+    {"date": "2026-12-03", "company": "INDUSTRY", "title": "Strategy's Bitcoin bet sinks $12 billion underwater as STRC traders brace for more pain", "source": "CryptoSlate", "url": "https://cryptoslate.com/strategys-bitcoin-bet-sinks-12-billion-underwater-as-strc-traders-brace-for-more-pain/", "summary": "우선주 STRC 액면 하회로 자금조달 비용 상승. 최대 기업 매수자의 매수 엔진이 사실상 멈춘 상태.", "impact": -0.5},
+    {"date": "2026-12-04", "company": "INDUSTRY", "title": "Bitcoin Price Today Crashes Toward $43,000 as Quantum Encryption Fears, Liquidations and Fed Worries Collide", "source": "IBTimes", "url": "https://www.ibtimes.com.au/bitcoin-plunges-quantum-encryption-fears-selloff-1879828", "summary": "양자 공포·청산·연준 우려가 동시에 작용. 단일 악재가 아닌 복합 충격이라 회복에 시간이 걸릴 수 있다.", "impact": -1},
+    {"date": "2026-12-05", "company": "INDUSTRY", "title": "Bitcoin's quantum upgrade path: what BIP-360 changes and what it does not", "source": "Cointelegraph", "url": "https://cointelegraph.com/features/bitcoin-s-quantum-upgrade-path-what-bip-360-changes-and-what-it-does-not", "summary": "BIP-360은 테이프루트 키경로 노출을 줄이는 첫 단계일 뿐 양자내성 서명 자체는 아니다. 완전한 이전은 다년 과제.", "impact": -0.5},
+    {"date": "2026-11-25", "company": "BTC", "title": "Galaxy Digital withdraws call that bitcoin bear market ended", "source": "Digital Today", "url": "https://www.digitaltoday.co.kr/en/view/131264/galaxy-digital-withdraws-call-that-bitcoin-bear-market-ended-warns-of-further-falls-if-june-low-breaks", "summary": "갤럭시가 '약세장 종료' 판단을 철회, $58.5k 이탈 시 신저점을 경고 — 이후 실제로 이탈했다.", "impact": -0.5},
+    {"date": "2026-09-15", "company": "INDUSTRY", "title": "Senate cloture vote on Clarity Act fails, dealing regulatory blow to crypto industry", "source": "CNBC", "url": "https://www.cnbc.com/2026/09/15/senate-cloture-vote-on-clarity-act-fails-dealing-regulatory-setback-to-crypto-industry.html", "summary": "시장구조법(CLARITY) 상원 표결 무산으로 2027년 전 통과가 어렵다는 평가. 규제 호재가 당분간 없다.", "impact": -0.5},
+    {"date": "2026-08-26", "company": "BTC", "title": "Bernstein sees bitcoin reaching $150,000 by mid-2027 amid 'debasement trade'", "source": "The Block", "url": "https://theblock.co/news/markets/2026-08-26-bernstein-sees-bitcoin-reaching-150000-by-mid-2027-amid-debasement-trade-but-cuts-strategy-target-to-350-412778", "summary": "번스타인 기본 시나리오 2027년 중반 $150k·2029년 $300k. 현재 가격과 괴리가 커 하향 여부를 지켜봐야 한다.", "impact": 0}
+  ]
+}
