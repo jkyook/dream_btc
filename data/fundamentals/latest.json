@@ -1,0 +1,36 @@
+{
+ "as_of": "2026-12-06",
+ "data": {
+  "BTC-USD": {
+   "marketCap": 870260801536,
+   "trailingPE": null,
+   "forwardPE": null,
+   "priceToBook": null,
+   "bookValue": null,
+   "profitMargins": null,
+   "operatingMargins": null,
+   "grossMargins": null,
+   "revenueGrowth": null,
+   "earningsGrowth": null,
+   "returnOnEquity": null,
+   "debtToEquity": null,
+   "targetMeanPrice": null,
+   "targetHighPrice": null,
+   "targetLowPrice": null,
+   "numberOfAnalystOpinions": null,
+   "recommendationKey": null,
+   "currentPrice": null,
+   "fiftyTwoWeekHigh": 97860.6,
+   "fiftyTwoWeekLow": 41949.035,
+   "dividendYield": null,
+   "enterpriseToEbitda": null,
+   "freeCashflow": null,
+   "totalRevenue": null,
+   "currency": "USD",
+   "industry": null,
+   "sector": null,
+   "longName": "Bitcoin USD",
+   "shortName": "Bitcoin USD"
+  }
+ }
+}

@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ETF 장기 전망</title>
+<meta name="description" content="구성종목 분석 기반 6개월~5년 ETF 가격 전망">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%234f46e5'/><rect x='7' y='9' width='18' height='14' rx='2' fill='none' stroke='white' stroke-width='2'/><path d='M11 9V5M16 9V5M21 9V5M11 27v-4M16 27v-4M21 27v-4' stroke='white' stroke-width='2'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo" data-ui="logo">▦</span> <span data-ui="slug">dream</span> <span class="sub" data-ui="brand_sub">ETF 장기 전망</span></div>
+  <div class="top-right">
+    <span id="upd" class="muted"></span>
+    <span id="fresh" class="badge"></span>
+    <button id="theme" class="btn-ghost" aria-label="테마 전환">◐</button>
+  </div>
+</header>
+
+<main>
+  <!-- 결론 -->
+  <section class="hero">
+    <div class="hero-text">
+      <div class="eyebrow"><span id="etfname"></span> · <span id="etftk"></span></div>
+      <h1 id="headline">데이터 불러오는 중…</h1>
+      <p id="summary" class="lead" title="눌러서 펼치기"></p>
+      <button class="more" id="moreBtn">전체 보기 ▾</button>
+    </div>
+    <div class="kpis" id="kpis"></div>
+  </section>
+
+  <!-- 메인 차트 -->
+  <section class="card">
+    <div class="card-head">
+      <h2>장기 가격 경로와 5년 전망</h2>
+      <div class="seg" id="rangeSeg">
+        <button data-y="all">2014~</button><button data-y="20" class="on">20년</button><button data-y="10">10년</button><button data-y="3">3년</button>
+      </div>
+    </div>
+    <p class="note" data-ui="main_note"></p>
+    <div class="chart-box tall"><canvas id="mainChart"></canvas></div>
+    <div class="legend-row" id="trackNote"></div>
+  </section>
+
+  <!-- 구간별 전망 -->
+  <section class="card">
+    <div class="card-head"><h2>기간별 전망</h2><span class="muted" id="pxnow"></span></div>
+    <div class="table-wrap"><table class="tbl" id="horizonTbl"></table></div>
+    <p class="note" id="horizonNote"></p>
+  </section>
+
+  <!-- 업황: 제품 가격 -->
+  <section class="card">
+    <div class="card-head">
+      <h2 data-ui="industry_title">오늘의 업황 판단</h2>
+      <div class="head-right"><span id="regime" class="pill"></span>
+        <div class="seg" id="ppGrp"></div>
+        <div class="seg" id="ppSeg"><button data-r="all" class="on">전체</button><button data-r="6">최근 6년</button></div>
+      </div>
+    </div>
+    <p class="note" id="ppNote" data-ui="industry_note"></p>
+    <div class="chart-box pp"><canvas id="ppChart"></canvas></div>
+    <div class="pp-sum" id="ppSum"></div>
+    <h3>핵심 지표</h3>
+    <div class="ind-grid" id="indicators"></div>
+  </section>
+
+  <div class="grid2">
+    <!-- 상승·하락 요인 -->
+    <section class="card">
+      <div class="card-head"><h2>상승 · 하락 요인</h2><span class="muted" id="scoreNote"></span></div>
+      <div class="balance" id="balance"></div>
+      <div class="drivers">
+        <div class="drv up-box"><div class="drv-h"><span class="drv-ic">▲</span>상승 요인</div><ol id="bull"></ol></div>
+        <div class="drv down-box"><div class="drv-h"><span class="drv-ic">▼</span>하락 요인</div><ol id="bear"></ol></div>
+      </div>
+      <div class="watch-box"><div class="drv-h">다음에 확인할 것</div><ul id="watch" class="watch"></ul></div>
+    </section>
+
+    <!-- 사이클 -->
+    <section class="card">
+      <div class="card-head"><h2 data-ui="cycle_title">사이클 위치</h2><span class="pill" id="phasePill"></span></div>
+      <div class="cycle-gauge" id="cycleGauge"></div>
+      <div class="chart-box"><canvas id="cycleChart"></canvas></div>
+      <p class="note" data-ui="cycle_note"></p>
+      <h3>사이클 과열 점검</h3>
+      <ul id="heat" class="flags"></ul>
+    </section>
+  </div>
+
+  <!-- 증권사·전문가 -->
+  <section class="card">
+    <div class="card-head">
+      <h2>증권사 리포트 · 전문가 전망</h2>
+      <span class="muted" id="rsUpd"></span>
+    </div>
+    <p class="lead" id="rsSummary"></p>
+    <div class="grid2 inner rs-top">
+      <div>
+        <h3>최근 45일 시각 분포</h3>
+        <div class="stance-bar" id="stanceBar"></div>
+        <div class="stance-types" id="stanceTypes"></div>
+      </div>
+      <div>
+        <h3 data-ui="an_title">미국 상장 종목 애널리스트 동향 (90일)</h3>
+        <div class="an-grid" id="anGrid"></div>
+      </div>
+    </div>
+    <div class="card-head" style="margin-top:16px"><h3 style="margin:0">기관별 목표주가</h3><div class="seg" id="tbSeg"></div></div>
+    <p class="note" id="tbNote"></p>
+    <div class="chart-box" id="tbBox"><canvas id="tbChart"></canvas></div>
+    <div class="card-head" style="margin-top:14px"><h3 style="margin:0">리포트·전망 목록</h3><div class="seg" id="rsSeg"></div></div>
+    <div id="rsList" class="rs-list"></div>
+    <p class="note" data-ui="research_note"></p>
+  </section>
+
+  <!-- 구성종목 -->
+  <section class="card">
+    <div class="card-head"><h2 data-ui="cons_title">구성종목별 분석</h2><span class="muted" id="holdAsOf"></span></div>
+    <div class="table-wrap"><table class="tbl cons" id="consTbl"></table></div>
+    <p class="note" data-ui="cons_note"></p>
+  </section>
+
+  <div class="grid2">
+    <section class="card">
+      <div class="card-head"><h2>12개월 기대수익 기여도</h2></div>
+      <div class="chart-box"><canvas id="contribChart"></canvas></div>
+    </section>
+    <section class="card">
+      <div class="card-head"><h2>역사적 유사 국면</h2></div>
+      <p class="note" id="analogNote"></p>
+      <div class="table-wrap"><table class="tbl" id="analogTbl"></table></div>
+      <h3>상대강도</h3>
+      <div class="rs" id="rs"></div>
+    </section>
+  </div>
+
+  <!-- 매크로 -->
+  <section class="card">
+    <div class="card-head"><h2>매크로·시장 지표</h2></div>
+    <div class="macro" id="macro"></div>
+    <p class="note" data-ui="macro_note"></p>
+  </section>
+
+  <!-- 뉴스 -->
+  <section class="card">
+    <div class="card-head"><h2>산업·기업 뉴스</h2>
+      <div class="seg" id="newsSeg"><button data-k="all" class="on">전체</button></div>
+    </div>
+    <div id="news" class="news"></div>
+  </section>
+
+  <!-- 예측 성적표 -->
+  <section class="card">
+    <div class="card-head">
+      <h2>예측 성적표</h2>
+      <div class="seg" id="trSeg"><button data-m="1" class="on">1개월</button><button data-m="3">3개월</button><button data-m="6">6개월</button><button data-m="12">1년</button></div>
+    </div>
+    <p class="note" id="trNote"></p>
+    <div class="kpis tr-kpis" id="trKpis"></div>
+    <div class="chart-box"><canvas id="trChart"></canvas></div>
+    <p class="note">음영 = 그 시점에 낸 예측 범위(진한 25~75%, 연한 10~90%), 점선 = 예측 중앙값, 실선 = 실제 ETF 가격. x축은 예측 대상일.</p>
+    <div class="table-wrap"><table class="tbl" id="trTbl"></table></div>
+    <p class="note">잘 맞는 예측이라면 80% 구간에 실제가가 약 80%, 50% 구간에 약 50% 들어가야 합니다(너무 높으면 범위가 과하게 넓고, 낮으면 과신). 매일 스냅샷은 <code>data/snapshots/</code> 에 원본 그대로 보관됩니다.</p>
+    <div id="trExtra"></div>
+    <div class="bt">
+      <div class="card-head" style="margin-top:18px"><h3 style="margin:0">과거 모의 성적 (정량 모델 워크포워드)</h3>
+        <div class="head-right"><div class="seg" id="btView"><button data-v="origin" class="on">예측 시점 기준</button><button data-v="target">목표일 기준</button></div>
+        <div class="seg" id="btUnit"><button data-u="price" class="on">가격</button><button data-u="ret">수익률</button></div>
+        <div class="seg" id="btSeg"><button data-m="3">3개월</button><button data-m="6" class="on">6개월</button><button data-m="12">1년</button><button data-m="36">3년</button><button data-m="60">5년</button></div></div></div>
+      <p class="note" id="btNote"></p>
+      <p class="note" id="btViewNote"></p>
+      <div class="chart-box"><canvas id="btChart"></canvas></div>
+      <div class="table-wrap"><table class="tbl" id="btTbl"></table></div>
+    </div>
+  </section>
+
+  <!-- 모델 -->
+  <section class="card">
+    <div class="card-head"><h2>모델 구성과 검증</h2></div>
+    <div class="grid2 inner">
+      <div>
+        <div class="table-wrap"><table class="tbl" id="ensTbl"></table></div>
+        <p class="note">가중치는 워크포워드(연 1회 재학습, 미래정보 차단) 표본외 IC로 자동 결정. IC ≤ 0 인 신호는 0 가중.</p>
+      </div>
+      <div>
+        <div class="chart-box short"><canvas id="logChart"></canvas></div>
+        <p class="note">일별 전망 기록(12개월·5년 중앙값). 전망이 매일 어떻게 바뀌었는지 추적합니다.</p>
+      </div>
+    </div>
+    <details class="method">
+      <summary>방법론 자세히</summary>
+      <ol>
+        <li><b>데이터</b> — 야후 파이낸스 BTC-USD 일별 종가(2014-09~), 실질금리·기대인플레는 FRED. 뉴스는 Google News RSS + 클로드 웹 검색.</li>
+        <li><b>재구성 바스켓</b> — 현재 비중을 과거에 적용(상장 전 종목은 제외 후 재정규화)한 월간 지수. 실제 ETF 와의 주간 수익률 상관으로 추적 정확도를 확인. 현재 편입 종목은 과거의 '살아남은 승자'라 바스켓의 과거 수익은 실제보다 높게 나옵니다(생존편향).</li>
+        <li><b>정량 앙상블</b> — ① 사전값: 장기 이력 종목들의 평균 로그수익과 연 8% 의 50:50 ② 추세회귀: 5년 평균 괴리·12개월 모멘텀 ③ kNN 유사국면: 괴리·모멘텀·36개월 낙폭이 비슷했던 과거 80개 시점의 이후 수익. ②③은 50% 축소 후 워크포워드 표본외 IC 로 가중(IC ≤ 0 이면 0).</li>
+        <li><b>펀더멘털 시나리오</b> — 매일 클로드가 업황·실적·가이던스 뉴스를 읽고 비중 상위 종목별 강세/기본/약세 시나리오(확률, 12·36개월 USD 수익)를 갱신. 6~12개월 50%, 2년 40%, 3년 30%, 5년 20% 가중.</li>
+        <span data-ui="method_extra"></span>
+        <li><b>뉴스 흐름</b> — 종목·업황 점수(−2~+2)를 12개월 이내에 점수당 연 3% 반영.</li>
+        <li><b>분포</b> — 재구성 바스켓 최근 30년 월간수익의 12개월 블록 부트스트랩 4,000 경로(군집 변동성 보존)에 기대 경로를 더함. <span data-ui="fan_note"></span></li>
+      </ol>
+      <p class="warn" data-ui="warn"></p>
+    </details>
+  </section>
+</main>
+
+<div id="drawer" class="drawer" hidden>
+  <div class="drawer-body">
+    <button class="btn-ghost close" id="drawerClose" aria-label="닫기">✕</button>
+    <div id="drawerContent"></div>
+  </div>
+</div>
+
+<footer class="foot muted" data-ui="foot"></footer>
+<script src="vendor/chart.umd.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
