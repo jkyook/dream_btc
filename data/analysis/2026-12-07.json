@@ -1,39 +1,36 @@
 {
  "date": "2026-12-07",
- "headline": "$40.8k 투매 뒤 $46k 반등 — 12/9 연준 인상 앞 바닥 시험",
- "summary": "비트코인은 $40.8k(12/5) 저점 뒤 $46.3k로 반등했지만 여전히 사상 최고가 대비 −63%, 200주선($68.5k)의 0.68배이며 반감기 후 31.5개월로 과거 약세장 후반부다. 정부의 'AI 암호 해독은 즉각적 위협 아님' 평가로 양자 공포는 누그러졌으나, ETF는 지난주 −$18억 유출에 연준은 12/9 인상(96.6% 반영)을 앞두고 있다. 6~12개월은 $35~60k 바닥 다지기, 3년은 2028년 반감기 전후 회복을 기본으로 본다.",
+ "headline": "$46.6k 반등에도 MVRV 0.83·공포 6 — 12/9 연준 인상 앞 바닥 시험",
+ "summary": "비트코인은 $40.8k(12/5) 저점 뒤 $46.6k로 반등했지만 사상 최고가 대비 −63%, 200주선($68.5k)의 0.68배, 반감기 후 31.6개월로 과거 약세장 후반부다. MVRV 0.83(실현가 $51.8k 하회)·Puell 0.59·공포탐욕 6은 과거 바닥권 신호이고 미결제약정은 30일 −30%로 레버리지가 정리됐다. 반면 ETF는 11월 −$62억·12월 첫 주 −$18억 유출, 연준은 12/9 인상이 유력하다. 12개월은 $35~60k 바닥 다지기, 3년은 2028 반감기 전후 회복이 기본이다.",
  "regime": "약세장 후반 투매 뒤 기술적 반등 — 바닥 다지기",
  "industry_score": -1,
  "indicators": [
   {"name": "현물 ETF 순유입", "value": "11월 −$62억, 11/30~12/4 주간 −$18억", "trend": "down", "note": "IBIT가 주간 유출의 86% — 12/3 −$7.2억·12/4 −$5.4억, 기관이 여전히 매도 측", "source": "Farside·SoSoValue(crypto.news 인용)", "url": "https://crypto.news/bitcoin-etf-outflows-december-4-2026/"},
   {"name": "정책금리·10년물", "value": "12/9 0.25%p 인상 96.6% 반영, 10년물 5.02%", "trend": "down", "note": "10월 PCE 3.8%로 고용 감소에도 긴축 지속 — 실질금리 약 2.95%", "source": "CME 금리선물(NBC 인용), 야후", "url": "https://www.nbcnews.com/business/markets/trump-demands-giant-fed-interest-rate-cut-expected-hike-rcna613091"},
   {"name": "달러인덱스", "value": "105.0(1개월 +3.3%)", "trend": "up", "note": "달러 강세 지속 — 비트코인 유동성 역풍", "source": "야후(모델 macro)", "url": "https://finance.yahoo.com/quote/DX-Y.NYB/"},
-  {"name": "선물 펀딩비·포지션", "value": "주요 거래소 펀딩비 음(바이낸스 −0.008%/8h)", "trend": "flat", "note": "반등 중에도 숏 우위 — 숏 스퀴즈 연료이자 반등 불신의 표시", "source": "BeInCrypto·SSBCrack(거래소 집계)", "url": "https://beincrypto.com/trump-giant-rate-cut-fed-hike/"},
-  {"name": "실현가격·실현손실", "value": "실현가격 ~$52.5k 하회, 12/3 실현손실 ~$40억", "trend": "down", "note": "2022년 6월 기록을 넘은 사상 최대 실현손실 — 항복 신호, 하단 후보 밸런스 가격 ~$38k", "source": "Glassnode(Bitcoin Magazine 인용)", "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000"},
-  {"name": "해시프라이스·난이도", "value": "해시프라이스 ~$20/PH/일 사상 최저, 12/11 난이도 약 −5.4%", "trend": "down", "note": "채굴자 현금압박·매도 — 과거엔 채굴자 항복이 바닥 부근에서 나타남", "source": "Luxor(Coinotag·bloomingbit 인용)", "url": "https://en.coinotag.com/bitcoin-hashprice-sinks-nearly-30-in-a-month-to-23-08"},
-  {"name": "기업 보유(Strategy)", "value": "약 85만 BTC, 평균 원가 ~$75.5k 대비 약 −39%", "trend": "down", "note": "매수 둔화·mNAV 1배 부근 — 최대 보유자 매도 가능성이 꼬리위험", "source": "24/7 Wall St.", "url": "https://247wallst.com/investing/2026/11/13/michael-saylors-entire-64-billion-bitcoin-pile-is-underwater-so-what-happens-next/"},
-  {"name": "양자·AI 보안 이슈", "value": "정부 '즉각적 위협 아님', 빅테크 8곳 PQC 전환 지지", "trend": "flat", "note": "서사 충격은 진정 중이나 17년 휴면 코인 이동·서명 이전 논쟁은 장기 과제", "source": "Bitcoin Magazine·The Block", "url": "https://bitcoinmagazine.com/news/white-house-nsa-ai-cryptography-not-threat"},
-  {"name": "나스닥 상관(1년)", "value": "0.31", "trend": "flat", "note": "위험자산 내에서도 비트코인 소외 — 동조성 약함", "source": "모델 계산(야후)", "url": "https://finance.yahoo.com/quote/%5ENDX/"},
-  {"name": "기술적 추세", "value": "50일선<200일선 데드크로스, 200일선 $70.7k", "trend": "down", "note": "2025-11 이후 첫 데드크로스 — 중기 추세는 아직 하락", "source": "Cryptonews·모델", "url": "https://cryptonews.com/exclusives/bitcoin-falls-40833-lowest-since-january-2024/"}
+  {"name": "실현손실(항복 강도)", "value": "12/3 일일 실현손실 ~$40억(사상 최대)", "trend": "down", "note": "2022년 6월 기록을 넘은 항복 — 다음 하단 후보 밸런스 가격 ~$38k", "source": "Glassnode(Bitcoin Magazine 인용)", "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000"},
+  {"name": "해시프라이스(채굴 수익성)", "value": "~$20/PH/일 사상 최저권", "trend": "down", "note": "채굴자 현금압박·보유 BTC 매도 — 과거엔 채굴자 항복이 바닥 부근에서 나타남", "source": "Luxor(Coinotag·bloomingbit 인용)", "url": "https://en.coinotag.com/bitcoin-hashprice-sinks-nearly-30-in-a-month-to-23-08"},
+  {"name": "기업 보유(Strategy)", "value": "약 85만 BTC, 평균 원가 ~$75.5k 대비 약 −38%", "trend": "down", "note": "매수 둔화·mNAV 1배 부근 — 최대 보유자 매도 가능성이 꼬리위험", "source": "24/7 Wall St.", "url": "https://247wallst.com/investing/2026/11/13/michael-saylors-entire-64-billion-bitcoin-pile-is-underwater-so-what-happens-next/"},
+  {"name": "나스닥 상관(1년)", "value": "0.31", "trend": "flat", "note": "위험자산 내에서도 비트코인 소외 — 동조성 약함", "source": "모델 계산(야후)", "url": "https://finance.yahoo.com/quote/%5ENDX/"}
  ],
  "drivers_bull": [
-  "항복 신호: 12/3 실현손실 약 $40억(사상 최대), 실현가격(~$52.5k) 하회, 고점 대비 −63% — 2015·2018·2022 바닥 패턴과 유사",
+  "가치 지표 바닥권: MVRV 0.83(2018~ MVRV<1 뒤 12개월 상승 11/11개월)·Puell 0.59(<0.6 뒤 9/9개월), 12/3 실현손실 약 $40억(사상 최대) — 단 독립 바닥 표본은 2018·2022 두 번뿐",
   "양자 공포 진정: 백악관·NSA·CISA가 '즉각적·광범위한 위협 아님'으로 평가, 비트코인 서명 체계에 대한 실증 공격 없음 → $40.8k에서 16% 반등",
-  "레버리지 정리와 음의 펀딩: 반등 중에도 숏 우위라 추가 상승 시 숏 커버링 연료",
+  "레버리지 정리: 바이낸스 미결제약정 $51억(30일 −30%), 7일 펀딩 연 +4.4%로 중립 — 강제청산발 추가 급락 연료가 줄었음",
   "200주선 대비 0.68배 저평가 영역 — 모델 12개월 상승 확률 59%, 36개월 중앙값 약 $82k",
-  "12/11 전후 난이도 약 −5.4% 하향으로 채굴자 원가 압박 일부 완화"
+  "12/12 전후 난이도 약 −5.8% 하향으로 채굴자 원가 압박 일부 완화"
  ],
  "drivers_bear": [
   "연준 긴축: 12/9 인상 96.6% 반영, 월러 이사 0.5%p 언급, 10년물 5%·달러인덱스 105 — 유동성 역풍 지속",
   "ETF 수요 역전: 11월 −$62억에 이어 12월 첫 주 −$18억(사상 2위), ETF 투자자 평가손실 약 $280억으로 반등 시 매물 부담",
-  "과거 약세장 바닥은 고점 대비 −77~−85%($19~29k)로 현재보다 깊고, 데드크로스로 중기 추세는 하락",
+  "과거 약세장 바닥은 고점 대비 −77~−85%($19~29k)로 현재보다 깊고, 50일선<200일선($70.7k) 데드크로스·스테이블코인 시총 30일 −4.4%로 중기 추세와 유동성은 하락",
   "Strategy 평균 원가 ~$75.5k 대비 손실, mNAV 1배 부근 — 매도 전환 시 최대 공급 충격",
   "양자 대응 논쟁(휴면 코인 동결·재분배 제안)과 IB 목표 하향(스탠다드차타드 반토막)이 장기 수요 심리를 누름"
  ],
  "watch": [
   "12/9 FOMC 결정·점도표(0.25%p vs 0.5%p, 2027 인상 경로)",
   "12/10 미국 11월 CPI — 근원 0.3% 이상이면 추가 인상 압력",
-  "12/11 전후 난이도 조정(약 −5.4%)과 해시레이트",
+  "12/12 전후 난이도 조정(약 −5.8%)과 해시레이트(973 EH/s) — 채굴자 항복 진행 여부",
   "현물 ETF 일별 흐름 — 반등 동반 순유입 전환 여부(Farside·SoSoValue)",
   "Strategy 주간 8-K(매수·매도)와 $50k(심리선)·$52.5k(실현가격) 회복 여부"
  ],
@@ -41,7 +38,7 @@
   "BTC": {
    "name_ko": "비트코인",
    "news": -0.5,
-   "comment": "양자 공포가 정부 평가로 진정되며 $40.8k 투매 뒤 반등했지만, ETF 유출과 연준 인상이라는 수요·유동성 역풍은 그대로다. 사상 최대 실현손실·실현가격 하회 등 항복 신호가 누적돼 12개월은 추가 하락 꼬리를 남긴 바닥 다지기, 36개월은 2028년 반감기 전후 회복을 기본으로 본다.",
+   "comment": "양자 공포가 정부 평가로 진정되며 $40.8k 투매 뒤 반등했지만, ETF 유출과 연준 인상이라는 수요·유동성 역풍은 그대로다. MVRV 0.83·Puell 0.59·사상 최대 실현손실·미결제약정 −30% 등 항복·바닥권 신호가 누적돼 12개월은 추가 하락 꼬리를 남긴 바닥 다지기, 36개월은 2028년 반감기 전후 회복을 기본으로 본다.",
    "scenarios": {
     "bull": {"p": 0.2, "p12": 85000, "p36": 160000, "why": "연준 인상 종료 신호·ETF 재유입·양자 이전 로드맵 확정으로 200주선($68k) 회복, 2028 반감기 전후 신고가"},
     "base": {"p": 0.5, "p12": 52000, "p36": 80000, "why": "긴축 정점 확인까지 $35~60k 박스권 바닥 다지기, 이후 완만한 회복"},
@@ -74,6 +71,8 @@
   {"date": "2026-12-03", "company": "INDUSTRY", "title": "Bitcoin hashprice sinks nearly 30% in a month to $23.08", "source": "Coinotag", "url": "https://en.coinotag.com/bitcoin-hashprice-sinks-nearly-30-in-a-month-to-23-08", "summary": "블록 간격 평균 10.6분으로 12/11 전후(블록 979,776) 난이도 약 −5.4% 조정 전망. 채굴 원가 부담 일부 완화 예정.", "impact": 0},
   {"date": "2026-12-06", "company": "INDUSTRY", "title": "Bitcoin Price Prediction: Why $35,000 Is Back on the Table Despite 7% Rally", "source": "CryptoRank", "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeTBPSGlINGpidHZnYmlrNGphUF9vV09lQjBldXlhbGZWRzRrRTc0ZkwwcWtmTktySVF4V0ZpQ1BOUDdobnVCVG1mTUxxVnJmbVB6ZkdnZkl4amxuM00ycVpCbEd1SGo5eFhlenpnUXdHeFZRNE5sYmZPTlZkbGhVcEZxWldnM3ZPTTRmclhvbDlWa3VhMENKU0tDUldYTDNyRHAwUDFkQnpDTUk5MHc?oc=5", "summary": "반등에도 기관 유출이 이어지는 한 $35k 재시험 가능성 제기. Glassnode 밸런스 가격(~$38k) 부근이 하단 후보.", "impact": -0.5},
   {"date": "2026-12-06", "company": "BTC", "title": "A requiem for Bitcoin", "source": "Noahpinion", "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tSzRFV1pYTDlMT0FDX0ZUaTJNeDlSNlFfNEhsYUFRbHdiNVNnZGVyUk80b2YwV3Q2TE5jUDlhY2F0cW81U2NwSkxQSWlCaHBPTGltZWpWekt4d0NoOXZXUg?oc=5", "summary": "경제 블로거 노아 스미스의 비트코인 '레퀴엠' — 주류 여론의 비관이 극단에 이르렀음을 보여주며 역발상 신호로도 읽힌다.", "impact": -0.5},
-  {"date": "2026-12-04", "company": "INDUSTRY", "title": "JPMorgan Signals Potential Bitcoin Recovery as Traders Begin Closing Short Positions", "source": "Kriptofoni", "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9TWWh5akgwNzZwU05VYW9QM2FEZVhZTDdVSFlRWXZtM2JvYzF0bGtrRUYxQ3ZmclpTd3RsUWQtV1JsdXZNZGN2alBKTzMwLV85TUdTeWJKQm9GNGVnR3VBX3BJWTR3elQxdTNrdHl2bUNuWndmYmJIa3NQTQ?oc=5", "summary": "JP모건은 선물 숏 포지션 청산이 시작됐다며 단기 회복 가능성을 제시 — 포지션 정리가 진행 중이라는 신호.", "impact": 0.5}
+  {"date": "2026-12-04", "company": "INDUSTRY", "title": "JPMorgan Signals Potential Bitcoin Recovery as Traders Begin Closing Short Positions", "source": "Kriptofoni", "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9TWWh5akgwNzZwU05VYW9QM2FEZVhZTDdVSFlRWXZtM2JvYzF0bGtrRUYxQ3ZmclpTd3RsUWQtV1JsdXZNZGN2alBKTzMwLV85TUdTeWJKQm9GNGVnR3VBX3BJWTR3elQxdTNrdHl2bUNuWndmYmJIa3NQTQ?oc=5", "summary": "JP모건은 선물 숏 포지션 청산이 시작됐다며 단기 회복 가능성을 제시 — 포지션 정리가 진행 중이라는 신호.", "impact": 0.5},
+  {"date": "2026-12-01", "company": "INDUSTRY", "title": "Bitcoin ETFs begin December with $314 million in outflows after record $6.2 billion investor exodus", "source": "CryptoSlate", "url": "https://cryptoslate.com/bitcoin-etfs-begin-december-with-314-million-in-outflows-after-record-6-2-billion-investor-exodus/", "summary": "12/1 현물 ETF −$3.1억(IBIT −$4.0억)으로 10거래일 연속 유출. 11월 −$62억에 이어 기관 매도가 12월 초에도 지속.", "impact": -0.5},
+  {"date": "2026-12-01", "company": "INDUSTRY", "title": "Bitcoin ETF outflows hit $4.18 billion as IBIT dominates", "source": "crypto.news", "url": "https://crypto.news/bitcoin-etf-outflows-4-18-billion-ibit/", "summary": "Bitfinex 집계 10거래일 −$41.8억으로 해당 기간 기록, IBIT 비중 86% — 최대 ETF의 환매가 수요 역전의 중심.", "impact": -0.5}
  ]
 }
