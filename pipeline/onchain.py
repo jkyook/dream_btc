@@ -387,3 +387,66 @@ def merge_indicators(
 
 if __name__ == "__main__":
     print(json.dumps(fetch_onchain(), ensure_ascii=False, indent=1))
+
+
+# ---------------------------------------------------------------- 업황 차트용 긴 이력
+def history_daily(max_age_hours: float = 20.0) -> Dict[str, Dict[str, float]]:
+    """차트용 일간 이력 {이름: {YYYY-MM-DD: 값}}. 하루 한 번 받고(data/cache), 실패하면 캐시."""
+    import os
+    import time
+
+    from .config import DATA
+
+    path = DATA / "cache" / "onchain_hist.json"
+    cached: Dict[str, Dict[str, float]] = {}
+    if path.exists():
+        try:
+            cached = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            cached = {}
+        if cached and time.time() - os.path.getmtime(path) < max_age_hours * 3600:
+            return cached
+    out: Dict[str, Dict[str, float]] = {}
+    try:
+        url = CM
+        params: Optional[dict] = {
+            "assets": "btc", "metrics": "CapMVRVCur,PriceUSD,HashRate", "frequency": "1d",
+            "page_size": 10000, "start_time": "2010-07-01", "paging_from": "start",
+        }
+        mv, px, hr = {}, {}, {}
+        while url:
+            d = _get(url, params)
+            for r in d.get("data") or []:
+                day = r["time"][:10]
+                if r.get("CapMVRVCur"):
+                    mv[day] = float(r["CapMVRVCur"])
+                if r.get("PriceUSD"):
+                    px[day] = float(r["PriceUSD"])
+                if r.get("HashRate"):
+                    hr[day] = float(r["HashRate"])
+            url, params = d.get("next_page_url"), None
+        out["mvrv"], out["price"], out["hashrate"] = mv, px, hr
+    except Exception as exc:
+        print("onchain 이력(CoinMetrics) 실패:", repr(exc)[:160])
+    try:
+        data = _get("https://api.blockchain.info/charts/miners-revenue", {"timespan": "all", "format": "json", "sampled": "false"})
+        out["miner_rev"] = {_day(v["x"]): float(v["y"]) for v in data.get("values") or [] if v.get("y")}
+    except Exception as exc:
+        print("onchain 이력(blockchain) 실패:", repr(exc)[:160])
+    try:
+        fg = _get("https://api.alternative.me/fng/", {"limit": 0}).get("data") or []
+        out["fng"] = {_day(v["timestamp"]): float(v["value"]) for v in fg}
+    except Exception as exc:
+        print("onchain 이력(fng) 실패:", repr(exc)[:160])
+    try:
+        st = _get("https://stablecoins.llama.fi/stablecoincharts/all")
+        out["stable"] = {_day(x["date"]): float((x.get("totalCirculatingUSD") or {}).get("peggedUSD") or 0) for x in st}
+    except Exception as exc:
+        print("onchain 이력(defillama) 실패:", repr(exc)[:160])
+    for k, v in cached.items():  # 실패한 항목은 캐시로
+        if not out.get(k):
+            out[k] = v
+    if out:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps(out), encoding="utf-8")
+    return out

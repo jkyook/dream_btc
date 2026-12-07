@@ -437,7 +437,56 @@ def auto_series(close: pd.DataFrame) -> tuple:
                     "points": p,
                 }
             )
+    _onchain_series(groups, out)
     return groups, out
+
+
+def _onchain_series(groups: list, out: list) -> None:
+    """온체인·채굴·심리·유동성 지표(pipeline/onchain.py 자동 수집)를 업황 차트 그룹으로 더한다. 실패하면 건너뛴다."""
+    try:
+        from .onchain import history_daily
+
+        H = history_daily()
+    except Exception as exc:  # 자료원 장애: 차트만 빠진다
+        print("onchain 차트 이력 실패:", repr(exc)[:160])
+        return
+
+    def ser(name: str) -> pd.Series:
+        d = H.get(name) or {}
+        if not d:
+            return pd.Series(dtype=float)
+        s = pd.Series(d, dtype=float)
+        s.index = pd.to_datetime(s.index)
+        return s.sort_index()
+
+    def add(sid, name, group, unit, color, source, series, nd=2, default=True):
+        p = _quarter_points(series, nd=nd) if len(series) else []
+        if p:
+            out.append({"id": sid, "name": name, "group": group, "freq": "Q", "mode": "level", "unit": unit,
+                        "default": default, "color": color, "source": source, "points": p})
+
+    mv, px = ser("mvrv"), ser("price")
+    if len(mv) and len(px):
+        add("realized", "실현가(평균 매입가)", "price", "$", "#16a34a", "CoinMetrics 가격 ÷ MVRV", (px / mv).dropna(), nd=0)
+    rev = ser("miner_rev")
+    puell = (rev / rev.rolling(365, min_periods=330).mean()).dropna() if len(rev) else rev
+    if len(mv) or len(puell):
+        groups.append({"id": "onchain", "name": "MVRV·Puell", "unit": "배", "log": False})
+        add("mvrv", "MVRV(시장가÷실현가)", "onchain", "배", "#f7931a", "CoinMetrics CapMVRVCur", mv)
+        add("puell", "Puell 배수(채굴수입÷1년평균)", "onchain", "배", "#0ea5e9", "blockchain.com 채굴자 수입", puell)
+    hr = ser("hashrate")
+    if len(hr):
+        groups.append({"id": "hash", "name": "해시레이트", "unit": "EH/s", "log": True})
+        add("hashrate", "해시레이트(EH/s)", "hash", "EH/s", "#7c3aed", "CoinMetrics HashRate", hr / 1e6, nd=1)
+    fg = ser("fng")
+    if len(fg):
+        groups.append({"id": "fng", "name": "공포·탐욕", "unit": "점", "log": False})
+        add("fng", "공포·탐욕 지수(0~100)", "fng", "점", "#dc2626", "alternative.me", fg, nd=0)
+    st = ser("stable")
+    st = st[st > 0] if len(st) else st
+    if len(st):
+        groups.append({"id": "stable", "name": "스테이블코인", "unit": "$십억", "log": True})
+        add("stablecap", "스테이블코인 시가총액($십억)", "stable", "$십억", "#0f9d6b", "DefiLlama", st / 1e9, nd=1)
 
 
 # ---------------------------------------------------------------- 백테스트 훅
