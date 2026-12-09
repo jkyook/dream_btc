@@ -1,0 +1,45 @@
+{
+ "as_of": "2026-12-10",
+ "file_date": "2026-12-10",
+ "source": "single",
+ "members": [
+  {
+   "id": "BTC",
+   "yahoo": "BTC-USD",
+   "name": "Bitcoin (USD)",
+   "weight_raw": 100.0,
+   "exchange": "CRYPTO",
+   "ccy": "USD",
+   "fx": null,
+   "sector": "가상자산",
+   "news": [
+    "bitcoin price",
+    "비트코인 시세"
+   ],
+   "weight": 1.0,
+   "name_ko": "비트코인"
+  }
+ ],
+ "exposure_pct": {
+  "BTC": 100.0
+ },
+ "weights": {
+  "BTC": 1.0
+ },
+ "equity_exposure_pct": 100.0,
+ "cash_tbill_pct": 0.0,
+ "net_assets_usd": null,
+ "shares_outstanding": null,
+ "nav_per_share": null,
+ "leverage": null,
+ "lines": [
+  {
+   "ticker": "BTC-USD",
+   "name": "비트코인(달러/BTC)",
+   "weight": 100.0,
+   "swap": false,
+   "asset": "BTC",
+   "market_value": null
+  }
+ ]
+}

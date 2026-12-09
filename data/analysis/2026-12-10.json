@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-10",
+  "headline": "$50.5k 실현가 턱밑 — 연준 인상·2027년 2~3회 추가 시사, ETF 이틀 +$6.3억",
+  "summary": "비트코인은 $50.5k로 사상 최고가 대비 −59%, 200주선($68.5k)의 0.74배, 반감기 후 31.6개월이다. 12/5 저점 $40.8k에서 반등해 실현가(~$51.5k)를 다시 시험 중이고 ETF는 12/7~8 이틀 +$6.3억으로 11월 사상 최대 유출(−$62억) 뒤 처음 연속 유입됐다. 그러나 연준은 12/9 4.00~4.25%로 인상하고 점도표에서 2027년 2~3회 추가 인상을 시사해 유동성 역풍은 남았다. 12개월은 $35~60k 바닥 다지기, 3년은 2028 반감기 전후 회복이 기본이다.",
+  "regime": "약세장 후반 바닥 다지기 — 긴축 정점 대기",
+  "industry_score": -1,
+  "indicators": [
+    {"name": "현물 ETF 순유입", "value": "12/8 +$4.18억(FBTC +$2.98억·IBIT +$1.36억), 이틀 +$6.32억", "trend": "up", "note": "10/21 이후 최대 일간 유입·10월 말 이후 첫 연속 유입. 다만 11월 −$62억에 12월 누적은 여전히 마이너스", "source": "SoSoValue(The Block 인용)", "url": "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566"},
+    {"name": "정책금리 경로", "value": "12/9 인상 4.00~4.25%(12대0), 2027년 2회 9명·3회 8명", "trend": "down", "note": "인상 자체는 반영됐지만 점도표가 추가 긴축을 공식화 — 연착륙 데이터가 나와야 인하 기대로 전환", "source": "FOMC 성명·점도표(The Block·Bitcoin Magazine 인용)", "url": "https://bitcoinmagazine.com/news/fed-raises-rates-by-25-basis-points"},
+    {"name": "10년물·실질금리", "value": "10년물 4.94%(12개월 +0.77%p), 실질 약 2.9%", "trend": "down", "note": "무수익 자산의 기회비용이 2007년 이후 최고권 — 구조적 역풍", "source": "야후·FRED(모델 macro)", "url": "https://finance.yahoo.com/quote/%5ETNX/"},
+    {"name": "달러인덱스", "value": "104.6(1개월 +2.8%)", "trend": "up", "note": "연속 인상 기대가 달러를 지지 — 글로벌 유동성 역풍", "source": "야후(모델 macro)", "url": "https://finance.yahoo.com/quote/DX-Y.NYB/"},
+    {"name": "해시프라이스·채굴자 매도", "value": "해시프라이스 $20/PH/일 하회, MARA 13,597 BTC 매도", "trend": "down", "note": "채굴 수익성 사상 최저권 — 12/12 난이도 약 −6.4% 하향이 일부 완화", "source": "Luxor Hashrate Index·MARA(TokenPost·NewsBTC 인용)", "url": "https://www.tokenpost.com/news/investing/69655"},
+    {"name": "기업 보유(트레저리)", "value": "Strategy 853,000 BTC(평균 매입 ~$48.3k 추가 매수)", "trend": "flat", "note": "Strategy는 소량 매수 지속, Empery 전량·상장사 4곳 1,100 BTC 대출상환 매도 — 소형 트레저리 청산 진행", "source": "Strategy 8-K(The Block 인용)", "url": "https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894"},
+    {"name": "나스닥 상관(1년)", "value": "0.30", "trend": "flat", "note": "하락은 비트코인 고유 요인(양자 우려·ETF 환매·트레저리 매도)이 주도", "source": "모델 계산(야후)", "url": "https://finance.yahoo.com/quote/%5ENDX/"}
+  ],
+  "drivers_bull": [
+    "가치 지표 바닥권: MVRV 0.92(12/8, 실현가 ~$51.5k 하회)·Puell 0.60 — 2018~ MVRV<1 뒤 12개월 상승 11/11개월, Puell<0.6 9/9개월. 단 독립 바닥 표본은 2018·2022 두 번뿐",
+    "ETF 수요 회복 신호: 12/8 +$4.18억은 10/21 이후 최대, 이틀 +$6.32억으로 첫 연속 유입 — FBTC 주도에 IBIT도 +$1.36억으로 유입 전환",
+    "레버리지 정리 완료권: 바이낸스 미결제약정 $52억(30일 −30%), 7일 펀딩 연 +1.3% 중립, 공포탐욕 5 — 강제 청산 연료가 크게 줄었다",
+    "인상은 이미 반영: 21Shares 등은 추가 긴축이 가격에 들어가 있어 데이터가 약해지면 인상 횟수 축소 기대로 위험자산 반등 여지가 있다고 본다. 시장 다수 이코노미스트(잔디·브룩스)는 이번 인상을 '실수'로 평가",
+    "제도권 채널 확대: SEC 12/8 브로커-딜러 수탁·자본 규칙 제안(비트코인 20% 자본차감) — 증권 계좌에서 직접 보유 경로가 열리는 장기 수요 요인"
+  ],
+  "drivers_bear": [
+    "연준 긴축 지속: 12/9 인상(4.00~4.25%)에 점도표 18명 중 17명이 2027년 2~3회 추가 인상 — 10년물 4.9%·실질 2.9%·달러 104.6",
+    "양자 리스크 할인: 스탠다드차타드가 2026년말 목표를 $60k로 40% 하향하고 2027~2030 목표를 반토막, CryptoQuant는 양자 내성 업그레이드가 2027년 내내 걸릴 수 있어 가격 전망이 진척에 달렸다고 평가(공개키 노출 약 686만 BTC)",
+    "강제 공급: MARA 13,597 BTC 매도, Empery 전량 매도, 소형 트레저리 대출상환 매도, 채굴 수익성 사상 최저 — 반등 때마다 매물",
+    "과거 약세장 바닥은 고점 대비 −77~−84%($20~29k)로 현재(−59%)보다 깊고, 200일선($70.3k)·200주선($68.5k) 모두 아래 — 추세 하락 유지",
+    "12월 ETF 누적은 여전히 순유출이고 연말 절세 매도(Burry 경고) 시즌 — 이틀 유입이 추세 전환인지 미확인"
+  ],
+  "watch": [
+    "12/10 미국 11월 CPI — 근원 0.3% 예상, 상회 시 1월 인상 확률 상승·하회 시 인상 횟수 축소 기대",
+    "12/12 전후 난이도 조정(약 −6.4%)과 해시레이트(982 EH/s) — 채굴자 항복 마무리 여부",
+    "현물 ETF 일별 흐름(Farside·SoSoValue) — 3일 이상 연속 유입과 IBIT 유입 지속 여부",
+    "실현가 ~$51.5k 회복·안착 여부(MVRV 1 상회), 하단은 $40.8k(12/5 저점)·$38.8k",
+    "2027년 1월 말 양자 내성 서명 BIP 초안 공개 일정과 1/27~28 FOMC"
+  ],
+  "scores": {
+    "BTC": {"name_ko": "비트코인", "news": 0, "comment": "ETF 이틀 연속 유입과 실현가 재시험은 긍정적이지만, 연준이 인상과 함께 2027년 2~3회 추가 인상을 시사하고 스탠다드차타드·CryptoQuant가 양자 리스크를 가격 할인 요인으로 지목해 뉴스 흐름은 중립이다. MVRV·Puell·공포탐욕·미결제약정 감소 등 바닥권 신호는 쌓였으나 긴축 정점과 ETF 수요 회복이 확인되기 전까지 12개월은 추가 하락 꼬리를 둔 바닥 다지기, 36개월은 2028 반감기 전후 회복을 기본으로 본다.", "scenarios": {
+      "bull": {"p": 0.2, "p12": 85000, "p36": 160000, "why": "2027 상반기 인플레 둔화로 추가 인상 철회·ETF 재유입·양자 업그레이드 진척으로 200주선($68.5k) 회복, 2028 반감기 전후 신고가"},
+      "base": {"p": 0.5, "p12": 53000, "p36": 80000, "why": "긴축 정점 확인까지 $35~60k 박스권 바닥 다지기, 실현가(~$51.5k) 안착 뒤 완만한 회복"},
+      "bear": {"p": 0.3, "p12": 26000, "p36": 30000, "why": "2027년 2~3회 추가 인상·ETF 재유출·트레저리/채굴사 연쇄 매도·양자 업그레이드 지연으로 과거 약세장 낙폭(−80%) 재현"}}}
+  },
+  "experts": {"summary": "IB 전망은 하향 뒤에도 현재가보다 높다: 스탠다드차타드는 2026년말 $60k·2027년 $100k로 반토막 하향(AI·양자 리스크), 씨티 12개월 $99.5k, 모건스탠리는 2027 중앙 경로 ~$87k·약세 $25~31k로 위험/보상이 위쪽이라고 본다. 비관 진영은 2022년 폭락을 맞힌 인베스코(버블 붕괴 약 75% 진행)와 '쥐약' 발언을 이어가는 마이클 버리, 양자 업그레이드가 2027년 내내 걸릴 수 있다는 CryptoQuant다. 온체인 진영은 실현가 하회·Puell 0.6을 장기 매수 구간으로 본다. 우리는 12개월 기본 $53k로 IB 공개 목표보다 보수적이며, 바닥 시점은 연준 긴축 종료와 ETF 수요 회복에 달렸다고 본다."},
+  "news": [
+    {"date": "2026-12-09", "company": "BTC", "title": "Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts", "source": "The Block", "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807", "summary": "연준이 12대0으로 4.00~4.25%로 인상, 점도표에서 2027년 2회(9명)·3회(8명) 추가 인상을 시사하자 비트코인이 상승분을 일부 반납. 긴축 정점이 더 뒤로 밀렸다.", "impact": -1},
+    {"date": "2026-12-09", "company": "BTC", "title": "Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month", "source": "The Block", "url": "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566", "summary": "12/8 현물 ETF +$4.18억으로 10/21 이후 최대, FBTC +$2.98억·IBIT +$1.36억. 11월 사상 최대 유출 뒤 저가 매수 복귀 신호.", "impact": 1},
+    {"date": "2026-12-09", "company": "INDUSTRY", "title": "Fed Raises Rates by 25 Basis Points, Most Officials Project Two or Three More Hikes in 2027", "source": "Bitcoin Magazine", "url": "https://bitcoinmagazine.com/news/fed-raises-rates-by-25-basis-points", "summary": "점도표 18명 중 17명이 내년 2~3회 추가 인상 — 실질금리·달러 강세가 이어질 가능성이 커져 유동성 역풍 지속.", "impact": -1},
+    {"date": "2026-12-09", "company": "BTC", "title": "Buoyant bitcoin tops $50,000 as analysts call Fed rate increase a big mistake", "source": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/09/fed-is-about-to-make-a-big-mistake-experts-say-bitcoin-tops-usd48-000", "summary": "비트코인이 FOMC 전 $50k를 회복. 잔디(무디스)·브룩스(브루킹스) 등은 인상을 2011년 ECB 같은 실수로 평가 — 조기 정책 반전 가능성을 시사.", "impact": 0.5},
+    {"date": "2026-12-09", "company": "BTC", "title": "CryptoQuant says bitcoin's price outlook depends on progress toward quantum resistance", "source": "The Block", "url": "https://www.theblock.co/news/markets/2026-12-09-cryptoquant-bitcoin-price-outlook-depends-progress-toward-quantum-resistance-452685", "summary": "CryptoQuant는 양자 내성 업그레이드가 2027년 내내 걸릴 수 있다며 가격 전망을 진척과 연동. 공개키 노출 약 686만 BTC, 실현가 약 $51.8k.", "impact": -0.5},
+    {"date": "2026-12-07", "company": "BTC", "title": "Bitcoin briefly tops $48,000 as AI labs calm encryption panic, but choppy trading ahead", "source": "CNBC", "url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html", "summary": "AI 연구소들의 해명으로 암호 해독 공포가 진정되며 반등. 스탠다드차타드 켄드릭은 연말 목표를 $60k로 40% 하향 — 변동성 장세 지속 전망.", "impact": 0},
+    {"date": "2026-12-04", "company": "BTC", "title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks", "source": "The Block", "url": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663", "summary": "2026년말 $60k, 2027년 $100k, 2030년 $250k로 하향. 자가보관 구형 지갑 약 200만 BTC가 위험하다고 보나 블록체인 자체는 안전하다는 입장.", "impact": -0.5},
+    {"date": "2026-12-09", "company": "BTC", "title": "Bitcoin ETFs Pull in $632M in First Back-to-Back Gains Since October", "source": "Bitcoin.com News", "url": "https://news.bitcoin.com/bitcoin-etf/bitcoin-etfs-pull-632m-first-back-back-gains-since-october/", "summary": "12/7~8 이틀 +$6.32억으로 10월 말 이후 첫 연속 유입. 다만 12월 누적은 여전히 순유출.", "impact": 0.5},
+    {"date": "2026-12-09", "company": "BTC", "title": "Bitcoin Price Flirts With $50,000 Ahead Of Fed Decision", "source": "Bitcoin Magazine", "url": "https://bitcoinmagazine.com/markets/bitcoin-price-flirts-with-50000", "summary": "FOMC 전 $50k 근처까지 반등 — 실현가(~$51.5k) 바로 아래 저항대.", "impact": 0},
+    {"date": "2026-12-08", "company": "INDUSTRY", "title": "SEC proposes broker-dealer custody and capital rules for crypto, sets test for 20% haircut", "source": "The Block", "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVzY5MnIxUnhzTFpiYzZWcEp5bXJxUmJoc3Z2X19ud3Z5OWU2Z09IWDVITXlreE8zSFFOMWRpZ2psSHJIa0w4VjEzT3NLaUhuTXVCd0xfQWVDYkVLYWRDeFB3eVktc2ZZUEloRmxHNElDdjFUb0ZpSDBJUUxpbkpycm13am9GRktjRUF6UFUxNlg0dmgxZC12azF0anIyV29zRnkzbUFuU2pIOFRvN2U2SGtXVzVYcy11MmpyTGhxdTVoaV9V?oc=5", "summary": "SEC가 브로커-딜러의 암호자산 수탁·순자본 규칙을 제안(비트코인 20%, 규제 스테이블코인 2% 차감). 증권 계좌 직접 보유 경로 — 장기 수요 요인.", "impact": 0.5},
+    {"date": "2026-12-02", "company": "BTC", "title": "CryptoQuant says bitcoin price could fall toward $50,000 if demand stays weak", "source": "The Block", "url": "https://www.theblock.co/news/markets/2026-12-02-cryptoquant-bitcoin-price-could-fall-50000-if-demand-stays-weak-449531", "summary": "수요 위축 지속 시 $50k 하락 경고(이후 $40.8k까지 하락). 현물 수요 회복이 바닥의 전제.", "impact": -0.5},
+    {"date": "2026-12-08", "company": "INDUSTRY", "title": "MARA Sells 13,597 Bitcoin for $1.1B as Its AI Pivot Reshapes Treasury Strategy", "source": "NewsBTC", "url": "https://www.newsbtc.com/bitcoin-news/mara-sells-13597-bitcoin-11b-ai-data-center-pivot/", "summary": "최대 상장 채굴사가 보유분을 대거 매도하고 AI 데이터센터로 전환 — 채굴사 공급 압력.", "impact": -1},
+    {"date": "2026-12-07", "company": "BTC", "title": "Michael Saylor's Strategy buys another 500 BTC despite $24 billion in unrealized losses", "source": "The Block", "url": "https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894", "summary": "Strategy가 평가손 약 $240억에도 500 BTC 추가 매수 — 최대 기업 보유자의 매도 압력은 아직 없음.", "impact": 0.5},
+    {"date": "2026-12-07", "company": "INDUSTRY", "title": "Bitcoin treasury firms are selling the asset they spent millions accumulating as debt pressures mount", "source": "CryptoSlate", "url": "https://cryptoslate.com/bitcoin-treasury-firms-are-selling-the-asset-they-spent-millions-accumulating-as-debt-pressures-mount/", "summary": "부채 압박으로 소형 트레저리 기업들이 비트코인을 매도 — 2025년 수요 엔진이 공급원으로 역전.", "impact": -1},
+    {"date": "2026-12-08", "company": "BTC", "title": "Morgan Stanley Sees Bitcoin Upside, But The Firm That Called Its 2022 Crash Disagrees", "source": "BeInCrypto", "url": "https://beincrypto.com/morgan-stanley-invesco-bitcoin-2027-outlook/", "summary": "모건스탠리 2027 중앙 경로 ~$87k vs 인베스코는 버블 붕괴 약 75% 진행으로 추가 하락 경고 — 전문가 의견 분산.", "impact": 0},
+    {"date": "2026-12-08", "company": "BTC", "title": "Bitcoin's Descent Is Now Longest on Record as AI Fears Linger", "source": "Yahoo Finance(Bloomberg)", "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-descent-now-longest-record-112124296.html", "summary": "고점 후 하락 기간이 사상 최장 — 기간 측면에선 과거 바닥 시점을 넘겼다.", "impact": 0},
+    {"date": "2026-12-08", "company": "INDUSTRY", "title": "Bitcoin Miners Face Pressure as Hashprice Falls Below $20", "source": "TokenPost", "url": "https://www.tokenpost.com/news/investing/69655", "summary": "해시프라이스가 $20/PH/일 아래로 사상 최저 — 채굴자 항복과 보유분 매도 압력.", "impact": -0.5},
+    {"date": "2026-12-08", "company": "INDUSTRY", "title": "U.S. SEC unveils rule proposal to let Wall Street broker-dealers custody bitcoin", "source": "Digital Today", "url": "https://www.digitaltoday.co.kr/en/view/136700/us-sec-unveils-rule-proposal-to-allow-wall-street-broker-dealers-to-custody-bitcoin", "summary": "월가 증권사의 비트코인 직접 수탁 허용안 — 단 SIPC 보호 밖이라 고객 손실 분담 구조.", "impact": 0.5},
+    {"date": "2026-12-08", "company": "BTC", "title": "Bitcoin Price Prediction: Options Traders Eye $38K Downside", "source": "Coinpaper", "url": "https://coinpaper.com/40070/bitcoin-price-prediction-options-traders-brace-for-potential-btc-drop-to-38-000", "summary": "옵션 시장은 $38k 하방 풋에 집중 — 하락 꼬리 헤지 수요 여전.", "impact": -0.5},
+    {"date": "2026-12-07", "company": "INDUSTRY", "title": "1,100 BTC Hit the Market as Four Listed Firms Sell Bitcoin to Repay Their Loans", "source": "CryptoDaily", "url": "https://cryptodaily.co.uk/2026/12/1-100-btc-hit-the-market-as-four-listed-firms-sell-bitcoin-to-repay-their-loans", "summary": "상장사 4곳이 대출 상환을 위해 1,100 BTC 매도 — 레버리지 트레저리 모델의 청산.", "impact": -0.5},
+    {"date": "2026-12-07", "company": "INDUSTRY", "title": "Empery Digital sells all bitcoin, shifts strategy to AI data center investment", "source": "Digital Today", "url": "https://www.digitaltoday.co.kr/en/view/136729/empery-digital-sells-all-bitcoin-shifts-strategy-to-ai-data-center-investment", "summary": "Empery Digital 보유분 전량 매도·AI 전환 — 트레저리 기업 이탈 사례.", "impact": -0.5},
+    {"date": "2026-12-08", "company": "INDUSTRY", "title": "What to Expect from the Fed's Last Meeting of 2026", "source": "Morningstar", "url": "https://www.morningstar.com/economy/what-expect-feds-last-meeting-2026", "summary": "FOMC 프리뷰 — 인상과 함께 2027년 경로가 핵심이라는 평가, 결과는 매파적 점도표로 확인.", "impact": 0},
+    {"date": "2026-12-08", "company": "BTC", "title": "Bitcoin's longest-ever bear market could take years to recover", "source": "Quartz", "url": "https://qz.com/bitcoin-longest-bear-market-recovery-years-120826", "summary": "사상 최장 약세장으로 회복에 수년이 걸릴 수 있다는 분석 — 36개월 시각의 보수적 근거.", "impact": -0.5},
+    {"date": "2026-12-07", "company": "BTC", "title": "Bitcoin ETF Inflows Hit $214M as FBTC Covers IBIT Exits", "source": "LiveBitcoinNews", "url": "https://www.livebitcoinnews.com/us-spot-bitcoin-etfs-214m-inflows-fbtc/", "summary": "12/7 +$2.14억으로 3일 유출 종료, 당일 IBIT는 유출 — 다음 날 IBIT도 유입 전환.", "impact": 0.5},
+    {"date": "2026-12-07", "company": "BTC", "title": "Bitcoin Volatility Index Hits 146.56, Topping FTX Peak by 31%", "source": "Altcoin Buzz", "url": "https://www.altcoinbuzz.io/bitcoin-volatility-index-hits-146-56-topping-ftx-peak-by-31", "summary": "내재변동성이 FTX 파산 때보다 31% 높은 수준까지 치솟았다가 진정 — 투매형 바닥의 전형적 특징.", "impact": 0}
+  ]
+}
