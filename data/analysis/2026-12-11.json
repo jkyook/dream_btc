@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-11",
+ "headline": "$47k 실현가 재이탈 — 인상·CPI 3.7%·미 증시 급락에 반등 반납",
+ "summary": "비트코인은 $47.0k로 사상 최고가 대비 −62%, 200주선($68.5k)의 0.69배, 반감기 후 31.7개월이다. 12/9 인상 뒤 11월 CPI 3.7%(근원 2.9%, 예상 부합)와 다우 −3% 급락으로 실현가(~$51.4k)와 장기보유자 원가(~$48k)를 다시 내줬다. ETF는 사흘 동안 +$8.1억 유입됐지만 트레저리·채굴사 매도와 양자 할인이 맞선다. 12개월은 $35~60k 바닥 다지기, 3년은 2028 반감기 전후 회복이 기본이다.",
+ "regime": "약세장 후반 바닥 다지기 — 긴축 정점 대기",
+ "industry_score": -1,
+ "indicators": [
+  {"name": "현물 ETF 순유입", "value": "12/7~9 사흘 +$8.09억(FBTC ~95%), 12월 누적 약 −$5.7억", "trend": "up", "note": "6주 −$78억 유출 뒤 첫 연속 유입. IBIT는 +$0.77억에 그쳐 폭이 좁고 절세 교체 매매일 가능성", "source": "Farside·SoSoValue(Invezz 인용)", "url": "https://invezz.com/news/2026/12/10/bitcoin-price-today-etfs-add-809m-in-three-days-as-btc-slides-after-fed/"},
+  {"name": "정책금리·인플레이션", "value": "4.00~4.25%, 11월 CPI 3.7%·근원 2.9%", "trend": "down", "note": "예상에 부합했지만 헤드라인이 3%대 후반이라 2027년 2~3회 추가 인상 점도표를 되돌릴 근거가 약하다", "source": "BLS(Bitcoin.com 인용)·FOMC", "url": "https://news.bitcoin.com/market-updates/bitcoin-price-falls-below-48k-fed-rate-hike-cpi-weigh-markets/"},
+  {"name": "10년물·실질금리", "value": "10년물 4.93%(12개월 +0.77%p), 실질 약 2.8%", "trend": "down", "note": "무수익 자산의 기회비용이 2007년 이후 최고권 — 구조적 역풍", "source": "야후·FRED(모델 macro)", "url": "https://finance.yahoo.com/quote/%5ETNX/"},
+  {"name": "달러인덱스", "value": "105.7(1개월 +3.4%)", "trend": "up", "note": "인상·주식 급락에 달러 수요 증가 — 글로벌 유동성 역풍 강화", "source": "야후(모델 macro)", "url": "https://finance.yahoo.com/quote/DX-Y.NYB/"},
+  {"name": "장기보유자 원가·손실 실현", "value": "LTH 원가 ~$47.7~48k 하회, 12/5 LTH 실현손실 $21억", "trend": "down", "note": "2015·2018·2022 바닥처럼 단기·장기 보유자 원가를 모두 하회. 5년 이상 보유 물량은 대부분 움직이지 않았다", "source": "Glassnode(Crypto Times 인용)", "url": "https://www.cryptotimes.io/2026/12/09/glassnode-says-bitcoins-oldest-holders-stayed-put-amid-crypto-scare/"},
+  {"name": "기업 보유(트레저리)", "value": "MARA 올해 ~40,581 BTC 매도, Metaplanet 15% 매도 가능", "trend": "down", "note": "Strategy는 NAV 아래에서 거래되고 소형사는 전량 청산 — 트레저리가 수요에서 공급으로 전환", "source": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/11/25/bitcoin-s-2026-treasury-bust-leaves-strategy-below-nav-and-rivals-heading-for-the-exit"},
+  {"name": "나스닥 상관(1년)", "value": "0.29, 나스닥 1개월 −6.3%", "trend": "flat", "note": "장기 상관은 낮지만 12/10 다우 −3%·엔비디아 −5%대 급락일에는 동반 하락", "source": "모델 계산(야후)", "url": "https://finance.yahoo.com/quote/%5ENDX/"}
+ ],
+ "drivers_bull": [
+  "가치 지표 바닥권: MVRV 0.98(12/9, 실현가 ~$51.4k 하회)·Puell 0.60 — 2018년 이후 MVRV<1 뒤 12개월 상승 11/11개월, Puell<0.6 9/9개월. 단 독립 바닥 표본은 2018·2022 두 번뿐",
+  "ETF 수요 회복 신호: 12/7~9 사흘 연속 +$8.09억으로 직전 주 유출(−$18억)의 약 45%를 되돌렸다",
+  "항복 진행: 4분기 롱 청산 $99.7억(분기 역대 2위), 12/5 장기보유자 실현손실 $21억, 공포탐욕 5 — 2018·2022 바닥과 같은 손실 실현 패턴",
+  "채굴 압력 완화: 12/12 난이도 약 −6.3% 하향 예정으로 채굴자 수익성 일부 회복",
+  "제도권 채널 확대: SEC 증권사 수탁 규칙 제안(비트코인 20% 자본차감)·GENIUS법 1/18 시행 준비"
+ ],
+ "drivers_bear": [
+  "연준 긴축 지속: 12/9 인상(4.00~4.25%)과 2027년 2~3회 추가 인상 점도표, 11월 CPI 3.7%로 인상 철회 근거가 약하다 — 10년물 4.93%·달러 105.7",
+  "위험자산 동반 매도: 12/10 다우 −3% 안팎·나스닥 −2.6%·엔비디아 −5%대, VIX 26 — 주식 급락일에는 비트코인도 같이 밀린다",
+  "양자 리스크 할인: 코어 개발자 코랄로가 2027년 3월까지 이전에 진척이 없으면 2011년 물량을 팔겠다고 예고했고, 바이낸스 리서치는 유통량 35.4%의 공개키가 노출됐다고 추정",
+  "강제 공급: MARA 올해 ~$30억 매도, Metaplanet 15% 매도 가능, Strategy NAV 하회 — 트레저리 기업이 매도자로 전환",
+  "레버리지 정리 미완: Glassnode는 폭락 뒤 미결제약정이 +9% 늘어 과거 바닥(감소)과 다르다고 지적. 과거 약세장 바닥은 고점 대비 −77~−84%($20~29k)"
+ ],
+ "watch": [
+  "12/12 난이도 조정(약 −6.3%)과 해시레이트(967 EH/s) — 채굴자 항복 마무리 여부",
+  "12/10 이후 현물 ETF 일별 흐름(Farside·SoSoValue) — 주식 급락 뒤에도 유입이 이어지는지, IBIT 유입 전환 여부",
+  "$48k(장기보유자 원가)·$51.4k(실현가) 회복 여부, 하단은 $40.8k(12/5 저점)·$38k",
+  "12월 하순 절세 매도 마감과 Metaplanet·MARA 추가 매도 공시",
+  "2027년 1월 말 양자 내성 제안 초안, 1/18 GENIUS법 시행, 1/27~28 FOMC"
+ ],
+ "scores": {
+  "BTC": {
+   "name_ko": "비트코인",
+   "news": -0.5,
+   "comment": "인상 다음 날 CPI 3.7%와 미국 주식 급락이 겹쳐 실현가 회복 시도가 하루 만에 실패했다. 양자 이전 지연 우려(코어 개발자 매도 예고)와 트레저리 매도까지 더해 뉴스 흐름은 약한 부정이다. MVRV<1·Puell 0.6·장기보유자 원가 하회·대규모 롱 청산 등 바닥권 신호는 쌓였지만, 긴축 정점이 확인되기 전까지 12개월은 추가 하락 꼬리를 둔 바닥 다지기, 36개월은 2028 반감기 전후 회복을 기본으로 본다.",
+   "scenarios": {
+    "bull": {"p": 0.2, "p12": 85000, "p36": 160000, "why": "2027 상반기 인플레 둔화로 추가 인상 철회·ETF 재유입·양자 이전 진척으로 200주선($68.5k) 회복, 2028 반감기 전후 신고가"},
+    "base": {"p": 0.5, "p12": 52000, "p36": 80000, "why": "긴축 정점 확인까지 $35~60k 박스권 바닥 다지기, 실현가(~$51.4k) 안착 뒤 완만한 회복"},
+    "bear": {"p": 0.3, "p12": 26000, "p36": 30000, "why": "2027년 2~3회 추가 인상·주식 약세장·트레저리/채굴사 연쇄 매도·양자 이전 지연으로 과거 약세장 낙폭(−80%) 재현"}
+   }
+  }
+ },
+ "experts": {"summary": "IB 전망은 하향 뒤에도 현재가보다 높다: 스탠다드차타드는 2026년말 $60k·2027년 $100k(양자·AI 리스크로 반토막), 씨티는 12개월 $99.5k, 모건스탠리는 2027 중앙 경로 ~$87k(약세 $25~31k)를 제시한다. 반면 JP모간은 2027 전망에서 비트코인을 빼고 모델 포트폴리오 편입도 하지 않았으며, 인베스코·버리는 버블 붕괴가 진행 중이라고 본다. 온체인 진영(Glassnode)은 장기보유자 원가·실현가 하회를 과거 바닥 패턴으로 해석한다. 우리는 12개월 기본 $52k로 IB보다 보수적이며, 바닥 시점은 연준 긴축 종료와 양자 이전 진척에 달렸다고 본다."},
+ "news": [
+  {"date": "2026-12-10", "company": "BTC", "title": "Bitcoin Price Falls Below $48K as Fed Rate Hike and 3.7% CPI Weigh on Markets", "source": "Bitcoin.com News", "url": "https://news.bitcoin.com/market-updates/bitcoin-price-falls-below-48k-fed-rate-hike-cpi-weigh-markets/", "summary": "11월 CPI는 전년비 3.7%·근원 2.9%로 예상에 부합했지만(전월비 −0.1%, 에너지 −4.6%) 연준의 추가 인상 경로가 유지된다는 해석에 비트코인이 $48k 아래로 밀렸다. 하루 청산 약 $5.3억.", "impact": -1},
+  {"date": "2026-12-10", "company": "INDUSTRY", "title": "Stock market today: Dow falls 1,500 points, S&P 500 and Nasdaq tank as Fed, AI angst returns", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html", "summary": "인상 다음 날 다우 −3% 안팎·나스닥 −2.6%, 엔비디아 −5%대로 11월 저점권. 금리와 AI 신용 우려가 겹친 위험자산 동반 매도에 비트코인도 반등분을 반납했다.", "impact": -1},
+  {"date": "2026-12-10", "company": "BTC", "title": "Bitcoin treasury bust hits Nakamoto and Metaplanet as MARA sells $3 billion", "source": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/11/25/bitcoin-s-2026-treasury-bust-leaves-strategy-below-nav-and-rivals-heading-for-the-exit", "summary": "MARA는 올해 약 40,581 BTC(~$30억)를 팔았고, Metaplanet은 10만 BTC 목표를 철회하며 보유분 15%(약 6,600 BTC) 매도 가능성을 열었다. Strategy는 순자산가치 아래 거래 — 트레저리 기업이 수요에서 공급으로 바뀌는 중.", "impact": -1},
+  {"date": "2026-12-10", "company": "BTC", "title": "Bitcoin long liquidations near $10 billion in Q4, second-highest on record", "source": "The Block", "url": "https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274", "summary": "4분기 롱 청산이 약 $99.7억으로 분기 기준 역대 2위(1위는 2025년 4분기 $126.6억). 다만 Glassnode는 폭락 뒤 미결제약정이 9% 늘어 레버리지 정리가 덜 끝났을 수 있다고 지적했다.", "impact": -0.5},
+  {"date": "2026-12-10", "company": "BTC", "title": "Bitcoin price today: ETFs add $809M in three days as BTC slides after Fed hike", "source": "Invezz", "url": "https://invezz.com/news/2026/12/10/bitcoin-price-today-etfs-add-809m-in-three-days-as-btc-slides-after-fed/", "summary": "현물 ETF가 12/7~9 사흘 연속 +$8.09억(12/9 +$1.77억) 유입됐다. FBTC가 약 95%를 차지하고 IBIT는 +$0.77억에 그쳐 수요 회복 폭은 좁다. 12월 누적은 여전히 약 −$5.7억.", "impact": 0.5},
+  {"date": "2026-12-10", "company": "BTC", "title": "Bitcoin Core developer may sell bitcoin held since 2011 unless security migration advances by March", "source": "The Block", "url": "https://www.theblock.co/news/ecosystems/2026-12-10-bitcoin-core-developer-may-sell-bitcoin-held-since-2011-unless-security-migration-advances-by-march-454244", "summary": "코어 개발자 맷 코랄로가 2027년 3월까지 secp256k1 탈피 이전이 의미 있게 진척되지 않으면 2011년 보유분을 팔겠다고 밝혔다. 양자 리스크가 내부자 시각에서도 가격 할인 요인임을 보여준다.", "impact": -0.5},
+  {"date": "2026-12-10", "company": "BTC", "title": "Strategy and Strive executives say Bitcoin's quantum threat is overblown: StoneX", "source": "The Block", "url": "https://www.theblock.co/news/markets/2026-12-10-strategy-strive-executives-bitcoin-quantum-threat-overblown-stonex-454239", "summary": "세일러 등은 비트코인이 지금은 안전하고 필요하면 2027년 2분기 말까지 이전할 수 있다고 반박했다. 코어 개발자 9명은 1월 말까지 제안 초안을 내기로 했다.", "impact": 0},
+  {"date": "2026-12-10", "company": "BTC", "title": "JPMorgan Leaves Bitcoin Out of Its 2027 Outlook, Weeks After Tipping It to Beat Gold", "source": "Yahoo Finance(BeInCrypto)", "url": "https://finance.yahoo.com/markets/crypto/articles/jpmorgan-leaves-bitcoin-2027-outlook-200000176.html", "summary": "JP모간 2027 전망은 S&P 8,200·금 $4,500을 제시하면서 비트코인은 언급하지 않았다. 10월 장기 자본시장 가정(연 10%)과 달리 모델 포트폴리오에는 여전히 편입하지 않는다.", "impact": -0.5},
+  {"date": "2026-12-10", "company": "BTC", "title": "Bitcoin Price Falls Below $48,000 Overnight, Losing Its Rebound Above $50,000", "source": "Bitcoin Magazine", "url": "https://bitcoinmagazine.com/news/bitcoin-price-falls-below-48000", "summary": "연준 인상 직후 $50k 위로 올라선 반등을 하루 만에 반납했다. 실현가(~$51.4k)·장기보유자 원가(~$48k) 회복에 실패해 바닥 확인이 늦어지고 있다.", "impact": -0.5},
+  {"date": "2026-12-10", "company": "BTC", "title": "Quantum Watch: 35.4% of BTC Supply Has Exposed Public Keys, Binance Research", "source": "CoinGape", "url": "https://coingape.com/quantum-watch-35-4-of-btc-supply-has-exposed-public-keys-binance-research/", "summary": "바이낸스 리서치는 유통량의 35.4%가 공개키 노출 주소에 있다고 추정했다. 바이낸스는 콜드월렛을 미노출 주소로 통합 중이며 고객이 자산을 옮길 필요는 없다고 밝혔다.", "impact": -0.5},
+  {"date": "2026-12-09", "company": "BTC", "title": "Glassnode Says Bitcoin's Oldest Holders Stayed Put Amid Crypto Scare", "source": "The Crypto Times", "url": "https://www.cryptotimes.io/2026/12/09/glassnode-says-bitcoins-oldest-holders-stayed-put-amid-crypto-scare/", "summary": "5년 이상 보유 물량은 양자 공포 매도에도 대부분 움직이지 않았다. 장기보유자 원가(~$47.7k) 하회는 2015·2018·2022 바닥과 같은 패턴이다.", "impact": 0.5},
+  {"date": "2026-12-09", "company": "BTC", "title": "Glassnode reports $2.1B in Bitcoin losses for long-term holders", "source": "CryptoBriefing", "url": "https://cryptobriefing.com/glassnode-bitcoin-long-term-holder-losses/", "summary": "12/5 장기보유자 실현손실 약 $21억(전체 ~$71억의 30%)으로 기록상 최대급 항복. 단기보유자 원가는 ~$69k로 현재가보다 한참 위에 있다.", "impact": 0},
+  {"date": "2026-12-09", "company": "BTC", "title": "Bitcoin Treasury Companies Selling: Metaplanet, GameStop, Strategy", "source": "Forbes", "url": "https://www.forbes.com/sites/murtuza-merchant/2026/12/09/bitcoin-treasury-companies-are-cracking-who-dumps-coins-next/", "summary": "양자 공포 폭락과 연준 인상 뒤 트레저리 기업들의 매도 후보를 점검했다. 다음 매도 주체가 누구인지가 단기 공급 변수다.", "impact": -0.5},
+  {"date": "2026-12-09", "company": "BTC", "title": "Michael Burry's Tax-Loss Warning Puts IBIT's $3.4B Outflows in Focus", "source": "Benzinga", "url": "https://www.benzinga.com/etfs/specialty-etfs/26/12/64004193/michael-burry-tax-loss-warning-puts-blackrock-bitcoin-etf-outflows-in-focus", "summary": "11/20~12/8 IBIT 누적 −$34.1억 유출. 버리는 연말 절세 매도 압력을 경고했다 — 12월 하순까지 ETF 흐름의 변동성 요인.", "impact": -0.5},
+  {"date": "2026-12-09", "company": "BTC", "title": "Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts", "source": "The Block", "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807", "summary": "연준이 트럼프의 인하 요구에도 0.25%p 인상(4.00~4.25%)하자 비트코인 상승분이 줄었다. 점도표는 2027년 2~3회 추가 인상을 시사했다.", "impact": -1},
+  {"date": "2026-12-09", "company": "BTC", "title": "CryptoQuant says bitcoin's price outlook depends on progress toward quantum resistance", "source": "The Block", "url": "https://www.theblock.co/news/markets/2026-12-09-cryptoquant-bitcoin-price-outlook-depends-progress-toward-quantum-resistance-452685", "summary": "CryptoQuant은 양자 내성 업그레이드가 2027년 내내 걸릴 수 있어 가격 전망이 진척에 달렸다고 평가했다.", "impact": -0.5},
+  {"date": "2026-12-09", "company": "BTC", "title": "Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month", "source": "The Block", "url": "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566", "summary": "12/8 +$4.18억으로 10/21 이후 최대 일간 유입(FBTC +$2.98억, IBIT +$1.36억).", "impact": 0.5},
+  {"date": "2026-12-07", "company": "BTC", "title": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record", "source": "The Block", "url": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864", "summary": "12/4로 끝난 주 −$18억으로 주간 역대 2위 유출, 6주 연속 순유출(누적 −$78억). 이후 사흘 유입은 이 중 일부만 되돌렸다.", "impact": -0.5},
+  {"date": "2026-12-04", "company": "BTC", "title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks", "source": "The Block", "url": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663", "summary": "스탠다드차타드는 2026년말 $60k·2027년 $100k·2030년 $250k로 목표를 반토막냈다. 근거는 AI·양자 위협(자기수탁 지갑 약 200만 BTC).", "impact": -0.5}
+ ]
+}
