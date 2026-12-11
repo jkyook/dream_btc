@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-12",
   "items": [
     {"date": "2026-12-04", "org": "스탠다드차타드", "org_type": "해외 IB", "analyst": "Geoff Kendrick", "subject": "BTC",
      "title": "Standard Chartered Cuts Bitcoin Forecast To $60,000", "rating": "", "target_price": 100000, "prior_target": 200000, "currency": "USD",
@@ -64,6 +64,30 @@
     {"date": "2026-12-03", "org": "피델리티", "org_type": "자산운용사", "analyst": "", "subject": "INDUSTRY",
      "title": "Crypto market outlook: What may happen to Bitcoin and other cryptocurrencies in 2027?", "rating": "", "target_price": 0, "prior_target": 0, "currency": "USD",
      "stance": 0, "thesis": "2026년 비트코인이 실질금리(물가연동 10년물)와 역대 가장 강하게 연동돼, 2027년 가격도 거시 유동성·금리 환경에 크게 좌우될 것으로 봤다.",
-     "key_numbers": "BTC 시총-실질 10년물 금리 상관 0.6 초과(역대 최고)", "url": "https://www.fidelity.com/learning-center/trading-investing/crypto-outlook"}
+     "key_numbers": "BTC 시총-실질 10년물 금리 상관 0.6 초과(역대 최고)", "url": "https://www.fidelity.com/learning-center/trading-investing/crypto-outlook"},
+    {"date": "2026-12-07", "org": "StoneX", "org_type": "해외 IB", "analyst": "Fawad Razaqzada", "subject": "BTC",
+     "title": "Bitcoin forecast: BTC relief rally follows brutal quantum-fuelled sell-off", "rating": "", "target_price": 0, "prior_target": 0, "currency": "USD",
+     "stance": -1, "thesis": "$41K 직전에서의 반등은 디레버리징 뒤 안도 랠리일 뿐 추세 전환이 아니며, $57,700~$60,000 아래에 머무는 한 단기 하방 우위로 본다. 매도는 양자 우려·45억 달러 이상 청산·현물 ETF 유출이 겹친 결과이고 양자 위협 자체는 장기 과제라고 봤다.",
+     "key_numbers": "지지 $47,000·$46,000·$45,000, 161.8% 확장 $39,400, $60,000 회복 시에만 시각 변경", "url": "https://www.stonex.com/en-gb/news-and-analysis/bitcoin-forecast-btc-relief-rally-follows-brutal-quantum-fuelled-sell-off/"},
+    {"date": "2026-12-07", "org": "코인셰어즈", "org_type": "자산운용사", "analyst": "James Butterfill", "subject": "INDUSTRY",
+     "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare", "rating": "", "target_price": 0, "prior_target": 0, "currency": "USD",
+     "stance": 0, "thesis": "미국 현물 비트코인 ETF 순자산이 양자·AI 우려로 1주 만에 21% 넘게 줄었지만, 코인셰어즈는 이 경고가 비트코인 투자 논리를 바꾸지 않으며 어려운 부분은 기술이 아니라 거버넌스와 마이그레이션이라고 평가했다.",
+     "key_numbers": "미국 현물 BTC ETF 순자산 $56B(주간 -21%), 주간 순유출 $1.8B", "url": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears"},
+    {"date": "2026-12-09", "org": "CryptoQuant", "org_type": "조사기관", "analyst": "Julio Moreno", "subject": "BTC",
+     "title": "CryptoQuant says bitcoin's price outlook depends on progress toward quantum resistance", "rating": "", "target_price": 0, "prior_target": 0, "currency": "USD",
+     "stance": -1, "thesis": "비트코인 가격 전망은 양자내성 암호 전환의 진척에 크게 달려 있으며, 암호에 임박한 위협은 없지만 AI 관련 우려로 투자자들이 위험회피 국면에 들어갔다. 전면 업그레이드에는 2027년 내내 또는 그 이상 걸릴 수 있다고 봤다.",
+     "key_numbers": "12/5 저점 $40,800, 실현가격 약 $51,800", "url": "https://theblock.co/news/markets/2026-12-09-cryptoquant-bitcoin-price-outlook-depends-progress-toward-quantum-resistance-452685"},
+    {"date": "2026-12-10", "org": "그레이스케일", "org_type": "자산운용사", "analyst": "Zach Pandl, Michael Zhao, Charlie Perkins", "subject": "INDUSTRY",
+     "title": "2027 Digital Asset Outlook: The Future Will Be Tokenized", "rating": "", "target_price": 0, "prior_target": 0, "currency": "USD",
+     "stance": 1, "thesis": "2027년 토큰화 자산이 급격히 확대될 것으로 보며, 주요 가상자산이 고점 대비 절반 이상 하락해 중장기 보유자에게 매력적인 진입 구간이라고 판단했다. 양자컴퓨팅과 AI 기반 사이버공격을 주요 위험으로 꼽았다.",
+     "key_numbers": "옵션 내재확률 2027년말 $100,000 도달 28%·$120,000 16%·$50,000 73%(그레이스케일은 '지나치게 보수적'이라 평가)", "url": "https://www.tokenpost.com/news/insights/73334"},
+    {"date": "2026-12-11", "org": "TD 코웬", "org_type": "해외 IB", "analyst": "Lance Vitanza", "subject": "BTC",
+     "title": "TD Cowen Cuts 2027 Bitcoin Target to $104,000 After Quantum Selloff", "rating": "", "target_price": 104038, "prior_target": 159159, "currency": "USD",
+     "stance": 1, "thesis": "양자 관련 매도로 출발점이 낮아져 2027년말 목표를 내렸을 뿐 네트워크가 훼손됐다고 보지는 않으며 전망은 여전히 건설적이다. 다만 회복은 양자내성 보안 진척에 달렸고, 2027년 프로토콜 합의·2028년 마이그레이션을 예상했다.",
+     "key_numbers": "2027년말 $104,038(종전 $159,159), 2028년말 $181,963, 2029년말 $276,233", "url": "https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target"},
+    {"date": "2026-12-11", "org": "코인셰어즈", "org_type": "자산운용사", "analyst": "James Butterfill", "subject": "BTC",
+     "title": "Bitcoin Price Prediction: Can BTC Recover After Its 2026 Crash? (CoinShares Dec 11 market update)", "rating": "", "target_price": 0, "prior_target": 0, "currency": "USD",
+     "stance": 0, "thesis": "MVRV 약 0.92, RSI 30 하회 등 밸류에이션 지표가 과거 약세장 저점과 비슷해 장기적으로는 건설적이지만, 어느 신호도 사이클 바닥을 확정하지 않는다. 회복은 연준, ETF 흐름, $45,000 지지 여부에 달렸다고 봤다.",
+     "key_numbers": "MVRV 약 0.92, 12/5 저점 $41,310, 지지 $45,000", "url": "https://www.thecoinrepublic.com/2026/12/11/bitcoin-price-prediction-can-btc-recover-after-its-2026-crash/"}
   ]
 }
