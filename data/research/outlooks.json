@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "items": [
     {"date": "2026-12-04", "org": "스탠다드차타드", "org_type": "해외 IB", "analyst": "Geoff Kendrick", "subject": "BTC",
      "title": "Standard Chartered Cuts Bitcoin Forecast To $60,000", "rating": "", "target_price": 100000, "prior_target": 200000, "currency": "USD",
@@ -88,6 +88,34 @@
     {"date": "2026-12-11", "org": "코인셰어즈", "org_type": "자산운용사", "analyst": "James Butterfill", "subject": "BTC",
      "title": "Bitcoin Price Prediction: Can BTC Recover After Its 2026 Crash? (CoinShares Dec 11 market update)", "rating": "", "target_price": 0, "prior_target": 0, "currency": "USD",
      "stance": 0, "thesis": "MVRV 약 0.92, RSI 30 하회 등 밸류에이션 지표가 과거 약세장 저점과 비슷해 장기적으로는 건설적이지만, 어느 신호도 사이클 바닥을 확정하지 않는다. 회복은 연준, ETF 흐름, $45,000 지지 여부에 달렸다고 봤다.",
-     "key_numbers": "MVRV 약 0.92, 12/5 저점 $41,310, 지지 $45,000", "url": "https://www.thecoinrepublic.com/2026/12/11/bitcoin-price-prediction-can-btc-recover-after-its-2026-crash/"}
+     "key_numbers": "MVRV 약 0.92, 12/5 저점 $41,310, 지지 $45,000", "url": "https://www.thecoinrepublic.com/2026/12/11/bitcoin-price-prediction-can-btc-recover-after-its-2026-crash/"},
+    {"date": "2026-12-08", "org": "모건스탠리", "org_type": "해외 IB", "analyst": "Felix Stratmann", "subject": "BTC",
+     "title": "Morgan Stanley Sees Bitcoin Upside, But The Firm That Called Its 2022 Crash Disagrees", "rating": "", "target_price": 87000, "prior_target": 0, "currency": "USD",
+     "stance": 1, "thesis": "과거 약세장이 고점 후 363~409일 만에 바닥을 찍은 4년 주기 타이밍상 회복 국면이 가까워졌고, 주식·신용시장이 개선되면 2027년 비트코인이 $87,000까지 회복할 수 있다고 본다. 다만 MVRV와 기관 자금 흐름으로 보면 바닥은 아직 확인되지 않았다고 경고했다.",
+     "key_numbers": "2027 중앙경로 $87,000, 중간 50% 범위 $51,000~$116,000, 위험선호 $105,000 / 위험회피 $58,000, 최악 $25,000~$31,000, MVRV 1.14(과거 바닥 0.82~0.89), 연간 손실 확률 약 33%", "url": "https://www.mitrade.com/insights/news/live-news/article-3-2303370-20261208"},
+    {"date": "2026-12-08", "org": "인베스코", "org_type": "자산운용사", "analyst": "", "subject": "BTC",
+     "title": "Invesco warns Bitcoin could fall further after 66% crash", "rating": "", "target_price": 0, "prior_target": 0, "currency": "USD",
+     "stance": -1, "thesis": "과거 버블 15개의 패턴으로 비교하면 비트코인은 고점 대비 약 66% 하락해 전형적인 버블 붕괴 경로의 4분의 3쯤에 와 있어 추가 하락 여지가 남아 있다고 본다(가격·시점 예측이 아니라 패턴 비교 도구).",
+     "key_numbers": "고점 대비 -66%, 버블 붕괴 경로 약 3/4 진행", "url": "https://cryptobriefing.com/invesco-warns-bitcoin-could-fall-further/"},
+    {"date": "2026-12-08", "org": "코인셰어즈", "org_type": "자산운용사", "analyst": "Marc des Ligneris", "subject": "BTC",
+     "title": "Analysts split on bitcoin outlook as year-end rally hopes meet warnings of further losses", "rating": "", "target_price": 0, "prior_target": 0, "currency": "USD",
+     "stance": 1, "thesis": "지난주 대규모 청산 이후 장기 보유자가 다시 매집을 시작했고 투자자들이 하방 보호 대신 콜옵션을 사고 있어 연말 반등을 예상한다.",
+     "key_numbers": "", "url": "https://theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245"},
+    {"date": "2026-12-08", "org": "비트파이넥스", "org_type": "조사기관", "analyst": "", "subject": "BTC",
+     "title": "Bitcoin could test $36K before finding a bottom: Bitfinex", "rating": "", "target_price": 0, "prior_target": 0, "currency": "USD",
+     "stance": -1, "thesis": "2018·2022년 바닥이 실현가격보다 각각 약 30%·24% 아래였던 점을 적용하면 공정가치는 $36,000~$40,000 구간이며, 바닥은 아직 확인되지 않았다고 본다.",
+     "key_numbers": "공정가치 $36,000~$40,000, 밸런스드 프라이스 약 $36,500", "url": "https://alpha-maven.com/story/crypto/bitcoin-could-test-36k-before-finding-a-bottom-bitfinex-wwwtmgmcom"},
+    {"date": "2026-12-09", "org": "K33 Research", "org_type": "조사기관", "analyst": "Vetle Lunde", "subject": "BTC",
+     "title": "Bitcoin likely hit cycle low in last week's selloff, K33 says, as price rebounds toward $50,000 ahead of Fed decision", "rating": "", "target_price": 0, "prior_target": 0, "currency": "USD",
+     "stance": 1, "thesis": "12월 4일 200주 이동평균 대비 할인율이 39%로 2022년 11월 바닥보다 깊어진 항복 신호가 나와 사이클 저점이 형성됐을 가능성이 높으며, 다음 국면은 등락을 거듭하는 횡보가 유력하다고 본다.",
+     "key_numbers": "200주 이평 대비 -39%(사상 최대 할인)", "url": "https://theblock.co/news/markets/2026-12-09-bitcoin-likely-hit-cycle-low-in-last-weeks-selloff-k33-says-as-price-rebounds-toward-50000-ahead-of-fed-decision-452605"},
+    {"date": "2026-12-09", "org": "Glassnode", "org_type": "조사기관", "analyst": "", "subject": "BTC",
+     "title": "Glassnode weekly: record realized losses, 5 of 9 bottoming signals triggered", "rating": "", "target_price": 0, "prior_target": 0, "currency": "USD",
+     "stance": 0, "thesis": "12월 4일 종가가 이번 사이클 들어 처음 실현가격 아래로 내려가고 실현손실이 사상 최대를 기록하는 등 항복이 나타났지만, 바닥을 확정하려면 거시 디레버리징과 신규 매수세가 더 필요하다고 본다.",
+     "key_numbers": "12/6까지 7일 실현손실 $16.4B(사상 최대), 12/5까지 3일 거래소 순유입 67,000 BTC(2022년 7월 이후 최대), 바닥 신호 9개 중 5개 충족", "url": "https://techflowpost.com/en-US/article/36051/glassnode-glassnode-164"},
+    {"date": "2026-12-10", "org": "21Shares", "org_type": "자산운용사", "analyst": "Matt Mena", "subject": "BTC",
+     "title": "Bitcoin, crypto market hold steady as Fed delivers widely expected rate hike", "rating": "", "target_price": 0, "prior_target": 0, "currency": "USD",
+     "stance": -1, "thesis": "연준이 금리를 4~4.25%로 올린 뒤 다음 시험대는 CPI이며, 물가가 예상보다 높게 나오면 $48,000 지지선이 흔들리고 $38,800까지 밀릴 수 있다고 본다.",
+     "key_numbers": "지지 $48,000, 하방 $38,800, 연준 기준금리 4.00~4.25%", "url": "https://fxstreet.com/cryptocurrencies/news/bitcoin-crypto-market-hold-steady-as-fed-delivers-widely-expected-rate-hike-202612100145"}
   ]
 }
