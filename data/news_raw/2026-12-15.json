@@ -1,0 +1,807 @@
+{
+ "collected_at": "2026-12-15T08:45:17",
+ "by_key": {
+  "BTC": [
+   {
+    "title": "Bitcoin (BTC-USD) Today: What’s Driving the Cryptocurrency’s Price and What Investors Should Watch Next",
+    "source": "Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUWpXVWdoZkg0X2ZGMXdrT2UyRDdCWExza3FOZVl0M1NYbmFTUHlLZ1VsbzRTcHY4UVUtZ1duX0VnZ2w4dTNDeFJVQWdNOVRPWjlCVGtyLVFoVnYwX3lxcWtMMWtPZGV5NUU4SjcwTk1wYWcxT2JaMFVQWEhPV04wYjJ6QVRCRExMRl9LUEdmZnRQWkttdVo4ZV9R?oc=5",
+    "published": "Mon, 14 Dec 2026 14:30:51 GMT"
+   },
+   {
+    "title": "Mapping the Market: Bitcoin on the verge of bigger losses",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOanpxRUFLUHBMZjhTWWZjYmtfbUloRUhqQWIwWXhqYXVPTTJTeG5UeDUxNUhVdEt3YVY5WkVfSy02Wks1Ni1OZUp2bzA4SVVFQlRGQW5oUEo1TmZuMmtSZXNNekxRRWlWV21VWUUyWXRsU3dxWjREaXdzbEJXTDZxemZaaw?oc=5",
+    "published": "Mon, 14 Dec 2026 11:05:49 GMT"
+   },
+   {
+    "title": "Current price of Bitcoin for December 14, 2026",
+    "source": "Fortune",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11ZUt1bVQ1eGlBdkRFNWtlX0hWZjNoVHJ5Q1hWUjFDdXZPSHo4V0JOSU5aRmplTEM1b05wNzhEMS1FNUZFTlVrWVZ3UmYtVFJJbzB2enFKNEJkalhBTlhFaUhmR0I1QUE?oc=5",
+    "published": "Mon, 14 Dec 2026 18:33:04 GMT"
+   },
+   {
+    "title": "Bitcoin price today, BTC to USD live price, marketcap and chart",
+    "source": "CoinMarketCap",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ldXltRXZTakZoYUpJWXFZdnpLS3dHMFYxRXFKSlJWQVVwYXQteWFuOXV2aW15WURqNERmdlpyZW1lb0xfbTF5OXVmOW40MUQtXzlNckJHNzI?oc=5",
+    "published": "Sun, 13 Dec 2026 20:11:56 GMT"
+   },
+   {
+    "title": "Bitcoin forecast: quantum computing fears drag BTC to $50,000",
+    "source": "www.stonex.com",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWl9LWjFNdXRoNmxjSEJlS2Y5a0d0Ui1lZ2JsOHNSQWxxVlVTOXl6RWVIaWFKV1dwZGZxeE10SXJveDJobWdtdHdidGpyV29UODR6akRJQlVFaXhKYmU3dVRtVEVpaGN0S21Sa0RpTzBKdW1qWFU1OG4zMTMyMzl4UUJiNFJWd1pXS3dJeVVjdTY1NVpBcGlyTU9mWDlLX3JHa09lcWVFRzd3YVU?oc=5",
+    "published": "Mon, 14 Dec 2026 14:43:46 GMT"
+   },
+   {
+    "title": "Bitcoin Price Today: $46,921 at 3:07 PM UTC, Dec. 14",
+    "source": "shattered.io",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVjdzbXlKZmtTemd5Y0xoSFNTblhiUEJOYkg2R1U3TkVydWQ1X080SjlNZWVTWTNtcmVsNUhaVzQ0VHpPckJ2bzBhYXI3cEtnVU1ucDdEVVdvaFNSU3l1Y3FCOXBXTlZhNFlrblhqRzRFY1BXaGNieXBfbVJhekpvVDdqSHlxWmh6OXhxLVEzc1p3dw?oc=5",
+    "published": "Mon, 14 Dec 2026 15:07:00 GMT"
+   },
+   {
+    "title": "BTC price range on Dec 14, 2026 at 7pm EST Prediction Market",
+    "source": "Robinhood",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSVhqcXI4VjJjUTB2cHJRY3pRNHBWZWNuUVFRQ21QU0pld2dxNEk0YTNaaXc2SGZ5NHdHYmZWemVLSGNBeGp5TDVVSy1LTzBNSEJSVm1WQ2trNFh4VlpXQ25uMy16ZkZVQ2RlYjl6Y1pZY2h5VFpheHlzMGhsQzdMeGlQTW9uTFVfXzY1VjVQN1BUS0xMekVSSjBRVXphcGlBR0RRa2pfYnpTdzJJN2hxa1BaTFZKZw?oc=5",
+    "published": "Mon, 14 Dec 2026 23:12:28 GMT"
+   },
+   {
+    "title": "Bitcoin Price Prediction: EOY Rally in Sight as Mega Whales Buy 430,000 BTC",
+    "source": "FXEmpire",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRU42Mk1ya3VTWW1mZGxvbmZNU1lJckdFT3N6QXpNMHVYM3EzcjFBTVFsck5yd18zSWxCNnQtWUp4ckUyQ0Z0U0ROVWxmdElXMUt1RGtmMEpTVF9aZlVVMHFVWlZxU1ptU0NWSlRadVhHVXBveWpPNEJ3eC1EdTFXOFlpdWY0cGxvbGVPMHZUbTR4MDlpNHVIY3NNcG1jbnQ5YmYybTNsVVNQUHFxZU9IVXdEcWx0Rk9BSVpENjZEbXFKZw?oc=5",
+    "published": "Mon, 14 Dec 2026 14:03:53 GMT"
+   },
+   {
+    "title": "Bitcoin Price Falls to $45,000 in Evening Selloff, Erasing Last Week’s Gain",
+    "source": "Bitcoin Magazine",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5MODNkQm5kUmZhdEZNR19ab0FHeDhTSk5zTmJNYWg0YWZVSUFXZkdSNDl4cjFLVHNuZEswOWV5a2FGSTJlWXJyNDhTR2d3Y2k1aktLOG1ycHhaSnZQUmoyTm9TczJYRGtrYU9sY3pXRHl5UQ?oc=5",
+    "published": "Mon, 14 Dec 2026 23:10:24 GMT"
+   },
+   {
+    "title": "Bitcoin (BTC) Price Rebounds to $51,000 as Rare Bottom Signal Faces CPI Test",
+    "source": "InsuranceNewsNet",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRVdNN3VaMURCNDdqQmpFSDJmZXhGeXJ4WGFZbGg0c1RqalByRFA1ODUwWEJKQmVCVXV2WXRLeFpPNWRwZi1XRDdxNGJ4QlNhUjlld1FPTV9rM3pldVJfdG1XS3A3T296cDBSYjVXM2VaYWJYTWthNnEwTFVuX0JhOXREUEZCS2E1WjlwNmRmOEo3cnZscEg3RHdaaUNxMWV3OS1pcGltUEYxTFRQX0dN?oc=5",
+    "published": "Mon, 14 Dec 2026 21:38:32 GMT"
+   },
+   {
+    "title": "5 key events that could trigger Bitcoin price volatility: Crypto week ahead",
+    "source": "Crypto News",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kdWxYODNvZzdER0s3SnN0Nl85YlNxQnd6UU1EZHJIbFFyYy1tckdlb1RndXh4emt2UGJ5UEMzdjRrVHNqU1VXZVgydWdYMnRNdVRkY2VIWVllWUlEcnNRREs3Tk12WEdfRWQzb3Bmbl8?oc=5",
+    "published": "Mon, 14 Dec 2026 07:50:00 GMT"
+   },
+   {
+    "title": "Bitcoin falls below $47,000 as traders price in more Fed rate hikes",
+    "source": "Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVHUwSWl6UVZZNUt4MEw3el9JbFY4VGZoWkxFTEFHaC1lZncyd01meENKZjkyTGZVTERYVEtPMFdqMV9jZGVVYWg3VFlkOWhmRXYyLW0zOHMxV1g4dzc4b1M4Vi1DVTZxQmtNZTc0SU5hOXZtNHB2YUxKQlNnWm9Ob29kd3ZEc2F6SmgyaVBJMGwtNTJ4aGhNNTBsdl9MaUlDN3dsWktYZWc2MmF4QlI1SWFibEIwUWZBaU0zVnQ0QU5KeEtnUFNmcHNJLTZVdHNfcEFr?oc=5",
+    "published": "Mon, 14 Dec 2026 15:05:00 GMT"
+   },
+   {
+    "title": "BTC price at 7 PM EST on Dec 14, 2026",
+    "source": "Robinhood",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc013V1BlU0ZydlljY24wcExMVTZrOHhBMkItNkNBbHV2dWxpclU2YW1JQlF5LWRlekRSSHRnM0p0MERLSWh5Qlk4SGRjcXVZZmVfbG5USkdEUk5iNXFKcjlMZmJqeTRwU3IybHFzRWp5dUhsaFNZVzFvbWtkVG5zS2xkWUpqOFpGMFJjNDFITTg5S0NzSkY5UXdna015dHpla0IwOXh5MVBjZEk1dEww?oc=5",
+    "published": "Mon, 14 Dec 2026 23:06:35 GMT"
+   },
+   {
+    "title": "Bitcoin Price Falls Back Below $47,000 After First Weekly Gain in 10 Weeks",
+    "source": "Bitcoin Magazine",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5sQmZOWmdpWHRQdWUtNVFQUEJpc2I0SjVESW9GUnVtSU5DaGRab2RKejRScXhicThQMUcxbERnZVZ5R2ROdHJfWFIyNy1QY2ZtZmJVU2ZrQTh0THgyNU9pdjBhVFl4Yzl1YjVsb21hSUhfOGkwTVU3ZUtMU28?oc=5",
+    "published": "Mon, 14 Dec 2026 13:28:52 GMT"
+   },
+   {
+    "title": "Why the Gold Price, Bitcoin and U.S. Stocks Are Falling Together",
+    "source": "StoneX",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ1Y2M2pyWHV0Q28zR2pISE9BZ0JEOXNpVlYwelNjMXBVRkJDMVpBdm9MNmg3NUNXd0p5a1BQendlb2NhNFJTQkpUR0Z1Ul8wRXlaRXdMSVpRYlk2Uy1idjdWRElFVzRBVEtkZzdBUFNDdG9NX3BHNllCcl9URDdhOTJETTRWR3pseEN4QTFsQ1JQWXhtUDQ5QW5JbExuR1E?oc=5",
+    "published": "Mon, 14 Dec 2026 11:59:00 GMT"
+   },
+   {
+    "title": "[시세] 비트코인(BTC) 밀려났다…4만 7,100달러 지킬까",
+    "source": "코인리더스",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBVR0pKZkhULVRyb2hDM2t4cnVGNW1iMnU1YW5KUlFtY3JyZUl0d0xJWUoySzRBeFBwVTJMeS1FN0tDUDY2cHdOY3RR?oc=5",
+    "published": "Mon, 14 Dec 2026 06:01:49 GMT"
+   },
+   {
+    "title": "25일 16조 원대 비트코인 옵션 만기 도래…맥스페인과 현 시세 30% 이상 괴리에 변동성 경계",
+    "source": "블록체인투데이",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5EZmdsNHRieTZJRTRhYTliWGxlOFZHZndySnZxX0Z1YWpEVHd6c3llRXVGZDRDQ3JFZzdDVGdFX3dkVkgwWU95Qml1TWxrUkhKUzBMR3ZlS3JzR3BrcHVkVmxBQjlwN1pPNHdYMkpTcmw?oc=5",
+    "published": "Mon, 14 Dec 2026 23:15:00 GMT"
+   },
+   {
+    "title": "비트코인 4만6000달러 대…코인 동반 하락장",
+    "source": "이투데이",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMbXdMWC0wZHhYdE9fOC16b3RMa2RCUnhBU0luNnctMUtDNUg4RTZMbDFzLW9YLURGU0RSWlBvd2Y1TGFrTnlYVDdmREJQUzZzenA1ag?oc=5",
+    "published": "Mon, 14 Dec 2026 21:39:00 GMT"
+   },
+   {
+    "title": "[ETH/USDT] 시세 급하락 (바이낸스)",
+    "source": "블루밍비트",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jX3JkQ1B6cms0Wmh3UW1zcU5NV0dfbWZOMTNwOHozUHR4R0dtWVFxUlVMMUlDQXN3REFKSGxadjJ2SXJWc2dPWldMX3NwbERo?oc=5",
+    "published": "Mon, 14 Dec 2026 22:34:19 GMT"
+   },
+   {
+    "title": "\"63% 급락했는데 더?\" 월가 자금도 싹 빠진다...비트코인 하락 공포",
+    "source": "머니투데이",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XZUhVUURJUEs3ZkZROFRmNzBkRFJLNGFwYV92N3JYVHFTbkdLWlN0RHItc1pEa0JQMkhsY1ZlZXUxa1dZUXlYV3pfUjBrVG5hSzZaSXNtSThEeEZSdnA2VWZDNU4zOVk30gFuQVVfeXFMUGFELXByalFkZGFTaURDZHVZQnpkMmQtRTliWEpyY0JtU19GWVY3MURrMWFQLUU5UkFOUVhoTXZUMl9RZ3hOaFdqQmhCT0NWVV82TjFnQUs4OGN1V0JKQ2ZqQVo1dTQxb0p3ZHFYRVE?oc=5",
+    "published": "Sun, 13 Dec 2026 06:06:57 GMT"
+   },
+   {
+    "title": "2026 비트코인 투자 전략...급락장 분할매수·현금 비중 중요, 시세 전망은 : 일반",
+    "source": "크리스천투데이",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1tSUlZVkVGNFV3R3Zqc1I2QlBsR0RySlI4SzU2ZUtQLWRySkFKcWNuenhsSGYwbl9WNDlNNjUtQWJINE9sRTBtTzdFd29uWUV0WElTMDZUSQ?oc=5",
+    "published": "Mon, 14 Dec 2026 03:11:10 GMT"
+   },
+   {
+    "title": "비트코인·이더리움·리플 줄줄이 약세… 코인시장 매도 압력 확대",
+    "source": "핀포인트뉴스",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94WF91Uk13V2I2LVhaRFZrbHFTd0FkTTFvWFRqYU0xYkk5d0NsaW5LMHUtZUplTnVHU3VmR0JMN0NkU0tjRXZoRlQ2UzNRVDd2LVFrc3BzTVJBRE4xX184VzQ1bnRocndxR1NQTHZieVVWZjDSAXdBVV95cUxONFNkTHdKTlBEZ1lOaXlwN2xFcFlTY1BzbVNxVUppT3k3T3I2LXVNVnRMTGpXbGphUU82dWJOQTlFX0RnWWpOY0NYb1ZEclJUakVhaVlFOV9NRE80VG5UWUZ3a3duTHh3VVpya3pybEVwSzkxSkRodw?oc=5",
+    "published": "Mon, 14 Dec 2026 19:54:35 GMT"
+   },
+   {
+    "title": "코인 시장 60% 쥔 4050…비트코인 가격은 ‘반토막’",
+    "source": "www.dt.co.kr",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9OcF9mbnNwVktRb3RndW1DclljMjF0SUxSYVJqdWZ5RHFEZDhXZnZ1Qm5YWjlhQmJHaVZhVm9LU1RYQlFMdlBNQjRlZFc4QQ?oc=5",
+    "published": "Mon, 14 Dec 2026 00:40:44 GMT"
+   },
+   {
+    "title": "TAO, CMC 데이터에서 비트코인의 일일 흐름과 반대로 +5.69% 움직임 | 주요 뉴스 | 코인마켓캡",
+    "source": "CoinMarketCap",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAyTUhyRnJRel9xLXhUX214Z1VpZmFoNXNTbWc3YkdWWmtmRFdiMmRxM0Q0TGtHNUJLTGpLckUwQVVnUExCdk5USF9jQ1RfRUxfdHJHOW02eE9qc0sxMkdBdjBuejlFVS1CR3E1Z0wwUUxNakJ2?oc=5",
+    "published": "Mon, 14 Dec 2026 15:33:00 GMT"
+   },
+   {
+    "title": "[Weekly Coin] 보안 우려 완화에 한숨 돌린 비트코인",
+    "source": "시사저널e",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01Z3ZWM3k4VXJCN253Q0xTMmRmQXN5SzhDSlBfdUt3SUdfVHY3OGxFR19MOFN5blA5RGVRNmFQU24yaXROM2tHWlQ2Sml6TTVJaFRuZmNrU04tQTBwWGlvSHVhajFGZHU5cC1OUWVnMlBYNDQ3Z2fSAXZBVV95cUxNNWd2VjN5OFVyQjdud0NMUzJkZkFzeUs4Q0pQX3VLd0lHX1R2NzhsRUdfTDhTeW5QOURlUTZhUFNuMml0TjNrR1pUNkppek01SWhUbmZja1NOLUEwcFhpb0h1YWoxRmR1OXAtTlFlZzJQWDQ0N2dn?oc=5",
+    "published": "Sun, 13 Dec 2026 04:51:52 GMT"
+   },
+   {
+    "title": "[12월 14일 코인 가격] 비트코인 1.33%↓, 파이코인 14.18% 급등",
+    "source": "IT타임스",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ELXhNNG9iLXFKSjJvR1Q4Q1NyV0Q1RjUxNnNOYnZtMXZPYVRRcm0tVklTX25MQ3N4bDhOSUJkM1lVY2cxRHBxcERFd2VudHV4X1NRYlhGYlJ6bkJTY0pUR0kzSi1OdVdv?oc=5",
+    "published": "Mon, 14 Dec 2026 02:16:17 GMT"
+   },
+   {
+    "title": "[시세] 비트코인(BTC) 반등 제동…4만 8,661달러 넘을까",
+    "source": "코인리더스",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5zWTVPMWNoZ3U1VVIyX3pKWFhMaTBmMTR0Q3BFN2pJRG4tYjNWRG93czZ6SnNKcWExS0F0R0xnTWZuVkU4dWplUzVB?oc=5",
+    "published": "Mon, 14 Dec 2026 00:10:49 GMT"
+   },
+   {
+    "title": "[시세] 비트코인(BTC) 반등…4만 8,235달러 지킬까",
+    "source": "코인리더스",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA4ZTNmWVZSUlV3Ml96b2drUUJjZ29hZkJCNWpxWFE0R2ZKbEt6eDBJTXBxV3drdkpmVnRSWkU0bGhNdnhjVDI2cTRn?oc=5",
+    "published": "Sun, 13 Dec 2026 06:02:42 GMT"
+   },
+   {
+    "title": "[시세] 비트코인(BTC) 반등…4만 7,980달러 넘을까",
+    "source": "코인리더스",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBxaVdJVUdVS2Zfd2lreWxQYWNkaUo1Zmt3YUJGTVRHMTdFaS1XbGlqTlRmaXA0aFVjMURwN2ZMaUFLeXZ1b08tTk53?oc=5",
+    "published": "Sat, 12 Dec 2026 06:01:44 GMT"
+   },
+   {
+    "title": "[시세] 이더리움(ETH) ETF 유출…1,468.37달러 지킬까",
+    "source": "코인리더스",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9aRVB4VW5UN2VHR295T1l5WjF4dnZUQmZXTXYxcWNfSWdfNHlTMl9CNHM5dWlubkY5TUt2ZTVDc2VWZjRQTnJBSmJB?oc=5",
+    "published": "Mon, 14 Dec 2026 06:07:14 GMT"
+   }
+  ],
+  "INDUSTRY": [
+   {
+    "title": "Cowen’s Top Bitcoin Price Prediction: Can It Fall To $39K Before A Bounce?",
+    "source": "Coinpedia",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQ01zM2luMWZfeUNjckVsZThOeHlHNTR3Q0sya3VITmczX0g5NWZQRnJ0dWdLMmdOSEZESHpRTWZPRkhXZXpCWTVoTnRBWllrcnBUMnNrRmY1aW1zd21ob2RRMW1mcG9TZkVmMDh5UVFwcVQ0Tm5UV0xZdEtqaWkyYzdkeThZWjdLdWU5Z0hDdEV5bFhwQW9YaHpmdno3dlNzS1VHQU5XMEpGT09v0gGyAUFVX3lxTFBnNjJOWC02Z1dwSkhRZkdjelZwNndzN0NEdkdtMEtTVmc0QzBPUjZqZUQyZGJNV0lhSnV5Q01iSEdLTENjb0sxZFJaMHltT2FVWmFXQUZ0OW54dDItS0x0UTdhZTYzMG43QkxYU25MSzlwY01FM2tsUGRieVNpVGZFaVNQLUJudHgzOUg4eTV6andTbnpOVmZZUEwySk9PWkQ5dGhoR1NNWVJuZjBVYTJtM2c?oc=5",
+    "published": "Mon, 14 Dec 2026 11:44:17 GMT"
+   },
+   {
+    "title": "Analyst Who Nailed Bitcoin's Drop Raises His XRP Price Target",
+    "source": "Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVEZoTVZWUVBTVmRHMmpUNS1nX0l3N0ZfVXEyb1BEdXAtYmxSVDJocU9wRUlaRW9tUXpoUEJ0WmhvRnlGWFNDdWNVZFdDLWFFVWp1WGdSTHlfWUdZSnB4WG13Z1NtMXVvelJEeExMNzhQbjd2LVJkZFd0QThyRXhTcV81a3JlM05pdkNjcDk4VW90Y3hhWUVFYkFlUXlMVWRxYmc?oc=5",
+    "published": "Mon, 14 Dec 2026 20:00:00 GMT"
+   },
+   {
+    "title": "Bitcoin Price Prediction: Could BTC Retest Its $41,348 Cycle Low?",
+    "source": "Coinpaper",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVUxEMjNPc0hEZTM2ZWszMDVDZ255ZUdKVnBsNW9ocTh2UUFFWWlKZUUtZnh5QmNrclNBMWhmWnBrWmJ4c3RXMm96TXZWYzYxLTFvRE5RazZwYURsTEtjbGREckc4aFNnVV9SU1MtRDBjeFpxdWU2SVg4cFdsemRUX241QkgzNDhHV01RZTM4MjNuTlct?oc=5",
+    "published": "Mon, 14 Dec 2026 14:35:33 GMT"
+   },
+   {
+    "title": "Cryptocurrencies Price Prediction: Bitcoin, XRP & Dogecoin – American Wrap 14 December",
+    "source": "FXStreet",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQc0JoZHNQWHNNaEhmSzQ5enpkNmxkX3ZkRU42eV9yR0FMLUh6VmZBUV9icUFpenhpOHlBVU1DMVpsbWJIQ3pLMEdPbkVtOGp6Tlc1WElLdUNDUlVHOVBOWmZqc0l2eVZRdkQwRlFPd3ZCNElyVl81dlBPODRrSTlia3F0UlNlc0NSNnFrMTY2SFFkNXlHeHBORGxsX2tXNXNEeERjSGhFWHZvdjVJU2JsczN5Z1hCSXNkT0cyREJnaXA5R0ZJcWY0SEZHd2NGVzgtVDRqRFlBaw?oc=5",
+    "published": "Mon, 14 Dec 2026 18:03:30 GMT"
+   },
+   {
+    "title": "Bitcoin Price Prediction: Dormant Wallet Awakens With $186M Transfer as BTC Recovery Weakens",
+    "source": "Cryptonews.net",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9TOFQ2TUxsdGh4OG5ycGhkdHhRRGhYUGhKSjRNcmlTUmE5aUQwT25KT2I3ZEp6dFZ2a1pndDNzczdZdHlMaFZtLVBickZCRW9NcUhjOWt2czY?oc=5",
+    "published": "Mon, 14 Dec 2026 22:02:28 GMT"
+   },
+   {
+    "title": "Bitcoin’s forced selling is over, says analyst who called the crash from $126,000",
+    "source": "CoinDesk",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWXRSa0JUWXRvallSVWRaR19GLXg5TkNabEYzaDdpbGk5UkI2c0kxQS12NEZDQmg3NzgxX0VJMlItaDZoYWd0c1diX0M3VUZYak5vSmw2azhvZ3dHRF9UZ2VJUjdnempNbExzNTh2OTVwMDJmWXlCejdwcEhIdTVpOXhGQ0JYU0RnLVNKNV90eExtMWQ4cEROWU1Pam9UTEdBTkUzT0VmMDNYOTJIUGRONTJjVlNIaG5vTlFZUC1PX0RpZEVx?oc=5",
+    "published": "Mon, 14 Dec 2026 13:58:40 GMT"
+   },
+   {
+    "title": "Bitcoin Price Prediction Ahead of Key Fed Speeches and BoJ Rate Decision This Week",
+    "source": "CoinGape",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVnhBWjFJQjFSZDJSSWg4RWVIMzl3RVNFS0ZNajMwVVphX0ZBc0lFMmw4ZEtCQXM4aGhLWTRHZ0VFMV9ob0R6emphcGdlek1ZWVg4VU1nRWdNZXpfU24wTXM1RTBNZzVMZjhSWlp4a3FCSFowMmdzVjB0c21senZCS0NKUlFaeGhmd2ZDSDhoTnV3Z3lJU1k2YzEyeG1UVlAzeWp5YXFuN3RnZV8yMlY3TXB3?oc=5",
+    "published": "Mon, 14 Dec 2026 11:24:56 GMT"
+   },
+   {
+    "title": "Bitcoin vs Gold Forecast: Rising Oil prices put fresh pressure on BTC and XAU",
+    "source": "www.tmgm.com",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVElXM195VEZWdGVDVWxMVmNGRVlrdE5XX0M3cjlIbHR3YkprbHFtbmpCZWRvNmtrNW5wZnVJVEZvSVl6WUNVQ3diSGktSUhrRVRjQmhxUzlHZ0NOZWVXSG5BSnJma2F0TU9Ka09XaDE0Z05ZYnk1SDRBSTN5dTJMMXFQTktCRElyMDVhWkItbmNGbmNWT2JxbXlqek1lRFNfSXZpWGxoVlF3ellQeUFIVWs3ZDlsaG12QS1icVVUVHpxVnhoOHAwZnhzRGhUMWhNTDFHRGN4bi0waHlvZUc4YjcwQQ?oc=5",
+    "published": "Mon, 14 Dec 2026 16:17:18 GMT"
+   },
+   {
+    "title": "DOGE Price Prediction 2030: What $1 Would Require",
+    "source": "Bitcoin Foundation",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT21oUnlTSVowc2p5bUM0RFhoV2dscXl3T1piZUlpN2FVVHRsVnc2eVNMSS1FUGRVNThJM2IzcGRSQUtEbmlGWEpsNFBGQ1lKdHM0cEpVMDlFdGltV2VfWnlQVWhpUTNqZjJKLWZUc3F0Z1Nza0tQdVV3WWppV2k1TUw1WmtyZEl6eHFhd1h6M2pfdW5PcFo0S2h6S2FpTEhl?oc=5",
+    "published": "Mon, 14 Dec 2026 14:09:20 GMT"
+   },
+   {
+    "title": "Bitcoin vs Gold Forecast: BTC and XAU face fresh headwinds amid rising Oil prices",
+    "source": "Mitrade",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQTQ2b1B3Rm9qRU45b0VRa0R6Qk5Yd0xDSFhpX1BLeXdfUDNuaTFhNmotR3lvR0JxckVHSVljTXpRRVpQWVg5a1B5WFJJUUhxemdwY2NIM1JhS0RoVnBWMEgtUDExWEN6eURSTTM5ZmlZX3hpWmdrakxCV05SVW5fLVc4OA?oc=5",
+    "published": "Mon, 14 Dec 2026 17:59:28 GMT"
+   },
+   {
+    "title": "Bitcoin forecast: BTC/USD steadies as risk appetite returns for now",
+    "source": "www.stonex.com",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMVU5SWs5TlJmbzVqUzFxMEEwTkVjcmREX21INnJBMUlzRFFHRm0tdGpaTkRJNFhxUmJ1dEFrbU9mclJ6aXo1c0k0dlV2N1h2RjZCeUZJOGFnbndMMmZxZzJCTGZJODM0clVrSUxVUWxQRkVHXzB6QUJqcVdNTUF0d29LTDBqWmY2WHVwb3NtcnpXT1pvcjJNR25hQ3kxTkQ0enVINmk1MFhnMlhYY0Y3emxHRnQ?oc=5",
+    "published": "Mon, 14 Dec 2026 06:16:12 GMT"
+   },
+   {
+    "title": "Bitcoin Forecast 2027: Why Experts Warn Of A ‘Challenging’ Year",
+    "source": "HuffPost UK",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQU5IU1JSZV9oYUh3eFNLTm9uR25sZlZvN0lEa0k4N2FWbUQzNHp6NXNoQzBfT1B4dTN3V1N2TktfSThHSUNFdHppbnd1dWUydkRvSVhqTU1JNWxqSWhfQ0JpVXpNNzV3cm4xU09hclphbkRXRGlXalh5M2psdGJQR1JQUktnV3J4X243WnlvS2k5MGRyRjhmd3pn?oc=5",
+    "published": "Mon, 14 Dec 2026 13:40:52 GMT"
+   },
+   {
+    "title": "Bitcoin Price Forecast: BTC recovery stalls as $570 million in ETF inflows meet rising Iran tensions",
+    "source": "FXStreet",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPY0pFZlp1dEJWU09XdE9kQnlKOVk5NVlrckt4MElCOVdMN28yOU9tOU1Tb3R5RWIwOFl2TU1sWlhqb0J3Z1ZvMU1GS0lfeGNfN1l6d0Nlb05pWkxBQk9vT1lZRzQzX0tQUGJpVUtPbGEwNzlCWUJNVUl3ZjRrZXJPeERwYS1LWXlYQVNycnJwOGFwWS1uZ2ZYMExtRFNmX1RfVWdZdTFycDlzSkxGV3c4ckN3Nkl4cVNfT0tNVzNOVEJLc282N0VtdDNkWG5kY295LUxpbnpDajZPNDFHS01VbWxrMGQ2SXVIYkZadzNUNA?oc=5",
+    "published": "Mon, 14 Dec 2026 07:03:37 GMT"
+   },
+   {
+    "title": "More crypto firms will opt for a sale over an IPO in 2027, Houlihan Lokey says",
+    "source": "CoinDesk",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQV0JwYm5jNG9LUlRMVU9JSi1RLXB2MFJWYlc0TmE5b0xRQkZ0U3hwTlpDUGhQSDlPNENhdDJQbl85NUlZbDZOMkhqN2NmaVVFbElBNjJkbDFlSlRPeElpTkhjNUdyZGpFS3NLWnR2QzBoR1k5cWd6VnlWcFZmY3F2ZkFncFBtSl9uZ1ZNVDBYemFlTTVxV1BEcUZJdTNlczc3bU0zNEhCelN1YUNaWmVVVlMyRVM2UUQxN2NGYWVQVGNnUy1vcl9N?oc=5",
+    "published": "Mon, 14 Dec 2026 14:03:56 GMT"
+   },
+   {
+    "title": "Bitcoin ETF single-day outflows surged fivefold, while Ethereum fund flows reversed.",
+    "source": "Moomoo",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb3g1azJkeFp3VXlmRE45M056dWZDMjlCcUk2SjU3WDJfbkUxalBJZ1J6OFljUm5Vb0FNZk1EQWxibC13Sk42UFpBc042dnZmWGJsVXdRblYzZ3JJYWZqblF3S1ZMQTBtMHZNNzhpNU01YkpQNFE1U25UMVF3ZEJISW1mVEdKLWdISW1pQmxJZXEwd25IdHpNNDY3d1oyZzNyQlJVaksyTXd1LXZINXFWdg?oc=5",
+    "published": "Mon, 14 Dec 2026 08:18:48 GMT"
+   },
+   {
+    "title": "Bitcoin ETFs See First Weekly Inflows in Seven Weeks, Fidelity Leads Recovery",
+    "source": "Coinpaper",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaVRvdEpJT0p3VFBNZlh2VHZsTlA3M3VCVkFXb19wWE01dkJtWWFuNGFxNzUzVTdnZlVnMVRvR2pjbU1FNjkwa19KMEFlNFZoVWFDUFBva25wZk8zYjlhbEZuclY4UnJmZnFDS29QZFRKdTUxdE5Id0RpdlhpR2xTLVVGSUFkU1pLNkdlem1XSUVRWWVoazIyUnEta3hCc1EwZl9OUFg4d1A?oc=5",
+    "published": "Mon, 14 Dec 2026 09:15:19 GMT"
+   },
+   {
+    "title": "Hyperliquid (HYPE) ETF Inflows Return as Price Holds Flat",
+    "source": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSnk1djlYX2ltd0htazlyWHlJZXlON1UyQ3Y2U0xJOWVCSGVwZFl2VUV1b0FJTTVwRkdzbWcxLVQ5cTJhX3hwdlNPYWhFYXhhbGxtSTlaUmU5OGFsLVRUNHpuREVWdk1qemJ3R1Bzd2MzdFVtdUd1TTF2VGowLVE0Y0tFVnZ4am42QVN2M2t4T09Md3N0eklmemdkLXIwSWNzTk9XZmtLcW4xb0l2aXV1OF92UFZ3Y0FhLVE?oc=5",
+    "published": "Mon, 14 Dec 2026 15:16:22 GMT"
+   },
+   {
+    "title": "Is this the final bottom as Bitcoin, Ethereum and XRP broadly consolidate?",
+    "source": "FXStreet",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOT3Q0OE9faEFIUjQ5ZEg2OXVwdWZ5Q1BIaHZIT1AxaGdFNUdEajBiam5FWVg5eTBoMHVDYWRKU21acU9lM3pxN1pNakM2QzAxR0ZEYjB3M0FIeWhtY1c1ZDBPOXhXQTlIZkxJVWI0S19LdEtuckhCdjNJZU1aZ0JOSTJiU2pLOE56M2NYSzlBNDlHZGI4X2JmdmtJbTBVSm9jcmZ6ZEJPajhNWDFYTDR4SjhYUk92ZU0zYXJfeGtQSVhkaVJyd0E0UEhrWTNETEU2?oc=5",
+    "published": "Mon, 14 Dec 2026 09:49:36 GMT"
+   },
+   {
+    "title": "Bitcoin Snaps 9-Week Losing Streak as ETFs Pull In $571M",
+    "source": "CCN.com",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPU0JZY2xabmFtTXFIUVBLVndVOF9aMEY4MVJZeXJoaF9CaTlReGIxbXBWUFpYM3hiLXB3REkzTUpVejhZQ1UtVU51YnZza2RsUldSeTJBc2JLcTdBS094Z3dRX3VDTjZCbmd3cW5VXzV5dElYVklKN2pUNzhZTy1lRE5Sc0VKUQ?oc=5",
+    "published": "Mon, 14 Dec 2026 10:30:34 GMT"
+   },
+   {
+    "title": "Why Do Bitcoin ETF Flow Dashboards Disagree?",
+    "source": "Phemex",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80cE05ZThOMmdOMjdLZE14REJ2SG9ENUR0VWVqdXBoWkhNbEcwX3hPekd6TWZBSS0xN3JJZEY2VVNHXzVULWJIcEZtak5KTTc3VHR5UVNiLWNhcGYweTlsWVdPbDlzVEtjSFM2YWQxTWFfMWItNlE?oc=5",
+    "published": "Mon, 14 Dec 2026 06:08:44 GMT"
+   },
+   {
+    "title": "US Spot Bitcoin ETFs See $809 Million Inflow After Six Weeks of Outflows",
+    "source": "Briefs Finance",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa1c1Q3pzTmVqc2VaT1VQQ0RSQkZVNWwxNDFmYVNQaUNEOFNLV0FfYlptemg2bkFqSFc5S19FOGdabFd6OGtoZGtxaFNpbEVoZGlqQjFSbWJ5VkNsSEV1LTBSQVZ0QVBpMjNQVXlHYzF1TUs1YWZxUTVQSjZQMS1XZTMtbUJ3c3pYV3JKblVHdW4?oc=5",
+    "published": "Sat, 12 Dec 2026 16:15:00 GMT"
+   },
+   {
+    "title": "Spot Bitcoin ETF Holders Show 'Diamond Hands' as BTC Sinks 60%",
+    "source": "CoinMarketCap",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVzI4djJ3TXRoQkdxTzIyRHkyUVJ0TDJxVXVJTVdJQjNNSS1GbGNwWjNuT0xXRnc0WHZRc04ySW9DZ1A2d2lkYkpTRzlvZ2ljMGVCWFBmdnh4VFFiZFRJZ3lDNVRtVlNIdTYwc2t1a2xHVVJncWdkRGtaN2JkcUdub00yelZLYTRxU2dQOVFXeUkxZw?oc=5",
+    "published": "Mon, 14 Dec 2026 06:00:00 GMT"
+   },
+   {
+    "title": "Bitcoin ETFs take in $571 million as Fidelity concentrates the flows",
+    "source": "Observatorio Blockchain",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTkVQX0VRM2VKNjZFX2JfRk40cDg2Y2hCSzdDcm81QjNhVy13cXFNa0pfOU1rMHpFOGJidFozY1Y3UDAxT2wyYzhqSnZIaHg1eGlZdDdqY0VlNzNXdTZUYjVablU4U2V4UnhKeXJhVU5Fb1pibWZqc3VPaHg2WWxabEJhcktLMS1NYVMya09JVnA?oc=5",
+    "published": "Sun, 13 Dec 2026 08:00:00 GMT"
+   },
+   {
+    "title": "U.S. Spot-Bitcoin ETFs End Six-Week Outflow Streak With $571 Million Net Inflow",
+    "source": "bloomingbit",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVdm5VWjFVU3d5UEFla2RwaW1iLWNIUU5oZVJqbkMtZWd0RVQxWktMSWdKakdrakY1b3ZRRS1RQklBSU5sNjdobWhXZWJlemliV1EwcQ?oc=5",
+    "published": "Mon, 14 Dec 2026 04:11:09 GMT"
+   },
+   {
+    "title": "Bitcoin Sees $30 Billion Migration From Quantum-Vulnerable Addresses as ETF Inflows Return",
+    "source": "Tekedia",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUDV2c0NsU0tqeGRnSmZyaTJvcGhxMHNjOHItUGVtRFhqQVNPcHlVS0hjcEVTU2tVbEZSaXgzc3otMmprSGYwcVNJUHJRN1QwRGxPMHhRM3E1SDR2d3dRbktkQ2dBMEFjeFhPbGJFQ2k1bm9jN21Ub3RBbWRzaXFBRkotVFNIcmFCNy13NUc0QUdrazNBUlBPcUJJRTRSN1hEUGpjYmR1Q1FpU3RhOHZLZDZBd00?oc=5",
+    "published": "Mon, 14 Dec 2026 18:17:23 GMT"
+   },
+   {
+    "title": "After Six Weeks of Outflows, Bitcoin ETFs Make Their Return to Green",
+    "source": "Cointribune",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLTEzWUZyQnpGNkJEU0FhZnZORm9GRF8wckJZTm9GLVl2UXlMNmZiemtYN0RfSjhmYVNIR1VtSEFWakRuX0dOQmZrM0FJZTVTZVVKUExVZ3hTV21qWjVHT0szRDJxSnhuczBMTTNiVDdjZEpPXzkyaTlJX2RNZW5NdGdnclNoRTFBcjVKaGh5QUQ1NmJlckVTb3JJaW5lSVdm?oc=5",
+    "published": "Sun, 13 Dec 2026 07:05:00 GMT"
+   },
+   {
+    "title": "Bitcoin Stalls Below $49,000 as ETF Inflows Return and Whales Sell Nearly $2 Billion",
+    "source": "BigGo Finance",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lc01ZMkdYbTVveVBlV3llRDktS3BvMmxXOHVDWjZTSnNLNUExQzdKM015TnFtblhlbDlxOWtUblFXdXc4blU2T0puQVNGM25zRV9xZGRwSGY5ZG54a2Ixc3hFNW9mcDNJMmdqT3JheElBNmlDQkE?oc=5",
+    "published": "Sun, 13 Dec 2026 12:25:00 GMT"
+   },
+   {
+    "title": "Spot Bitcoin ETFs draw $571 million, ending six-week outflow streak | The Moon Show",
+    "source": "Howl.Link",
+    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBfOUVTcWEwbHRzRE8xZ0xaYUY1eEhEdDhfUkNfSWdIbGNOTXFTdEp0bUV0RFk5WVFDQWFr?oc=5",
+    "published": "Mon, 14 Dec 2026 09:34:46 GMT"
+   },
+   {
+    "title": "Hyperliquid ETFs Attract Inflows as XRP, Ethereum and Solana Funds Lose $68 Million",
+    "source": "Coinpaper",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcWFYcnROMEduRUJnVXVrMzVnTE5YTndXQlAyU0tFQTI4VVJJMmlsVm9WTzlXN1pqa2lxX0xQNi1jU0hrbktIUlNsTThvREtKQWhmM3BrX0NJSjVJZDhpaDByNmUxalI0djNLdm14NFhuUHl3Rm4td25BYXZ0UHREc0l6TFptNjJYaWVTZ0N5ZDY0emxxVFJRYzRzSk9MVlpkV0laRW9mZGhoeG9hWC1N?oc=5",
+    "published": "Mon, 14 Dec 2026 16:40:41 GMT"
+   },
+   {
+    "title": "Bitcoin Halving 2028: 70K Blocks Left, Issuance to 225 BTC",
+    "source": "FinanceFeeds",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRDFHcGFKaldhZmxlVFdwbnVGZ3FmMHM5VVpwOXN6eENrdG00R2dBUHZBOWwzb1lyeUk2M2t1X1ZlMDNYTmg4UHVqQlVxSTJBR0hTVmtZQWUzYmd3OHVOSVdIY0JlLVQzMU0wd3M1dkVwOFVDMG53NTVBQnNYMGE2UmNhaW9PSnM4ekpSWHc0Z3Z0b3FG?oc=5",
+    "published": "Mon, 14 Dec 2026 05:44:31 GMT"
+   },
+   {
+    "title": "XRP vs. Bitcoin Mining: Who Pays to Keep Each Network Secure?",
+    "source": "Coinpaper",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc2ZiR3BZY0RaZFF4ZW02ZjdhdGtpVXpEb25mb1UzbVJ5TTdMSTVLSHdKdExYMmZtaEM1X1FzZlo4OGtzSWlyOF9jQ3pMQnQ0ZTNBb0wyQVF5eG42RHRwVU1XTTJkWWlET1k3amxfTnhJY09jYmZwU2JURUNZczRhYWtUUGJKTVNfVnp0bTZPTQ?oc=5",
+    "published": "Mon, 14 Dec 2026 15:00:35 GMT"
+   },
+   {
+    "title": "REALITY CHECK | Bitcoin HashPrice Falls Below 2022 Bear-Market Lows as Miners Face Revenue Squeeze",
+    "source": "BitKE",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc3h4eURVWHpLaU1QV2EwbWpSZTBaemU4LTRWRkhrSXFRVHo2T0gxUm1kQ0xZel9YR0s5Nl9ldlJjVmZGeW1zT1NDVGJMdDYwTnUzYy1iSWlYb19RT1JTVE56WWRwVWdPVFBmWW1rQ0F1Yi1ONDJfdEctWnF0ckFidDFwQTlEV18y?oc=5",
+    "published": "Sun, 13 Dec 2026 07:00:14 GMT"
+   },
+   {
+    "title": "Bitcoin’s Million-Block Countdown Begins With the 2028 Halving in Sight",
+    "source": "Bitcoin News",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNjdZTE52dE1mRE9neXUta0JBSWVmM3dYSGxXSzREZjFvV3lydS1YMUM0RjdLdXNCajh0VnpkR182TTlCcE1ZS0FtZ1VId3FzYldtU3JqcjJzLXU2ZFB5VkZJVzI2Xzh6Ymlab1FDckdPcjQ0Vm9JV2R2d1IyLUplbEtwOGZlVmdvbE1kN0Jjc25aNEltRmM1TE12ajZRd2hsVkxKZHFIVEM?oc=5",
+    "published": "Sun, 13 Dec 2026 21:30:00 GMT"
+   },
+   {
+    "title": "Bitcoin’s next halving is about 70,000 blocks away",
+    "source": "Crypto Briefing",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5BajBJdllJV21nTVNvZGNTM19GQVdYWnlMd2VVemhZN0wzWjNmc1hqdklOM190UDVsZlJxa3l2QlY3OUo2Q2lmM1JlSTloVXQ5LVVPbTY0NkJLdE9YRDlTVHJEVTFwUk9FSXBkaV9aWjB1Smh6?oc=5",
+    "published": "Sun, 13 Dec 2026 16:55:04 GMT"
+   },
+   {
+    "title": "Bitcoin Mining Revenue Hits Record Low, Down 63% From 2022 Bear-Market Trough",
+    "source": "bloomingbit",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBTYUVwT3hKN2NaSnJ5YlFIODY0ckhIcElwZHJSSjYyYTY2YmotSmxteWV3bDVrdm1KdEEyeTk4NElLLVdxYUR6WWZ5aHpLMG5WUVdORA?oc=5",
+    "published": "Sat, 12 Dec 2026 01:29:20 GMT"
+   },
+   {
+    "title": "Bitcoin News | Bitcoin Miner Hashprice Falls to Record Low of $21/PH/s, 63% Below 2022 Bear Market Bottom",
+    "source": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQVFkV0xRR2pSWEhfZU11X25WRlJId2wxQ3pIN2JsT0EwejlxUDhxY2lwTGV2UklRdndVZm11dlhLdlZGN0Y2MU94MDBGX0JIeE11ejVNREtnbXk1d2d3MkNEWnozaERQekJLeWRPcU04cjFSQVphQ1A3bTVMckJhVkRfOHR1Q1lRZjRjZE4xTXFfcE11dmdOTFhCZUZRRUphcE8yZzdMLVlzSzJhTHViUW9uQXNBeFE3dDBQZEN5eTFvYmt1eHpWOFV2Q2thSVN3SnBBcmdaSlluVFhYS0pnR0RKSXBSN296M3pUMVVGN3NOdDcwV3c?oc=5",
+    "published": "Sat, 12 Dec 2026 11:45:03 GMT"
+   },
+   {
+    "title": "Bitcoin Mining Revenue Hits Record Low as Hash Price Falls to $21 — Profitability Worsens Even With Price Doubled",
+    "source": "BigGo Finance",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vSFpWQzkwazRVV1RBTHdzTjNiNWQwc0NWUWpVdGlRUm45MkhFb3pPVmR6c0tQZV9VYkQ4RldBbEdFNWItakMtRVV4aHUwckZDb19sUTRpd1E1d21OV2JVOUUzVUJ4LWQ0YTRoRnhQMmFjM1d1TEE?oc=5",
+    "published": "Sat, 12 Dec 2026 01:25:00 GMT"
+   },
+   {
+    "title": "Bitcoin Miners Face Record Revenue Pressure as Hashprice Falls",
+    "source": "Limapagi",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yQ2c4Rl9IcUxHaTR2MWRiQ3pzbkI1b05GcHFxbnhYa1dtWVJGWWxzODNFYVllbklIVFB4cmVna0JIclFYTjRBeUdBWkItRjg0LS1Rb0tOZWItVTRPRFU3eVlDMWJMWFVjM2FWSFJzdVBDWVY3VlE?oc=5",
+    "published": "Sat, 12 Dec 2026 20:42:00 GMT"
+   },
+   {
+    "title": "Bitcoin Mining Difficulty Drops 7.18% With Hashprice at $21",
+    "source": "FinanceFeeds",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOFpJcXZPbVFzRlY2MndTTjh6UFBJcmt1NnA4M2ZXN0g4WDI4RjdOeTBrZnIyNnAtaV84TVBEcVdrbEZidnZ2NVJXT3FvLUQ1d2VlNFdpYUk0bXAzVkh2UjNJblVhTk5sQjNMbk5jYWpyRW5tcnJKN3ZaaGtoQUNBVG1IRmp6S1FfeThhZWxuYkVTVGdsbXgxemhHSUxQa19w?oc=5",
+    "published": "Sat, 12 Dec 2026 16:54:04 GMT"
+   },
+   {
+    "title": "How is the crypto world doing ahead of the next halving?",
+    "source": "The Defiant",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcmp0N3VMV2V6dVdHak13ZnJDWEVabjFIX2hqcG1xcXVSZVZfVUh2U3dvUHdGRzN1NEI3S3dMbUszT1ZOeEdzR01IUjBCcmQxdlQ1RnF4R2pzQk80ODcxTUZRRVA0OG5pY3BsNlNQeGs5YmZJR2w0R1pRUUtPUjJPcEhOaHN1X3N3b0JRaHRYdXlfWW1i?oc=5",
+    "published": "Sat, 12 Dec 2026 02:22:04 GMT"
+   },
+   {
+    "title": "Bitcoin miners' hashprice falls 63% below 2022",
+    "source": "Observatorio Blockchain",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUzMxallpU2lDLTNDQkJkaVM4VGp2MkhjNnp6bEdsNnZ5bC1tU1hlN1QtZWlNUmhFdFJIX0xJbF9uVExrcDh0WXdjS2VZeEVUanh3bm15WTRJa0IwOWJGUzFPczdwR3FtRlVHTkdjRGxPVVo0V0JIbnF0Z05nWVBzQUJ1YmQ?oc=5",
+    "published": "Sat, 12 Dec 2026 12:00:00 GMT"
+   },
+   {
+    "title": "OP-ED: The Middle East Energy Crisis Reshapes Business for Bitcoin Miners",
+    "source": "TheEnergyMag",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNblhYUndXbWpndy1YcVctV0JlOWFMOTkweHlOV3prR29lLWVRdmc3ejd2and4dE93d3NYTHo2Y1E2bllDOGswTVhwemtvWnVINUVqUmZNbHVRbkE3N01Cdi10WndNUTFGX3ZUM1lzU2UwdlF6NDR4LU5hTEtoS3VRVW1hS2lvdFlaNVRlelJTeE5PVGpLalZob2YyZw?oc=5",
+    "published": "Sun, 13 Dec 2026 07:28:07 GMT"
+   },
+   {
+    "title": "Bitcoin is Repeating the Price Movement Seen Before the Last Four Halvings!",
+    "source": "Cryptonews.net",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xU05zUmdSbnJfYU5fN05aeUszRVZlcnFWcXItbjI0YVlPXzIzeVNJZy1WWnJISm9CTW9wMzZSamUzdzk0Q0k3TFkzb3lXSWdXazJnRGYzWV8?oc=5",
+    "published": "Mon, 14 Dec 2026 16:37:55 GMT"
+   },
+   {
+    "title": "Bitcoin Tops 980,000th Block, With 1 Millionth Expected in Early May",
+    "source": "bloomingbit",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mRDBJT3U4cHBXR3RSY2p5NHE0SkRibXVCWUE0LXhxYldtRzJhN0tXZDZqczRHNEVhRkNHaWl4NTkyMDJzOFFRWEdnWHRyQmR6S01XTQ?oc=5",
+    "published": "Mon, 14 Dec 2026 01:43:17 GMT"
+   },
+   {
+    "title": "SEC proposes broker-dealer financial responsibility framework for tokenized securities and crypto assets",
+    "source": "JD Supra",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMGl4RWp0Z1E1clNUVjV3ampPZFFoT0RZY3hJUG9ubjdxY3B3MjlzN2FLdmVPQWZrOUxaVWpfWWxDZDBabGYwWVpJZnByNkItcHBISVVCdTZ1SDM0RWFrZkQ1RlZ6bzFpMWZLd2dzZFczZGJreldWZFBUT2FVcnRUM19nTU13dw?oc=5",
+    "published": "Mon, 14 Dec 2026 16:53:37 GMT"
+   },
+   {
+    "title": "Blockchain.com gains Nigerian SEC registration",
+    "source": "The Paypers",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQakZrVnVIdkRXakFuWURRRkRhTlpaMlJqejJBamowTHMxX2IzcnJTXzhFOHYzc0hkU2c2QktlSGtJbUhIbjhNN0Z4TXZfVU5mSWZTczFEZnZ4NlpPMVIxV2pFNm1GVUxfZ2xhRklvQmxtZzlGSkFWT080a2RVRUZLWXVvTmhpcy15WDdoRGFiaXVZUWpxOXlWVDItTnRvaERaSkFFUC13?oc=5",
+    "published": "Mon, 14 Dec 2026 09:53:20 GMT"
+   },
+   {
+    "title": "OCC opens stablecoin licensing under the GENIUS Act",
+    "source": "Crypto News",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lbjlobEpBUV9GdmVnT2o1SU1ZZDFMTE1aQkhweE1aQ0V6UVZmeWhWREZ4R2tMLWxFMGR0azkxUUc2eTQwS09lalB6czFJWUZuT0E2c1JHRUVQdG53cDdLX1JaOWt0Q204Wk91bnNPZw?oc=5",
+    "published": "Mon, 14 Dec 2026 20:00:02 GMT"
+   },
+   {
+    "title": "Nigeria Opens Unified Virtual Asset Office as Crypto Firms Face Tightening Compliance Deadlines",
+    "source": "BigGo Finance",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mVnlPVFY2ZngweWxHRFFEUVA4QVlBQTZqUjE1dXFHRm5kTDF4bUtOQnNpXzRUUlItZlRSOGtwQ1d2OFFPcVpQTG50ZlZnaUZIeV9XSldIeUFOWUlFemVyYlhWZXdpYk9oalNBWVhya21qdkZqemc?oc=5",
+    "published": "Mon, 14 Dec 2026 17:05:00 GMT"
+   },
+   {
+    "title": "Democrats Take Congress: Can Crypto’s Bipartisan Progress Survive the Blue Wave?",
+    "source": "Fair Observer",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUjdZQnMxZ3lfaEQ5YTAtNkFoYnMxa1ZEc05OSHlXZ25tZzVxZE4wT1pVekpUWEIyWVJabFhlZ1p4aVdWRFZYQ1otWjcyRjVFUkRLQVZWWE80ejc3dlV2RlUyZHR4cklZMkdzdTMtVnhvWGNaTXBncVN2bDlkX0lGWTdLUmtPZ3N2RURJalF5SDUwVlE2azhLNERfZDlpbnl0aDNRWkd1YlZOUWxvSllSUUZreVFEM25j?oc=5",
+    "published": "Sun, 13 Dec 2026 12:15:00 GMT"
+   },
+   {
+    "title": "US Regulators Push 2027 Crypto Rules Even After Senate Stalls CLARITY Act",
+    "source": "Cryptonews.net",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VR0U2UjFDZXJsajVCX1pQalVYcEpWSkpuOE1IRUpkY1dtalVvVjdyVExjZlBRZEQ2MHUxNWQ4TkNSRlZjRDhHWUFQZi13T0Z3Nm1OM213?oc=5",
+    "published": "Sat, 12 Dec 2026 07:35:19 GMT"
+   },
+   {
+    "title": "FDIC approves final GENIUS Act stablecoin rules",
+    "source": "grafa.com",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNi1vdWVpcFRuSGF2X0ZqbU1pYlFGWkhSSGhkeUM0aGlGZDd5dWlkVDh1TVd4bTA3c3ROeGVDUmUyMWZGS2dYbk1ScFdKZ1h1ZHJCSU1uUmhvaWpyamowQ0Q4SVpENkRqUnl4WnljQVY1YW1VODJGZXM4WUU0SnJTYlN3NERWTnM?oc=5",
+    "published": "Mon, 14 Dec 2026 01:20:54 GMT"
+   },
+   {
+    "title": "The CLARITY Act’s stablecoin rewards fight after the FDIC’s final rule",
+    "source": "Crypto News",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNa1lkRXhUNEthMzJQbS1tNng3XzZWVFBOYlJHT3g0V1JscW5BbmFRcUVIcXRheE1qcjMyZ3plbGRrZ3gyNVBucGFRcGp0TXA3VEl1UnlZMzZ5eTlSSkRkYzFsbWUtWHQ3ci1yY0dWNVpyRWJNRlNpRkxCY1ZGRndOOUUyZVp3WFJXSEEwMnpSdHJlYjA?oc=5",
+    "published": "Mon, 14 Dec 2026 10:01:36 GMT"
+   },
+   {
+    "title": "Anchorage Digital to issue adiUSD stablecoin for ADI Foundation",
+    "source": "The Fintech Times",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSTNjaVJKbXg0dFpZRFRiZEZkZWZtVE5vcTdibjRDajZRTUQ4U1BVYlpDUkl0eVBrMGp2aENvMlpvMkZSQjNScHBoNHNxLWVGakpvSzV0TzBzRS1DU0dFWkxLZGhnc0d1NVFpNndaamsyZGR1Z2tOSk5fems0N3NyaEV1NVc4bDdVMFZ4b2E2eTNDSnFPaXFyZTRoVmF1dGIyQ2xxVUZuY09GUQ?oc=5",
+    "published": "Mon, 14 Dec 2026 05:02:06 GMT"
+   },
+   {
+    "title": "Russia’s $10B Tether network highlights stablecoin regulatory risks",
+    "source": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNT0lBYW5SSGdFT1N1d2c1Y3RZYXVNMlVxR21LTGJ4TjZqM1k4NDVESkREay04WV9fV2tSOE4yVTNsblNjR3hjeFQ3MEpmaEU2dGtXbWhLaXBXMWFidlBTaUZvRnlWaDFJWVRkeVhSYWIxWGRXOFd1cEk1MS1NQm5wS3RVUE9jU1JHUkloeXhSNTgtTFotYi0wY3hLVnJFY2dPdzJnX2ZwSXBFdUxWOWE3Mzc0Y2djSGxMNlNpVmp6YTFMcGgyR0M4Qw?oc=5",
+    "published": "Sun, 13 Dec 2026 14:00:05 GMT"
+   },
+   {
+    "title": "Nasdaq and NYSE Pick Settlement Partners for Stock Tokens",
+    "source": "The Defiant",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdTFvUnNFWHFlbDRsc0NiNVJYN1dMM2p5SUN0a3VkMmpUTWE2SXJmZVJoeUFiR01xbnU2ajhwLUI0YTJFUjJHak9reDN1cV9kbXNsMnNHN2hKbEpKeTR1RzRtbEgtd3ppdjJzTlVvVFNnUW9aRDBuMEt4MkRhNzR4ZktVbHphdnFJZ01iNlNlU1lqTksxYkJIcmN5YlRqd3Jl?oc=5",
+    "published": "Sat, 12 Dec 2026 09:22:16 GMT"
+   },
+   {
+    "title": "CBN inaugurates Nigeria Virtual Asset Office to end crypto regulatory overlap",
+    "source": "Technext24.com",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBkeWpXMkpTVml3bTQzcTAydjNGTDlrb3diaUl6VVcyVF9uSEg1UHhid3piUk5sTnNrYnhPX045azB4TVlldm1pMGE4VUprT3ZCNTExTWE4SHRWWTlwa3NPN1RHMEN1cXlxUG9jTnFsNkNCOXVkZDhHS0dn?oc=5",
+    "published": "Mon, 14 Dec 2026 08:06:23 GMT"
+   },
+   {
+    "title": "Bitcoin falls below $47K, SEC proposes crypto custody rules, Sui goes post-quantum | Weekly recap",
+    "source": "Crypto News",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90ZW5ZcjlLcTRaY2FXcTVOeVVRQ1VWZEtMNVpPTFV2R3NrdkpRVGxzR0haZjBkU0d6dVo3Q3BNR2JZSnFnTmZ6V0JONEt6MDE4TGFIcXk4akF4UzZUWEdPUnlmb3FIRnpheFQwTHIxeUJEZVByRGtvRl9DVDY?oc=5",
+    "published": "Sat, 12 Dec 2026 08:17:09 GMT"
+   },
+   {
+    "title": "FDIC Approves Final GENIUS Act Stablecoin Rule For U.S. Banks Taking Effect Jan 18, 2027",
+    "source": "Crowdfund Insider",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVVpyNDJ5X2syYnNKVEpkT3h5bktoYnRpTnhhWlNWY0hlYXlPMjJ2VThPRzQxNjlXQ2hmM1dBbzJHX1VYZGRGUUd2VnM5YmJqRU5qdEZBMkhSNnhLYXBPaUNtcERZd3o2WHJtSEJLZHNKNzVraTJsZXBiWl9vR0x6dnVHbjlZS09ybGMtajE5bG9tYndIYWFmb1B0eEN1RWpaQ1FqMDVSY1FuT1p4WkUzSlFGaW1UOUFMUDR2UU5qcWY3d2FBUmpZNmJvMktmd2R1?oc=5",
+    "published": "Mon, 14 Dec 2026 15:52:57 GMT"
+   },
+   {
+    "title": "Bitwise Plans 10 Crypto ETPs for Italian Retail Investors, Subject to Exchange Approval: 5 outlets compared",
+    "source": "NewsCord",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRi16NTJSS3dBRC1kVHA2RDM1UlZiUjg3UnBFMHhKRmI3S1RBcFNscC1ENlAxaEZmZ0NXc0l3T2tPclQyTkNtd0hIR3hFb29MYUtpallTdFd3STBFZzJNQnNSQ0VxMXZuZ2ZzLU5uR20zQ2QyNnBXRTU4eHJ4V0FZZlQ2TWJ0SllReDBUUC0wcFY1RlBHWXA4WDc5WEJlSmNnblZBR2gyUHFsR3QwZ2RGb0Y1QnBndHlGUElmYWt4NlFadnpFaHZVVWVLZUhkOTY1TXk0NUtKMnd1NXZGZkd5cnEtOFpvTlpONlE?oc=5",
+    "published": "Mon, 14 Dec 2026 11:24:46 GMT"
+   },
+   {
+    "title": "TD Cowen cuts 2027 Bitcoin forecast to $104,038, slashes Strategy and Strive targets",
+    "source": "Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVEhwSmp4Z2FtaU9JVmhRZ3VYUHVwMWs1MWR0Tkp6VkhIU0tQa1J2NFdwREk2S3ByMlYwaVVCSmhOMXFnR0hvOF9LT2pJbTBQUEFWZ1RXdVh4MVozekMtel9MSE9qaDlkdkpqN2laQkR0VXUwWW5WMTVDc0lzM0NxWmFPaTc5c2p1RDNqWlpBQXlicFpjb3c?oc=5",
+    "published": "Mon, 14 Dec 2026 08:09:30 GMT"
+   },
+   {
+    "title": "Strategy Now Holds 853,500 Bitcoin: How Much Is Saylor's Investment Down?",
+    "source": "Coinpaper",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSTNnbDA3bmc2VVdfOUlScFBCWnNWTDB1NFpMWldUaERmZHdONTdNQ1kxX3M1M05sYTVQUjJ2Q3kwS2VxNjJKdm5sMTdPaXFRQW5lN3AwTW9EaE1Vc0oxY0pPU3dYVmhsY0twWkFYSzZJWlY4RGFGdWZ5ZXpaU1hmb25SNEg4RXMwYWR0dGJ5OTliaGNPWGRJU212Vjl6Ty02?oc=5",
+    "published": "Mon, 14 Dec 2026 14:15:32 GMT"
+   },
+   {
+    "title": "Bitcoin Ends Nine-Week Slide as Strategy Adds 500 BTC, Shifts Cash to Preferred Buybacks",
+    "source": "BigGo Finance",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXOXlEYWxFaG5jSDFRWGdua1ZMd01nZExWbldCV0drWEtfRG9lbjZoRmZkblJuWmJQQlpxbUdpMWlKaTJGaWtYYkhobkpVV3hmM09NWU9vV2VNZXNMUkRDZGc5ekJucmhoeHR6MjVxV1lpOXdNZUE?oc=5",
+    "published": "Mon, 14 Dec 2026 19:25:00 GMT"
+   },
+   {
+    "title": "Vitalik Could Lose 90% in an AI ‘Apocalypse,' but Takes a Hard Stance Like Michael Saylor",
+    "source": "BeInCrypto",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE91NjBVVlp0RlgzcnZCRFNEaFJMaEtWUnRxN0hRZkFPY0YxTk1yMDRSR3lXVVFTbC1CSVB3LXlWLTNpWE96ZFRGSmM4MVFBa21NSHR2aWc3SXI5U3RCcE96MktOdC1mc2xVanQ2Rk9xSQ?oc=5",
+    "published": "Mon, 14 Dec 2026 09:11:17 GMT"
+   },
+   {
+    "title": "Strategy Inc (MSTR) Stock Price, News, Quote & History",
+    "source": "Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE85ZGt5VThZalhTY1YwRlEzc2Y4S25RZUJieXlMMVZpRWh0dWpfSm9VbUo2NkRncTlEUGtqVk9JUG5wNU5qbkt4SWFFUEtac1FGV1E?oc=5",
+    "published": "Sat, 12 Dec 2026 22:28:15 GMT"
+   },
+   {
+    "title": "Bitcoin Treasury Companies Face a 2026 Crisis as Strategy Falls Below NAV and Rivals Exit",
+    "source": "KuCoin",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcjJnWlJDd0tJT0lZdVRkdW5LVUNuY01RNG5lM0tWbWdOV1dTU1dKYklNZ3l4MndvOTBXMUh2SVdNbUNEbmpJZHNYUFk1XzY5elhtSXROSlZ2eXNHWmxVaE1xbEFPRHU0QzhXTW1DYXBjZ2ZOYkVrSUx2RTVKYnl1RGduako?oc=5",
+    "published": "Sat, 12 Dec 2026 03:33:57 GMT"
+   },
+   {
+    "title": "Strategy (MSTR) Weekend Outlook: Can 847,363 Bitcoin Reverse the Stock’s 56% Slide?",
+    "source": "TradingKey",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQalRGWndSZDV2UzhFMnJzRURFTUpWclFGZ2U2NmFqTTN1c2EtSWFPcWZRRHRNN3JtOVFPS1pUeTNpMzIwREhSQzVtYy0zLUNnc3lBcXZtNEFraF9XUGdEemVZYnZKNWs1RHhIMVk5ZXhCVFBjV0lHWFVjRE5RZHlPd1VQV1drOS01MXd2cUFYUER5c3JZM1RNa1B2LW9XZXNKR09hZDIwd3QweU9rYVlmNlRaTG9kSDg5a2l3eHM4N2dKNWFRVXBIQmtxOC0?oc=5",
+    "published": "Sun, 13 Dec 2026 01:34:51 GMT"
+   },
+   {
+    "title": "'Dots don't panic': Michael Saylor's Strategy acquires another 500 bitcoin for $24 million as BTC ends nine-week losing streak",
+    "source": "The Block",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWGJfemVjMWNWS2dMSmxjQmdLemlvb1Q3S01QTUljaHdoU2w5dEdwbk1CSmg3bnlzYTlGaWFqLXFlcHBwZ3Frd1V6OVZRdjJVX0M1c0xPTHpoS3ZaN24zMFZqd3R6YmFHLXNZaFg0S0VJdUtpb19LVl91enBBbXppX1EyR3dMeDEwVGdSczMtVVZ0bWczaGpBZ1pLMkh5WEx1eHZGT0pvM3NkZG84Z3dQOG45Q3NJVG1salBhOW1CY3NJRVl5ajdBRENHOFQ?oc=5",
+    "published": "Mon, 14 Dec 2026 13:08:00 GMT"
+   },
+   {
+    "title": "Strategy Raises Preferred Stock Buyback Cap to $5B",
+    "source": "The Defiant",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMUNMdjZxNmtzdHNCS1ZoMDFucmVRc3htVzJKUXRHZy1KSy1xdG5xZThtQURlLW9DVExFdWZzZmFXMGU3M0NoMnFsTlN5aWZmaU5TcUpMU3VjNC02WlBPUXU4TjRRV3Nqb3JoWDRfY2E5dVpUTlpfTE9xcEViS001QzdjN3lvUF9n?oc=5",
+    "published": "Mon, 14 Dec 2026 00:27:24 GMT"
+   },
+   {
+    "title": "Michael Saylor’s Strategy Buys Another 500 BTC Amid Bitcoin Dip",
+    "source": "CoinGape",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPblNHVERScENLcFNCUTBVUTlEb1JNVnNnR1ZodFdPRVpsUXpQV19BVWY1Q0RMSExTWnhhSzhTRTdIbzJ2TGMwTG42VF9zcXFvMFNKaDJDMHg4dWE1NjFEMkZNZEJXdmFXX3lfUDZMODc0Ui1odUg3OTB2aHktaHpOR0pGd0ZVc3FyZklrdw?oc=5",
+    "published": "Mon, 14 Dec 2026 13:35:16 GMT"
+   },
+   {
+    "title": "Quantitative Models Say Bitcoin's Volatility Is Forecastable, Directional Drift Is Not",
+    "source": "Seeking Alpha",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMVpQNi1xeDBmLTFQeDZOWFNwMzdpeUZ1bGpVdERlenVXOEdoblo4dWFPSjdkdDkzNFpxVmtjVHR6UzNiTzN3UUpxaEdwY0d1eFMxeUNPekt4SkQ5Q3ktbjZuNFRqUTFzNHk2VmMwZklpQzlLY2JvZXY3UWpUWnd2SlhMb1V0VW0yeElMbXZqSWVlN3V4dXpsMDIzTlk1VUJoMDVfT2tlVm93WjNDZ2d4T0t6cnNmcjdCRDhKTFJOUV9fSEk?oc=5",
+    "published": "Sun, 13 Dec 2026 11:30:56 GMT"
+   },
+   {
+    "title": "Bitmine reports $9.5 billion in crypto, cash and marketable securities",
+    "source": "Crypto Briefing",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44NTF2dHlpeS1yZGxMcXlEbTJnVlktVkJYX3VnelR3X1VSSmtibVVJMnJpbm9UeGNGRzd0VktNa1ViLXl1VDMtN21lRjJVOEs5S3NncVRTQlZ5QUJvNjNzcWVobnlvTFVCRmJhQg?oc=5",
+    "published": "Mon, 14 Dec 2026 13:42:47 GMT"
+   },
+   {
+    "title": "MicroStrategy Tokenized Stock (Ondo) price today, MSTRon to USD chart, marketcap and volume",
+    "source": "CryptoSlate",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRUnkxYzlIT2NfSDZBcGtNdVNhOW8yYU1PcDNEY0xDcC1CMWVTanJQbS1nMnRSV2I4c1U4NmlsSHJ5Z2JBdm95Qi1DRlg0YWRiX3lHdnRHcjZFczgtVlh6UnNjc1hYd2hHM1JJV2FvMlgzQlU?oc=5",
+    "published": "Sun, 13 Dec 2026 08:57:48 GMT"
+   },
+   {
+    "title": "MicroStrategy Buys 500 Bitcoin Under $48,000 Despite a $24 Billion Paper Loss",
+    "source": "Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZHZJQUplSEx5UUZ1ZWdCc09uWlcySjhtMlVDckRFTUtuNHk0bFo4REZBN25Cb09sZnAxMUVSeGJkdUppNDRzanpja3Q5aWxNVG5NZ0lYUTRCM05TYWM5SXNkVWlndW5qc2tHOEYtczRBRkFDMG9idEluamN0eU15TWxOSGJqemxiUE9FbkxWSEZfbEEwVHQyd1I1WFZ4MERHVVBr?oc=5",
+    "published": "Mon, 14 Dec 2026 13:09:10 GMT"
+   },
+   {
+    "title": "Michael Saylor Keeps Buying Bitcoin, Strategy (MSTR) Stock Hits Rock Bottom",
+    "source": "The Crypto Times",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaXUwaG82Zl9ib09rODVOcGhEcXdWV2ZBQkV1M3RjcWdOLVUxS3ZiVHp4ZEFucDNfSXl0VlFTdlhyLWZ2U0hyWVFGZlM5UEdTdDBqTUhwWnktbC1vNFVtNllKX0JzQXdDbFdiVXViYUlyMFk3NklUQi1BU3R3aE42YVM1a1pmN0FSLUlIOGR5QnRZQkVBcUpWTnVJemlCZlNGdnllRVViRTNSempGQUJOdA?oc=5",
+    "published": "Mon, 14 Dec 2026 13:18:02 GMT"
+   },
+   {
+    "title": "Why Is Silver Down Today? Futures Fall 2.7% to $42.12 as Fed Rate-Hike Bets and Strong Dollar Weigh",
+    "source": "Around Prague",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYkN5QlZrMy1ndXQwT0J0V1dzdDZGTldRMk5SYUstMGVYQVZ4VTUtZi1Vb19Hel9kenBtOHFTazRMYnFSMnExLWlTeENKSjBMUlVqbFA4MktwZkVsQ09rU3FwNUVxVE1JR0FrVllhN2JQeFZfdzR1NGVKZ1FXX3VSVlFLb2pabmF6bE0tRk5iN05aNFQ5aU9YNl9HQ2lKcUFpVzA4eUlxb1J3T0NpYTFJcQ?oc=5",
+    "published": "Mon, 14 Dec 2026 17:11:41 GMT"
+   },
+   {
+    "title": "MUFG FX Weekly: Fed Update Backs Up a Stronger Dollar, but the Bond Market Is Smelling a Policy Mistake",
+    "source": "The Dark Side Of The Boom",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONlVJUmVrM0tWUnQ1QjRuSnhSWnNoRFRibktNNzhzbmFLNFE3YThjVWNocHVWZHRkaFdMTWVWSVJmV091cjRORTRWMlItancwSXhiMEhlOWpCOTdQcFhqZEFrdHdvZGM1bUNHLVVJSGhTaVlmemxvTmlWU3JESmpSUW5vZ0o?oc=5",
+    "published": "Sun, 13 Dec 2026 11:00:39 GMT"
+   },
+   {
+    "title": "Singapore Dollar: Weakness reflects broad US Dollar strength - OCBC",
+    "source": "www.tmgm.com",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSlBRZHZxdzI4SVB3b1pYb3M3dGJpYnVyT01pMjlnTnl3eENzNFpVQWdjZkZHZGxCcDI5eV9yUU5lYzNnVWFtWTRwenQ2ekNTR0c4UHBKUC10aDRpb1cycUIwNUhzSzA0WlhOVkY5dTdhNmVTOFZOeVY3U3RlVkhrSHNieG1kb0VqSGNJT0dmdmlfeFZMVWM4aUxUUHdzWE9pTWd1b29TaXR0ZnFEejVLVFU3WWlvWmVULXZ0Y3p4N0NYYkpGYjZrTnVR?oc=5",
+    "published": "Mon, 14 Dec 2026 19:57:17 GMT"
+   },
+   {
+    "title": "Gold prices: Impact of past Fed interest rate decisions indicate how yellow metal could fare in future — Check outlook",
+    "source": "Livemint",
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPX3kxQ2dBeTlwUzVqR1hkSU43OVJOMFFaY0FUUm1lc3RxclRYOGszNWd3cTFpc2RIWllsU2Z0cU8ycjJ1emlQdl9COV95VVJPZEFQVnRtcnJ0Q29qVEtMdWNoYlVFbFF0NE9ONEZBc2Z6THFMQjJRd2FtQ3k0Nmxrc0ktbzlyT21LRGNON0tfcUNRdHJhTlV3R2tyQVNuWTBCM3ZqQUd2Y1I5bTdFRU5vaE9Nc3JQb2xzWGJCNkJPWUNTbUZjdWNWenF4R0FTTTNWSFVLd2E5d1k3eE1mdUQ3eXJHR0tZXzFlZ1h6aUhsTEdaT2IyN3U3eERB0gH_AUFVX3lxTE5IaEpCZ3JCcElNNTRSODVRT1BzOVdtakZhck0zT0R2Zi15bXRJSnRvU0dtOU1OWlcxd2tWZ1hNNzAtNkh5VDBybmlEN2dwUUtJdS1TaFZIMExpVnVmRUxFTlpXSGVMVXlTTU9NZUdldkprczc1ck1mWWQ1VVdDSTFCd3dIZjZXT09zLVk1Qkhad3dHTFdjU21meFM0SldCSVZQVVdtOXlVZ1NQTVc0QlNNN2wzVi1QM0szOXVMZlNKWGRMb0JDNDloeHdoMERwZmswaWt1VU55endQOFVBeXlUQ2JJQ1RtaVNrVGxFOEtVX2FrUXAxek9OX25HRUZKcw?oc=5",
+    "published": "Mon, 14 Dec 2026 04:16:52 GMT"
+   },
+   {
+    "title": "Gold Futures Fall on Stronger Dollar, Fed Rate Hike Concerns",
+    "source": "Rediff MoneyWiz",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNN3QwNExQX1YwVElFYUlxUFhuSVN5QmFFNkotRkduN3hqazdCZC1vTXE5MFFYY3JjZ0ViRFhmYjFjOVFrRTF6UkxnUUo1bGUzSHF6cVVsM2tzczV4aFhaMnNUZEt4ejRrY3ZCQVpBV19hU2ljWUo0WDh4OFpYRFJfR0VGcUw4Z0dqZTFfbnVwMXllbkM4MVBoU1IwWnplZ2VrbVJNVWxhMWRuSFFuMURfWtIBtgFBVV95cUxQWmFDUGZaVGxmVnJHaHl2bnNEZGhCdERFZTRMVEVBQWc3LS1hRnYyUWd1YjJaRzNkTk5DdnZOa2NvV2w5QUhGR1Zydkl1R0I2eExpUEljd1FESjA5LTROeFB0VmFKbkJqWno3MVlKbGV2UXlpSFNYa3ViQk9KTXFJVkhGbnZncjBFaWh0emN4N3FyUXNhRnFoWjQzZ1dXaXhGdmtvTDJIcms2eTdsWmtCalczbHlEUQ?oc=5",
+    "published": "Mon, 14 Dec 2026 08:09:16 GMT"
+   },
+   {
+    "title": "Why Does Arthur Hayes Think These 4 Altcoins Could Benefit From Fed Liquidity?",
+    "source": "24/7 Wall St.",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTnEwSDUwWlk5Q09kcEdrZ01Zbm9ha0Zob3B5LXRQa0x2R0h3RVRNdTlKbDNPRENuWWRIUWRmRW1mR18zcFhRNC1LY1BSbTE4X2JJMDdETnFqUDJjN0EwZW5OaE9jSU10SUtXVGQyUUcxeFJ2SzA2U0xZcHN3aUc4dEctQWJ1T0tyU1hxSUJGQ2puemp2R2MtZ0UtQUZsZlBsdEk4UURLUXh6V2o1eTFEdjl1eHhONGlVVkx1cUI0WldxeEdkZEFsb1ZFNzZCcTNkTkE?oc=5",
+    "published": "Sat, 12 Dec 2026 18:09:00 GMT"
+   },
+   {
+    "title": "US Dollar: Limited upside despite hawkish Fed - OCBC",
+    "source": "www.tmgm.com",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMG5ERExoaWluTkhHU0dOUkZsVHJPU0JwRlpIMl9zbnJyY3BCQlhNXy1YeFlrakxLd3UycG1ta3g4aGpyaVB2Q0swS3FkNE1fWHBhSTlNVTJJajlULW1ZUHZGLXpLRm9kb0lpVGpMUVQ4eVU1Sk80M1F4d0JiRkt5S2E1dVU5alB1X1N2aWdXeVE2bUVFalpSOVBGZlhMTmJJQmxvdC1wc2xOc2NiNTFvWmdMNmZEdw?oc=5",
+    "published": "Mon, 14 Dec 2026 11:50:14 GMT"
+   },
+   {
+    "title": "Fed Hawkish Stance Triggers Dollar Rally and Market Sell-Off",
+    "source": "Limapagi",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1aGVPLTZ1ZkEtT1NaUndfZHNWaUZ3S3hjbEVnaUNmR2tWdEpHdnNtRmE4RGxTSDNleVVFZEp4VlpKdV91OFd1LUJ5eUNuMGplUXFjYWFHcDhORVdIRldGOFFrUjlOUEhXS09kZA?oc=5",
+    "published": "Sat, 12 Dec 2026 04:09:07 GMT"
+   },
+   {
+    "title": "Hawkish Fed Message Triggers Dollar Rally and Market Sell-Off",
+    "source": "Demokratis.co.id",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5EVDZ4UEFOUEFIZlE0OUxKVmNfNlB4Q05nNXpaaHdlVjFQX3NxTzRfVl83ZUpSaFJCbEpDQmVDWXM3LVJiZE9aWm5QaGNwbEJkdWQ5cnVIY24yOUhEZVRvbHphZ0R4TFBGenhvX1ln?oc=5",
+    "published": "Sat, 12 Dec 2026 04:13:14 GMT"
+   },
+   {
+    "title": "Arthur Hayes-Linked Wallet Buys $1.01 Million in HYPE, UNI and ENA After Fed Liquidity Shift",
+    "source": "BigGo Finance",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsejVlemNkMUtkUUdlOVdIc2xFWVhkb3RYckE4WWZpM3FwT3BoNExDR0VWdVU4TWJvOGw0Y3otcF9UbkRRTEt5YjVHb2RZcDRla3gtRzBoQnVJVXRQNThEekJ6b0Q3ZzdJU2FxLWRNM2ppNk84VVE?oc=5",
+    "published": "Sat, 12 Dec 2026 12:35:00 GMT"
+   },
+   {
+    "title": "Wall Street Wealth Falls as Fed Tightening Hits Stocks and Credit",
+    "source": "Peradaban.id",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43UUFDSzhtZWcybVlHMlQ5alVzeVZUZ1J1YjNlZ0xTRmktWU9YRHdHYjIyei1NUjR6dVptVjJDTk1GMS1meDNPWkZleWlKZ1J4ZUxxN1NYaFE4VVJWaFhrT0tiTXMzZlBD?oc=5",
+    "published": "Sat, 12 Dec 2026 04:11:47 GMT"
+   },
+   {
+    "title": "Broad US Dollar Strength Weighs on Singapore Dollar - OCBC",
+    "source": "www.tmgm.com",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTVFmcWpsbmJhdDh1ZkZuOU1NRDdhU182S2o2MXJhdEwwUndvdk5Bel90S05CSEIyU2ZfLXNldllHbmpKaC1GVE1UcFVETHdvUm9KZHZIa0FrcE1ieVltSG94YzMtRmcwTmVxc2ZvWVNLTG1pX21FLVJHT3NjRlowM08tUENqSTNub2lRZS1EWHNqY2dhUXEyRTJNaWtwaFZvTkVvZ0FmMmFSY1FUNkY1RTQ3VzFraGxvZS1kOG15WHNTeW8xZ2lURnhZTQ?oc=5",
+    "published": "Mon, 14 Dec 2026 19:59:14 GMT"
+   },
+   {
+    "title": "Uganda shilling resilient in narrow trading range as holiday lull offsets global dollar pressure",
+    "source": "Daily Monitor",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbGxGMWRmYnNJOGFmd3RReEFaMXVrQWs0cnMyVkVWcHVma2t5TlZBNWd1Q3JpbTZGelNjZ1BubXlob2FadWJzeS1JYXlUMUtMU0UzWVlubEsyXzNoMUoyN3dYOV95NzNGN2xtUWNSbFJuSFJtU29LVDdGajRzalduZExkcDhydGFWOFdCSzlDOHV5djhDWVFKNzFEX0stbmJvS0N1UkkyWVhqd0hEX0ZaajhYWlhpRUFieEhEWXd2WXE4UktlNGFRcjJuZzZEbm40dUJWNUdxYmtlSlByY3hobVU1TWh6UHc?oc=5",
+    "published": "Sat, 12 Dec 2026 11:59:51 GMT"
+   },
+   {
+    "title": "0.65 breached as Australian Dollar falls to a 13-month low",
+    "source": "www.tmgm.com",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZERvLXNhQ1FTM1RFVms1dnVMQTM2SVFHS0xXLVBtSjh5emVaZUJDcHlyOV9iTjhwZEg2OFNBVVZiRHZEeVVUay1kdHEwdjkyT2FtUTFNcWEwTnVSNEcyeHpHa0NYendpeFZQUC1FOWZwTm0wRlNZaDVDYnpOTFhINmhfU1l6WFpoNnJ5Y2RrTHJMQVU2WkNxWDdYend4NTViZmZHd3V2bnU1YjJQQk1CcWtuOFBZV09jMV9r?oc=5",
+    "published": "Mon, 14 Dec 2026 22:28:13 GMT"
+   },
+   {
+    "title": "106.50: US Dollar DXY could edge towards this level – ING",
+    "source": "www.tmgm.com",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNajVMN1h3LW5nZkVyLU1PRHR1REVWbEZLX3hnYURhN1lTQWlrTWZPMVp5a09WMTFEZFE4Z0xXNUVrN1g2MVlscW43SWlJQzRlNmhfZW1talN2UVNZbUt2WnZOUmJlRTZuSmJ4al9JU0Y3dTJJUGRNWHI1R2xNOGV3a29neUluT05CSG51TjFBd09vM2VBdG15UEd5N2dWdng5TmpaNGlWYjF4aEQ3Sm0w?oc=5",
+    "published": "Mon, 14 Dec 2026 09:48:24 GMT"
+   },
+   {
+    "title": "4년 전의 데자뷔, 내년 비트코인 전망은? [김민승의 ₿피셜]",
+    "source": "한국경제",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uYTRDcGpEUElRenVNLXVVcmc1ZHdzZU5rSmlJTEVyXzJlWXNXWjZMOW1mTUFSbmM3aTVnMlpEcnUyZG11aXpXY1NHc1FIcXhTMmxQYUd0cXJEQQ?oc=5",
+    "published": "Mon, 14 Dec 2026 05:56:03 GMT"
+   },
+   {
+    "title": "비트코인·금 전망: 유가 상승 속 BTC와 XAU에 새로운 하방 압력",
+    "source": "www.tmgm.com",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMDNnaXJRMUpkQy14Z0FqVmp4a1ltTHIzN1RmNnpUWFBnX0Ftb3JiRjBrQXhFRGppY2FWZ3JRaTFaalotQllqUENhdU54NnR6THdlbW52SXBvcGlvcE4xbXp6QXZnb2I0TmwyYnZldjNtbjMwT3BnV29fdmRUVVk3NHRGRU1mXzEyVk9vdzRsWC1LN292VDNlYWJLd01QZ3lVVG9kWU9kenRnZmk1TVFUY2tQTXNnM3JZUkc3eGd4Mmx0akRRa2thQVphRk9YX01mc05uZHRpNFBPcmlJbmhn?oc=5",
+    "published": "Mon, 14 Dec 2026 16:19:23 GMT"
+   },
+   {
+    "title": "‘반토막’ 비트코인, 더 떨어진다고?…“3만달러 초반까지 밀린다” 전망, 이유가",
+    "source": "매일경제",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1yT1lwa05nRnM3OGVMMGx3YTNISGxOOXV0M3dib1VIejJsaTNMLXlMNndmYjc4VzNyVXpUek1Id0dya2ZqQ0g5WVRocU1vbndyQnc?oc=5",
+    "published": "Sat, 12 Dec 2026 02:07:43 GMT"
+   },
+   {
+    "title": "\"비트코인 내년중 양자내성 적용 힘들 것…4만달러 깨져야 바닥\"",
+    "source": "이데일리",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOXpZa0J2bFVkRkpYSVhNeFlPUkw4bU8xQTBGLXZQTGFBdnAxZFpsUl93eUhuaklEVlZQTmw5TkFJOWtUbTFQc2UxYldRMXdUUWEybGhZcVpIaXhOVHJrYXFjNmN0VFRoT0JqWnR5VElMc0stNEQxdmxvYTVFeEV0Yg?oc=5",
+    "published": "Mon, 14 Dec 2026 23:19:17 GMT"
+   },
+   {
+    "title": "비트코인 4만 달러 추락 맞힌 분석가…리플(XRP) 5달러 전망도 적중할까",
+    "source": "코인리더스",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBKek1PdjNNeHd6b0F3Q1V2dkh3eGVPQ05OWnJ2bTZFeEl6U1J5a3JaVWNlZ1BfT1pScHBINUtCNHhVYmJ5Mi0tR3p3?oc=5",
+    "published": "Mon, 14 Dec 2026 22:38:00 GMT"
+   },
+   {
+    "title": "비트코인 하락 맞춘 애널리스트, XRP 목표가 상향",
+    "source": "BeInCrypto",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1nNjYwcnhiVTQtRUo4eDZJRXB6TEpaXzM1S3JFT1B1UkdSWTBqWnJGRUM5ZFlrczRrN3JCWi1zc19sNGNIaFpFZ1M5ME5WMkhvOWs3WjA0N0pWcDU0S19OOGVqQ0hTVDlhSVhadGNCdElVSDRSMG5N?oc=5",
+    "published": "Mon, 14 Dec 2026 15:37:46 GMT"
+   },
+   {
+    "title": "스트라이브, 비트코인 99개 추가 매수…보유량 4만4310개",
+    "source": "블루밍비트",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zMmJSajR2YUV1RFVWWWUtS3JDeWZoR3VCUXAxN2hUbWE0anFsNEV5S1NIQS1VODdsQU8yZnVhanZSc1BzTlJrYWhoUmI0ZWd1?oc=5",
+    "published": "Mon, 14 Dec 2026 13:13:35 GMT"
+   },
+   {
+    "title": "2027년 비트코인 10만 달러 전망: 그레이스케일, 28%의 확률을 ‘놀라울 정도로 보수적’이라고 평가",
+    "source": "Bitcoin News",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZ1otSTZpNlNub2ZRZ3g3cjZPSGFkMk1xMWVudEdjSi1XR2gzRnE0S2ZucWNkanlRNkpVVC00TU1Ud2cwMlk5WUpMT25PQ1dYZmRzRW52V0YxYUpyNTB1Y0JfaUtjM2RmeGh1N0R5U18zaElUbVFndlhvY19CSkxqZ1EwbGRrUjR0QnpCSEhlZnVHb2lyYWhYNjhkaTU4QTAwSm5OSlZNYU9PdzRYY01lRHpzN0FPR01oeHg2akwzSGZEZkRPbFZqYzZGLXFGejVRWTlGM0lBZGVKcFZHcjNsMmJfZlZXcmlx?oc=5",
+    "published": "Mon, 14 Dec 2026 03:46:00 GMT"
+   },
+   {
+    "title": "코인 시총 순위 TOP 10, 2026년 지금 가장 큰 코인은?",
+    "source": "Mitrade",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVGhNVWp3VzMzd2VKX0VlSnU2U1RDWTFTalVwN0dLNzBUcHFSLWdocF9ubGlza2w4Vzc4aDRFd19kVm9UeUtUVk8xYXVIMmF4ZE82dC1IWkpVTS1uZDBTR2dnaVQ2dHBJdGFGa2tuN0s4S2xnQ3BQMHdYN3pJanVKYml5a1p6YnBsWUJJ?oc=5",
+    "published": "Mon, 14 Dec 2026 10:19:47 GMT"
+   },
+   {
+    "title": "비트코인 -22.6% 급락 전후, 투자자 심리는 언제 꺾였나",
+    "source": "더스탁(The Stock)",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14ZU9qY3N4YVhXTTdCemx1c0hyTlhPdmJZVE5RRnZYcFdFTEdwUkF1WktlR2s2T2Mxa1h2ZE1fV2RNeUdacVY5TDZHSHhWOWdva3ZOaW1XS1VPQVNTWmhfLU9zbWlXbUdUVFE?oc=5",
+    "published": "Mon, 14 Dec 2026 04:38:00 GMT"
+   },
+   {
+    "title": "'비트코인 전도사'의 끔찍한 전망 \"3만 달러 각오해야\"",
+    "source": "뉴데일리 경제",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4tNE1FWDM1QlNkXy1nc2EzOVk3UEhjdS00TEw3ZVdxTEJOd3poS1F5X3QwX1BMbWM0MEpyRzRBeXFsWU0xLUFVWHgtZjF3eWNiMWpYdEZJRjgzaVRsWW10YmphaFVwZTc4QUVzd08yQ0xBZ1BVZ2hkR181VdIBgAFBVV95cUxNZF9LNm8xYlNsX0NBM0xJRm9wRFFDMUlJS1R0QURUbjgzT1dxQXhzMnZtbzJaOElSS2pUZUVocklHbTNZcjE3dDlzQkRhYThEWVlwcm9QM1RZckwzaDFKOG1qeldQSEI0ckp3bEwycXhNQ0RKM0I1Wk9MLXpPVGhnTg?oc=5",
+    "published": "Sun, 13 Dec 2026 01:03:13 GMT"
+   },
+   {
+    "title": "반토막 난 비트코인…\"3만달러 초반 하락 전망\"",
+    "source": "아이뉴스24",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Na2ItYUVQNW9NemdkMndkZUtGU0RxNFdicWtVcFVYSkk0d2FhVFNIVWJJc0lqMVEtREtsVGc0eEU4dWxfc3NVTFdnRQ?oc=5",
+    "published": "Sat, 12 Dec 2026 06:25:25 GMT"
+   },
+   {
+    "title": "비트코인 가격 전망: ETF에 5억 7,000만 달러 유입에도 이란 긴장 고조에 BTC 회복세 주춤",
+    "source": "www.tmgm.com",
+    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQbUU5eXA1dTlObTVqVTkzZ0R0eEtPUVFCaGlXT3FBamlnVTQyVFFQbjRuOHhyZlF2ejYwZjRmOGFDZS1DbmpoR2U4NlZUSnVMckR1b3pyWENXdzdQaVNlZXB6RWRobkNSZGY1U0tJN1Q3NWVZTXROcVhMbVNwbC1mMjFuaDNYZGFaOHVYbEZtZGF0MktrUGZfUDBqalBUNXdTUS1fc3JObU5xRF9NQjFxa3RveFVSMG8xUm5HeEI0My0tRkVQN0tNbGtzMlB3aDhWTTU3eFJLYVAzbGg0OGZfNTNEZEhhZTdPRnN0bGY2N3ZfWTNHbXJj?oc=5",
+    "published": "Mon, 14 Dec 2026 07:23:45 GMT"
+   },
+   {
+    "title": "글래스노드 \"비트코인, 반감기 전 반복된 저점 패턴 재현…과거엔 이후 회복\"",
+    "source": "블루밍비트",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9XbmZ3YW9HYnNBMW5meFozUTV1dVBLeVBTWDY5Vm9FSklCVHUxZ2hzX0d0YlUxZWQzYVFmN2M0RzdqbmtoZzgtSlRtV3N0SnEy?oc=5",
+    "published": "Mon, 14 Dec 2026 12:05:55 GMT"
+   }
+  ]
+ }
+}
