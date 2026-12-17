@@ -1,50 +1,54 @@
 {
- "as_of": "2026-12-16",
- "errors": {
-  "blockchain": "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='api.blockchain.info', port=443): Read timed out. (read timeout=40)\"))"
- },
+ "as_of": "2026-12-18",
+ "errors": {},
  "mvrv": {
-  "date": "2026-12-14",
-  "value": 0.8989205527265965,
-  "d30": 1.1877980830248365,
-  "realized_price": 50775.937754653954,
-  "price": 45643.5340316248
+  "date": "2026-12-16",
+  "value": 0.8736976597356647,
+  "d30": 1.211735576086151,
+  "realized_price": 50299.862365654415,
+  "price": 43946.8720338983
  },
  "hashrate": {
-  "date": "2026-12-14",
-  "eh7": 985.0792013202954,
-  "ribbon": 0.9977373715576962,
-  "chg90": 0.010566357046756458
+  "date": "2026-12-16",
+  "eh7": 977.8427932358445,
+  "ribbon": 0.9864670539750655,
+  "chg90": 0.01827022676873158
  },
  "difficulty": {
-  "next_change": 0.0586462388547031,
+  "next_change": 0.00994064919522275,
   "prev_change": -0.07176806430652193,
-  "remaining_blocks": 1455,
-  "eta": "2026-12-25",
-  "progress": 0.27827380952380953
+  "remaining_blocks": 1190,
+  "eta": "2026-12-26",
+  "progress": 0.4097222222222222
+ },
+ "puell": {
+  "date": "2026-12-08",
+  "value": 0.6047062095692767,
+  "d30": 0.723629592832878,
+  "revenue_usd": 21493267.7102638
  },
  "futures": {
-  "funding_30d_ann": 0.033721133333333334,
-  "funding_7d_ann": 0.021214842857142858,
-  "oi_usd": 4864108696.2644,
-  "oi_chg30": -0.2037354040301146
+  "funding_30d_ann": 0.037161015000000006,
+  "funding_7d_ann": 0.03741197857142857,
+  "oi_usd": 5064356456.272929,
+  "oi_chg30": -0.15215566475705022
  },
  "fear_greed": {
-  "value": 5,
+  "value": 8,
   "label": "Extreme Fear",
-  "d7": 7,
-  "d30": 10
+  "d7": 5,
+  "d30": 12
  },
  "stablecoins": {
-  "date": "2026-12-15",
-  "usd": 280716939441.45,
-  "chg30": -0.019327115263213734,
-  "chg90": -0.06112822181864619
+  "date": "2026-12-17",
+  "usd": 279846477841.54,
+  "chg30": -0.020121359739945444,
+  "chg90": -0.06539538109515963
  },
  "indicators": [
   {
    "name": "MVRV(시장가÷실현가)",
-   "value": "0.90 · 실현가 약 $50,800 (12-14)",
+   "value": "0.87 · 실현가 약 $50,300 (12-16)",
    "trend": "down",
    "note": "시장가가 실현가(평균 매입가) 아래 — 과거 바닥권. 2018~ MVRV<1 뒤 12개월 상승 11/11개월(중앙값 +79%), 2.5 초과 땐 40%. 바닥 국면 표본 2번뿐.",
    "source": "CoinMetrics(자동)",
@@ -53,7 +57,7 @@
   },
   {
    "name": "해시레이트·채굴 난이도",
-   "value": "해시 985 EH/s(90일 +1%) · 다음 난이도 +5.9%(12-25)",
+   "value": "해시 978 EH/s(90일 +2%) · 다음 난이도 +1.0%(12-26)",
    "trend": "down",
    "note": "30일 평균 해시가 60일 평균 아래 — 채굴자 항복(채산성 악화로 장비 끄는 중). 가격 예측력은 약해(2018~ 상관 −0.2) 채굴 업황 설명용.",
    "source": "CoinMetrics·mempool.space(자동)",
@@ -61,9 +65,18 @@
    "auto": true
   },
   {
-   "name": "선물 펀딩비·미결제약정",
-   "value": "펀딩 연 +2.1%(7일) · OI $49억(30일 -20%)",
+   "name": "Puell 배수(채굴수입÷1년평균)",
+   "value": "0.60 · 하루 채굴수입 $21백만",
    "trend": "down",
+   "note": "채굴 수입 평균 이하. 2018~ 0.6 미만 9개월 모두 12개월 뒤 상승, 2 초과 땐 5개월 중 1개월. MVRV 와 겹치는 신호.",
+   "source": "blockchain.com(자동)",
+   "url": "https://www.blockchain.com/explorer/charts/miners-revenue",
+   "auto": true
+  },
+  {
+   "name": "선물 펀딩비·미결제약정",
+   "value": "펀딩 연 +3.7%(7일) · OI $51억(30일 -15%)",
+   "trend": "flat",
    "note": "레버리지 중립. 바이낸스 BTCUSDT 기준(우리 거래 상품). 장기 예측력은 검증 이력이 짧아 상황 설명용.",
    "source": "바이낸스 공개 API(자동)",
    "url": "https://www.binance.com/en/futures/funding-history/perpetual/real-time-funding-rate",
@@ -71,8 +84,8 @@
   },
   {
    "name": "공포·탐욕 지수",
-   "value": "5(극단 공포) · 1주 전 7, 1달 전 10",
-   "trend": "down",
+   "value": "8(극단 공포) · 1주 전 5, 1달 전 12",
+   "trend": "up",
    "note": "심리 참고용. 2018~ 20 이하 뒤 12개월 상승 56%로 역발상 신호로는 약함.",
    "source": "alternative.me(자동)",
    "url": "https://alternative.me/crypto/fear-and-greed-index/",
@@ -80,7 +93,7 @@
   },
   {
    "name": "스테이블코인 시가총액",
-   "value": "$2807억 · 30일 -1.9%, 90일 -6.1%",
+   "value": "$2798억 · 30일 -2.0%, 90일 -6.5%",
    "trend": "down",
    "note": "암호화폐 안 대기 자금(유동성). 늘면 매수 여력. 이후 수익과 관계는 약해 상황 설명용.",
    "source": "DefiLlama(자동)",
