@@ -730,7 +730,8 @@ def main() -> int:
     )
 
     SITE_DATA.mkdir(parents=True, exist_ok=True)
-    txt = json.dumps(out, ensure_ascii=False, separators=(",", ":"), default=_jsonable)
+    # 순수 float NaN/inf 는 default= 를 거치지 않으므로 직접 null 로 바꾼다(브라우저 JSON.parse 는 NaN 거부)
+    txt = json.dumps(_finite(out), ensure_ascii=False, separators=(",", ":"), default=_jsonable, allow_nan=False)
     (SITE_DATA / "latest.json").write_text(txt, encoding="utf-8")
     print(
         "site/data/latest.json",
@@ -743,6 +744,17 @@ def main() -> int:
         round(res["horizons"][1]["p50"], 2),
     )
     return 0
+
+
+def _finite(o):
+    if isinstance(o, dict):
+        return {k: _finite(v) for k, v in o.items()}
+    if isinstance(o, (list, tuple)):
+        return [_finite(v) for v in o]
+    if isinstance(o, (float, np.floating)):
+        v = float(o)
+        return v if math.isfinite(v) else None
+    return o
 
 
 def _jsonable(o):

@@ -451,7 +451,7 @@ def run(close: pd.DataFrame, holdings: dict, analysis: dict | None, members: lis
             "segment": u.get("segment") or "", "ccy": u.get("ccy"), "yahoo": u.get("yahoo"),
             "weight": weights.get(k, 0), "exposure_pct": holdings["exposure_pct"].get(k, 0), "proxy": proxy_note,
             "history_years": round(yrs, 1), "ret_1y": cagr(1), "cagr_3y": cagr(3), "cagr_5y": cagr(5),
-            "cagr_10y": cagr(10), "cagr_20y": cagr(20), "vol_ann": float(r_m.std() * math.sqrt(12)), "max_dd": mdd,
+            "cagr_10y": cagr(10), "cagr_20y": cagr(20), "vol_ann": (float(r_m.std() * math.sqrt(12)) if len(r_m) >= 2 else None), "max_dd": mdd,
             "f1": f1, "f2": f2, "f1_pct": float((f["f1"].dropna() < f1).mean()) if f1 is not None else None,
             "cycle": {kk: vv for kk, vv in cycle_state(lp, cycle_thr).items() if kk not in ("ups", "downs")} if yrs >= 8 else None,
             "exp_return": {h: float(math.expm1(er[h])) for h in HORIZONS}, "exp_parts": parts,
