@@ -123,6 +123,7 @@ def _holdings_ishares(url: str) -> dict:
 
 
 # 현금 대용 지수선물(예: "XAE ENERGY DEC26"). 주식 바스켓에 넣지 않는다.
+_CASH_NAME = re.compile(r"^(US DOLLAR|U\.S\. DOLLAR|CASH\b|.*MONEY MARKET)")
 _FUTURE_NAME = re.compile(r"\b(JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC)\d{2}\s*$")
 
 
@@ -140,7 +141,8 @@ def _holdings_ssga(url: str) -> dict:
     for _, r in df.iterrows():
         w = _num(r["Weight"])
         t = str(r["Ticker"]).strip()
-        cash = t in ("", "-", "nan", "CASH_USD") or "CASH" in str(r["Name"]).upper() or "DOLLAR" in str(r["Name"]).upper()
+        # 이름에 DOLLAR 가 든 종목(달러제너럴·달러트리)을 현금으로 오인하지 않게 현금 표기만 본다(2026-12-24)
+        cash = t in ("", "-", "nan", "CASH_USD") or bool(_CASH_NAME.match(str(r["Name"]).upper().strip()))
         future = bool(_FUTURE_NAME.search(str(r["Name"]).upper()))
         lines_out.append({"ticker": t, "name": r["Name"], "weight": w,
                           "asset": "Cash" if cash else ("Future" if future else "Equity")})
