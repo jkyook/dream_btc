@@ -1,0 +1,765 @@
+{
+ "collected_at": "2026-12-29T08:45:28",
+ "by_key": {
+  "BTC": [
+   {
+    "title": "Bitcoin Falls After Coinbase Hack, Pushing Crypto Toward Historic Loss",
+    "source": "Barron's",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQc3dBelJIQlNaZGdMOTY4RkNZVzRvbkw5ckRsYTM5OEFWR3hmTVVTQkRUQlZfV0RfdlE1SVhkQ3MyTXdoMFo5QWRHVk81b0UwV1VBd2IzajhTMVhUZERVR19yNFhYOHIxZ0RTcl9nNFRqVFRlU2Zub3lYRGZXbVN6eWZMZi1xX1FWdmpr?oc=5",
+    "published": "Mon, 28 Dec 2026 17:03:32 GMT"
+   },
+   {
+    "title": "‘Global Anarchy’—Trump’s Cuba Strike Fuels Massive 2027 Bitcoin Price Predictions As War Fears Hit Gold",
+    "source": "Forbes",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQeGMwRGtkU2JkSDlVbDRLVUlYZU14VmJTaEphZzZwUzN6SzhLUHIzNVBYNHBGa2NzdDFKRElDd05nbEJkX1FaY2ttQmtYNjNaem96MDZvUkdUWnJCbnR0QmxoN0lRVG5sRURwQkhCbkVyR1BPRzIyYUktQXROcG1rNXVoeExfemRMclk1N2lTSHZZNGlDV2ZPWXNOQktGZG5tLUFudWttWDViLXkybVBHM0FuQlQ3b1lCN0QwVnl5enRtVDZJODM1bUk5N0pnUTRlZkd6LVJ6c0w2NG1WSjFKcmw4M1FZbTJQR3pSbQ?oc=5",
+    "published": "Mon, 28 Dec 2026 11:12:22 GMT"
+   },
+   {
+    "title": "BTC price range on Dec 28, 2026 at 6pm EST Crypto Prediction Market",
+    "source": "Robinhood",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZ2EzSVg3aGVlNU5OaG5yVGk4Tzc5S0RJVXNJYzk3aTN3NUpuSl8zbUNiRGdnaG1kUEcxR1NQeWh3VTV3a3BpMHA0YkhGd3VmUXd0QUE5ai1wdm4wVE1lTmJkbHFPQnJac29zaUdON1d1elZNUl9ZQjdNRkRGRHVnT3RUMzFXREp6bURaZE1TeEkwa0Y1c3k5NkR2U2FNVXBZVXZUalRNY0lPUzRfN2lrRDd4bmpxQQ?oc=5",
+    "published": "Mon, 28 Dec 2026 22:03:58 GMT"
+   },
+   {
+    "title": "Current price of Bitcoin for December 28, 2026",
+    "source": "Fortune",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MMXJwTEp2YTlnNWdfWkRvMGthN2FFSi1YWHlhaHZBSVZUS3FaVHdLQUF1VDczYVBtTC0yeXZCX2dCS3VGXzlYVXBXdjNuVnpueGt6QmJaTkpncnJZWVJtQXdiZGg4VWM?oc=5",
+    "published": "Mon, 28 Dec 2026 12:00:00 GMT"
+   },
+   {
+    "title": "Bitcoin Price Slides To $47,646 After Cuba Strike",
+    "source": "Bitcoin Magazine",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1DX1pxWmZaT0pWaW5UeVVuYzZmTHkzaUJfdjBRbnVuSFlQekp3ZXBXZFlXTUdrT0M3c241Z3ZvNFlRdk14OVZmeXY5WHAtZVhGRkd4OFZGaEt2ZEl5ZXVDZHZvLURZR2pRdS1OWXNaU3ZJUFJ0OXIzdkVQSkI?oc=5",
+    "published": "Mon, 28 Dec 2026 14:26:30 GMT"
+   },
+   {
+    "title": "Bitcoin Price Prediction: BTC Could Resume Its Downtrend to $40K as Mt. Gox Transfers Billions",
+    "source": "Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSTRxaFRLYmNMdVdtZTdqUVlTV29UMEdNU0dXYmtzSEY0ckpZZUx2VmdSVFhYT1RGT0VON3VaZ2lWUG8xdm4tRnBhQU5fS0x6S1RKdkJYaU1EWVZweno1TmpFbW1aV3RCMWRrVW1hcHVIYUk3MDdpX2dnQkM4Q2ViM2gtckhtSWZBNmZSYkFLeXNRZ19VRUdNdGRkcEZ2ZXVm?oc=5",
+    "published": "Mon, 28 Dec 2026 13:58:01 GMT"
+   },
+   {
+    "title": "Bitcoin Price Prediction For January 2027",
+    "source": "Coinpedia",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xb25TaUFhaW9zemZ6cllSZW1XdlRYeXdJa2h4MXdsNnlwSExmeXM0QVVCT3lYTXpmLWZ6eXNCR1FmenNsYUxJd1MxUFppWWZzc1VvNm10YWlFc1Rkc0FCVmVkeEVja0dXdzg4OHYxc1RhT0xvSDgwZ9IBfkFVX3lxTE9WWGItdkpBTWhkTUQ0c0xmVC1wQkhMdVNfa0dGRjBEcmY0ajkwODRDbk45amZXN3ZFSGN3anZyUmxHdUl5XzJfRjU1OE1IcDczSFpWRllXOXZBcHdDVHlZeDN4b3VsMF9pWjBDdXkyZ3BZRGRzdUZDd1ltWk1FUQ?oc=5",
+    "published": "Mon, 28 Dec 2026 05:39:30 GMT"
+   },
+   {
+    "title": "Bitcoin Update: Is BTC Stalling Near $45,000?",
+    "source": "www.stonex.com",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcktveGtkdl90bG10YXFyV3Y2YklxQ2wwbmlyZm5GT3l2THF3ZWtYNG5VSGJ1Yll1aFpMNEg1NG5LNHJDUmhoRXVlZ3ZueUhIZkVfeTJaSWVmTWplXzlqSUdEdjlJQ1FBc0hPRzZQV3E5STYtbUFXTkR5cElsbUFMMk1wQ1pHYmJpMU4tRTlKT1NNQjdw?oc=5",
+    "published": "Mon, 28 Dec 2026 20:54:46 GMT"
+   },
+   {
+    "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
+    "source": "The Guardian",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRzlkTndaT2RoLUhJNWk5cUZhTGVRR2FhNnVGREpiYWo3eUlSMTFXc2NUVklIeXNKVVMzMkJpQVNPTk0tOFl0NkpaTDUwdEE0MHB2RjUxdGN2c3BpcllCTDBRb1hWWE9DekFMUkxmNGhVUU1jQjdjcnVzaHo3RTZ3U2FaUnNuZFVIQi1VVDEtR1F6TjRVVEl2aG5ZSmxaNFBRZUFuWHpyMHI1TzdxZHpGX2JlWElxamV2LUlFa1ZR?oc=5",
+    "published": "Mon, 28 Dec 2026 16:48:00 GMT"
+   },
+   {
+    "title": "If the Crypto Market Doubles in Value, What Could XRP, Bitcoin and Ethereum Be Worth?",
+    "source": "24/7 Wall St.",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQS0JjV2c4VlgzNl84a1FDWTd6RXR5T28tWmpYV2JOT3hFeml5WWFDNF9jZENBUi01OXJoWks3MU40YzJ1NUFJclNneUZYQjhISmtfOVZNYXplZUhLOWlqWnk1NkNveG1VZXI0a0JBNUVIdUdmRldnMzJBNFh0ME5Yb1FUeG0zYVkyc0dobkNKcWFXbGpjMmxaLXBMdHc1dzMweUU0YUl1LXdMTnhuMnFuY2ZLclZwVTQwRi1ITmo0Y3ZFZW1BVkxSM25IWF9HZ19QN0tzQXJTVXQ?oc=5",
+    "published": "Mon, 28 Dec 2026 21:33:00 GMT"
+   },
+   {
+    "title": "Bitcoin Price Forecast: BTC slips below $50K as ETFs face first annual outflows",
+    "source": "FXStreet",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVHFTRWhtWk8wMkVsdXNMQlR5MzZPWE1ESUdTQktDT0c5SF9qc0FfRGtvWm1qOGxLOHBUMVpqTkRPVGgwbXpLRDh0QjU3eFR0VlJQRmZQUW1NWFBtbFdxRjBrbER3cVVwQnYyS2tPOFNxTms0LXFCdkNJaWM4YkRXbkttZlEwd244Q1NzX0tGeXpBOTVFSlRDVkJEM0J6cHJyLXREM045a0xiWnlDX0hyWURDUlZ0eHpnNDlDdU1ZcEZLQ29aWjRaZVYwRzEyRGdmZ1A0?oc=5",
+    "published": "Mon, 28 Dec 2026 21:53:31 GMT"
+   },
+   {
+    "title": "Should You Buy Bitcoin While It's Under $50,000?",
+    "source": "Nasdaq",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM0NVOWNFYy1SYXFrUGRlemZRYU5aMFU2RF9oVVVzRi1UaWFTelNIeVpWdE5idk95UkMtYXZUYU5RclRBeFVmYnFGOFlTanl6TXdxX0xBZ3VXeWZxeW1rTE82M3VCdzI3ZlUzWnk4OC1JWEthNFdVWGk0X3I2eFFnbFR3?oc=5",
+    "published": "Mon, 28 Dec 2026 09:15:00 GMT"
+   },
+   {
+    "title": "Bitcoin (BTC)",
+    "source": "Moomoo",
+    "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOM3hhZm44YlVmbHFraDFRbnV3MzZiX3QtbTVOeWN0ZXYwVS1sVU9EMGl4Zmc4c0VpSTJhUGNPNFR1cl9aWlNDVXFpSU9GVVZ1LUpob2FGVXFIbWZXYkJQamRTOVgtSUZ1OUs2eU5wcGtNLU96ZjdMUHZhM2ZPUlhVNXg2UEx2Y2ZCWm1mZUZOb3RQZ1FRaVEtMzZYTUpyOTRBVlF0VFg3OTdMOGttdXFJbzZ2d2dTV3U2NWtiTkZxeG0wXzhWekdzd2huV1pKbEkzZXVuU0Zkd2J6em90dHBwcW14QlNUQlAtXzdKbWswcmVVdC15Y3A0UklpeGg3bXpZN0tqU1hCakc0VGM3MDRuRlVYSWFOWnpTcTZmcUVGRVdGNDhsTlRqdnBUQWpVdw?oc=5",
+    "published": "Mon, 28 Dec 2026 18:37:44 GMT"
+   },
+   {
+    "title": "BTC price at 5 PM EST on Dec 29, 2026",
+    "source": "Robinhood",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR2QzeWVFZG45aFlZSmhKdHJINXJCaGtTTExBVjk1S2h2cTV5dy12MzdpVF82UUVOblBNa0lWZG1OT1pNT0FFWHR3TFc1d0NjWThQWmx0cGthUk04bDByVFdwMHNnMTUxSHBDb0xwVE44SHVLVkViLWFiUHZKclg0VjctODNKcldKNmppdTBkZ3VWX0xkLWtuMTlrZlNMVXlvdDZkcXA5eVZjRmdCT040?oc=5",
+    "published": "Mon, 28 Dec 2026 21:03:44 GMT"
+   },
+   {
+    "title": "[비트코인·리플 시세] 5만 달러 벽에 막힌 비트코인…리플 4.2% 하락, 국내 거래 39.3% 증가",
+    "source": "톱스타뉴스",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rWk1hNngwa3pfZmlsWmpnMUxnSkVBMmQtbVVzeGl0RXhtNUk5ZmdZX2t3VVFaUzBzcHVLeVYtYUdYMm5MU3BMcjRtM0VQUWpZcWZqLXlLMkx3bXdMUDVIVU5CNzJXdmJIcmphNmNSdU1jdw?oc=5",
+    "published": "Mon, 28 Dec 2026 22:17:08 GMT"
+   },
+   {
+    "title": "[오전 브리핑] 비트코인 6,586만원…4만9,000달러 하회, 스트래티지 매수 멈춰",
+    "source": "코인리더스",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9DbFByR1lBbWVZaE94LTJWdV92dV9PMm05Z203SWdoTkZXZV9hNnhoZUswdTBMWWU3eVNuVkRmbjlmekFQZGNLSF93?oc=5",
+    "published": "Mon, 28 Dec 2026 21:25:09 GMT"
+   },
+   {
+    "title": "폐업한 거래소 마운트곡스, 16억달러어치 비트코인 이체…6개월 만에 지갑 이동 재개",
+    "source": "CoinDesk",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeEhJel96Mi1JUW85alRLM3dja2VHVjNfell1czNQOTlIZW9ZMFQ5cTNHTlpkYTNRYml4NHZWRDNGSGRMVVF0N1B3UkFOZFFBUFcwaFdUN1dOYmtNaC1mR2JtWVVwQ2M1SUNiUDE2YmRKbjE4ZEhzdHJtN3p4amxjV3BPX3dBbzgyaGRHdmlqdHZnc21jeVdOQnNoNkJlTUdybUdRNlFMNFBfNTNfcjc0RGhyM2V0OVdROEY4RA?oc=5",
+    "published": "Mon, 28 Dec 2026 08:35:30 GMT"
+   },
+   {
+    "title": "2026년12월29일(화) 비트코인 시황",
+    "source": "네이버 프리미엄콘텐츠",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcWk4RlFzd3pWeFpvaVNZYmRtS0VOb0F2UVk1QWZsUmNRNTJqaUcyb3R2ZkY3R0NKSWVCRGJvS3dvUkNkdDQwSVVqTFhJZmp5Qk1QbjVNN3AyVUhwLXZzLXRlR3FKX3NDc0kwYUJVZk9GRUJiNUNUTlVGZGtsTU9iQzhn?oc=5",
+    "published": "Mon, 28 Dec 2026 22:23:00 GMT"
+   },
+   {
+    "title": "[자정 시세브리핑] 암호화폐 시장 하락세… 비트코인 48,561달러, 이더리움 1,540달러",
+    "source": "토큰포스트",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00ZU1nWWlodDVZd0R6VUVxOGI5YnE5ZEIwdUViUUVkRUpNaW96VmF3RVlpWlBiNDFqRm9RcjhweHZKcVJOSjZBc29VYkJ4c0R2akZjV3FuYmzSAV5BVV95cUxPZEMxUml2YmNNUlZpXy03SEVkeFd1NWt3dFlZd0Ixc2VRTDVBVklESDE3eFZkVGZiLVRZQU12TkFZOEs0NWdHdlFjbS12WVZUS0hjMFhhU21SSWRUWDBn?oc=5",
+    "published": "Mon, 28 Dec 2026 15:04:06 GMT"
+   },
+   {
+    "title": "비트코인 하락에 거래소·블록체인주 주목…다날·한컴위드 영향은?",
+    "source": "핀포인트뉴스",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzRUk3RFdwYXBSRURVaklQUnZVdm81cGRMaXRCTDJITzljODUwLXhmLXduR0MxZTZfU3VzQkRBdXhobEEwYnlRMFdtYm0yN2JaVVViOGtCbUxFRGNCX1lIRnEzenYxWUdiWjlUb0VHRXZ3MDA?oc=5",
+    "published": "Mon, 28 Dec 2026 19:32:41 GMT"
+   },
+   {
+    "title": "마운트곡스, 비트코인 매도 임박? 3.4만378 BTC 이동",
+    "source": "BeInCrypto",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02bzAzRFY0NjVncVdrMjMwVmt3NFZOOElwa3p2bnFocF92WkJza3ByMkRVSzdiU2ZqbGhkaWhOMVg3YWNxSl9FQ2xrc0I0d0NLTERvVm5zYWgxeF9yaGVQeEVPaEtoNE1MQngxanBDZw?oc=5",
+    "published": "Mon, 28 Dec 2026 19:51:53 GMT"
+   },
+   {
+    "title": "[코인 브리핑 12월 28일] 비트코인 올해 43.8% 하락…2년 연속 약세 가능성",
+    "source": "https://www.standingout.kr/",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5IV2F5alRHMVFtX2FGVDVxR2tpbExkZTdxSkp6XzZqVGZuYjE1eDhYNlB1YjRnMkFSXzJZTEMyaS1GSlp5NTRfeDlIWDdMbXdWYVFnY3l5VXhDRzFBQm1kNVhHZmJvRWxrdlZZ?oc=5",
+    "published": "Mon, 28 Dec 2026 04:26:38 GMT"
+   },
+   {
+    "title": "[크립토하나] 비트코인 5만달러 돌파할까…美 연준 추가 금리인상 관건",
+    "source": "지디넷코리아",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91NG0xS0xOZUJaQlU2ek9vaEgyLVFjanU4UTZNX3R0elRaN3RQakZ5ZXlhcHhYQURORndYQ2hEOFNueG1YbHVNZmpvQkxBYVItX2M0ZWNB?oc=5",
+    "published": "Mon, 28 Dec 2026 02:04:18 GMT"
+   },
+   {
+    "title": "비트코인, 2027년 8만달러대 복귀할까…과거 사이클 '눈길'",
+    "source": "디지털투데이",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kU2pld1lQNl9Yamw2UzRscEg1WU8zODhHenh2TlpuS21yd1VJNzBBenFUQUJ0NTFELVJEYlhzaHdfV2F6MGNtUjBTUG9QZ3ZnNThicnh0cUVBdDJnNXdOUXFBYVNUekQ0cVcxaUpSWjJsQUE?oc=5",
+    "published": "Mon, 28 Dec 2026 21:30:00 GMT"
+   },
+   {
+    "title": "[모닝 시세브리핑] 암호화폐 시장 하락세… 비트코인 48,587달러, 이더리움 1,549달러",
+    "source": "토큰포스트",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DcktfUXJndXpxZTBtOExRVTVhc3AtOTBSMWtRS2paMktXWFZ1Q282R3BJZGhKX2Y0bTd5aTVUNngxV3ozRG1qYzBMcDlDWXNleVlQWEZuYjfSAV5BVV95cUxOV3FmdGhWdFcyTWdWY0h5TkVFb0R2ek9JXzF6TjlFOHA1a0JqNTFXeEdFcXlsTjJQXzQtX2l4ZldZcnhPTm5seVZHdkU0M3IwUDFVeXViMVk0RGplZkZB?oc=5",
+    "published": "Mon, 28 Dec 2026 20:02:08 GMT"
+   },
+   {
+    "title": "[시세] 비트코인(BTC) 연말 매도에 밀렸다…5만 달러 되찾을까",
+    "source": "코인리더스",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5KVld4S3B5TUN2bnN5MVlSRkZiM1FHUE5KcmFvS2ltQWYtYXNPYzBDWXIzaGp6M3QwOC1tZjN0RGRVRzdrc2pLWUpR?oc=5",
+    "published": "Mon, 28 Dec 2026 06:07:02 GMT"
+   },
+   {
+    "title": "비트코인 5만 달러 사수 실패… 쿠바 공습·미중 갈등 겹치며 투자심리 냉각",
+    "source": "핀포인트뉴스",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5YUXN3SjRqV3R1WVVnUnN3UFRnWTRGWXJINmVVS0V2eFlvM3Jmb0dhX21uS3FTcEtEeTM4RS1kSUg0VDVfTEd4RUdxelVWWms3bUJ6bjhoaGNCbVA1NmNfempiZ0R6Z29SVVp3X3A5XzZjSzA?oc=5",
+    "published": "Mon, 28 Dec 2026 23:36:41 GMT"
+   },
+   {
+    "title": "[시세] 비트텐서(TAO) 밀렸다…188.86달러 넘을까",
+    "source": "코인리더스",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5TOFBjUXV1VGIyZ1BtTEsxQko1SkpTXzlWdVo0UFBOd1pidFZobUt1aFl2ZHl4UnVwUjlDU2dMcHZ4TXFJVjlXZ0tR?oc=5",
+    "published": "Mon, 28 Dec 2026 13:05:23 GMT"
+   },
+   {
+    "title": "[저녁 시세브리핑] 암호화폐 시장 하락세… 비트코인 48,409달러, 이더리움 1,549달러",
+    "source": "토큰포스트",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53d1RKN2xhYUoxVk5CWGUzZWVwM3pDYTlGUDJ5WlFnYS00eXQ0RGVHYW0wNXBSN0VJT1Yza01CYWZXd2pmQ3BUT3h4STA1T3hsRHVLM3FnUDXSAV5BVV95cUxOMGc1ZHhJWldkNnAybVg3YWIyQi03QW5ReDc4SmdCc2ZIZTlYa0M3WmpMUjNVZGhTeExYbUxrSjdKTmpkTXY3Y3lyeEJ1S0xZZF93Z0JHMjBGOWUxazZn?oc=5",
+    "published": "Mon, 28 Dec 2026 07:02:04 GMT"
+   }
+  ],
+  "INDUSTRY": [
+   {
+    "title": "2027 Bitcoin Outlook: AI Security Narrative Set to Weigh Throughout Q1?",
+    "source": "www.stonex.com",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaUpSeTZEYzUtQ3dzODY3bXVtNnNPMkRfXzR3azlJVGlWRkhoS0lNNFZCdDQ1M25CMGhaZmJjc1VUZEdzTUl0bnZ6MWJwYTFTVkRWQzRJRGV1bFRBMlV0eW5OQkEzMHNLYmxZbzRUWnF5ZVhSLTZuWjVLekJUY2dzdERjOTRvanpLeENWMDJ0cFJLa19jMHhCY0NfcUczdVgwVi1zdzdFZFYzcVJmdy1XcGI0YlRnaGJj?oc=5",
+    "published": "Mon, 28 Dec 2026 19:20:45 GMT"
+   },
+   {
+    "title": "Crypto Price Predictions 2027: $100K Bitcoin Is Possible",
+    "source": "Bitcoin Foundation",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWFFjWTN1VlhIMkZIREtTek9JVVVZdC1pam5rMHU4YzMydDRMckh1TFpiTnpmLXUxLWl6QlJ5VGZZbDAxRDU4eHhybFBYakxWQnFoWmJUTVhNM0Z2LWF3anN6dUhIV2d6MmlPSUNhRHJvVDBtdC1ibE5uVklhaXNUMk90c3lHTnNIOVhBSXEtdmYtLXViN1F3V2xhbTE5eHRRLUowN3k5T3RFZGNTN1RGb29BeUVvUlpvZ0VCdw?oc=5",
+    "published": "Mon, 28 Dec 2026 21:23:48 GMT"
+   },
+   {
+    "title": "Bitcoin price prediction: BTC USD briefly topped $50,000 on Christmas before slipping back - what price r",
+    "source": "The Economic Times",
+    "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOQUpIZHloMTBVLVpvbXBJWjNXYXFlTldQaFlId0diSV83YUh5WGpGb1VOc29Lb1VqUUozbWFGQWZaYjBuSnBBQlktTkE4Rm8xY0tBeHlsdHB4WlJfYjhkMmRYV2laUFMyQmF5VW1kLWVScTMydjBvVHBFNTNnWVVXTGplSHNUUURqVWRnNTVFTmxUV2tRTHVuNzdMV2lGUTZ5STVjclp5cXZhdW9SZ0tERzV5cVI5UEtlajQ3bFo3X3RWR1AzZGdPNE9ZbmpPR3BELVkweVF2VktZdDM1OU5TdVJ5SXc3MTNYQjdsZmJ0NmVpd09jZDdIMThkZmpuRklFaDdoc3Y1cHRLTjFKbGVpdG8zMm5tdWxUOTlaNElDekxwZ2NpNHNtd0ZYNTFXQnd1YTdvN3pwMzhjUdIBvwJBVV95cUxOcGpoTG9LMENYNzhETVI2MWZUWUg5ZnppcjQtcTRWNldDelAwZzZUbktmdGlqc29uV1FydG5FcHVVbGZ3LU9QQzItbzJxbExvbGZyeGY1cHdFZDRkQjNNU3YzdTc2YmFNRmE5aFdZdFNOdnliazJHQ1ZvMFdqSFpTdms0eDFxMWJxVklTOHVETTJpY2tpMjBuLVBIN1ZSRUVHd3pXWFhCTC1XckFodjVUVTN5dlNsYXhiWTAzdmZsYlZ1ZmxiVkJCNWpGcHFEQlhNa3JSVXZGNjNtS2tiVGlHTGVEWnpWUVVPcjVzQ3c4MmZKbjlFbHl4bWRMLU9tWlBFdUtHTE1ZT2RyNHBfMTNpamRyNjFIUjNoVFZma2xXZHFOZlJHU29EUlhpdDJxWm04S2x4V1Q4dExtSjFSRGUw?oc=5",
+    "published": "Mon, 28 Dec 2026 13:38:05 GMT"
+   },
+   {
+    "title": "What can investors expect from Bitcoin in 2027? - Burlington Times-News",
+    "source": "Burlington Times-News",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObE9XeUtjS3l0ZDFOZ0tBQ2NuVF9aLXo1dzBVSElrOG0zSlJDelV5Y2dyRFlBVWdvdEVxWGwyZDlZY3RURWlWYVFOWTcxYzlzOFZTUk4zdXdIWmVCOU16a1VwOXBraTFndjhkbzJERXg0aDdMS0pPalc2VXVmWlNkdVFOdll3UFpIcHFwWXpZbHptQUlYWU5xUEU1RzkxTWhnWDU0SGc1c1hEUWJMUXZOb3l5cGVBblBhb1VsTHc1ZmpuZmRoRnhJOXF2V3ZZVklz?oc=5",
+    "published": "Mon, 28 Dec 2026 22:41:00 GMT"
+   },
+   {
+    "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
+    "source": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOakJiOUhMdmxhdVd5YUZmM2tMTlgtOVhoVGUzd09LMzEySTNQLUNXUHd5d0sxZDZWdXNXX3VZanRtcVpIc0o3Xy1tbXp4cGZjbHVqUEtOSzl1U3RhSm9JQm5pV0VsNlFscHphVG1NbGV3c0drSVJLd0lZNjFQTklaMmo1MVViOHpxMHZmSTE1TGtfUlI3dkRialoyNUNvWXFMRXRMaG9zUEZ6alhrZkluS2RpQTRRMGQyTGVCRV9icWdmSlg0UThjTnNReVlzN0s3MklQQ1ZEUmZoN2dEV3NN?oc=5",
+    "published": "Mon, 28 Dec 2026 10:36:35 GMT"
+   },
+   {
+    "title": "Bitcoin’s 2027 Outlook Hinges in Part on a New 401(k) Rule",
+    "source": "Barron's",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQzJzWDFsRlZCUldGcDB4ck1hQVNScF9mcGcza3JNbzZBNVBXT2JuaXIyN1FHekphZ0p0R1RHSkFYdkhVbXBtQWczbmd6S2VwTjZNOFRHUVlEVHNwVDBMNmNyS3A5R0FCTmd5TnZCQVdDZDRjZXJRTFdvcFdFdnUzOUVJOE1kRGIzMlJOaThOUjhGWkU?oc=5",
+    "published": "Mon, 28 Dec 2026 10:30:00 GMT"
+   },
+   {
+    "title": "Bitcoin Price Prediction: Could BTC Fall Below $40,000 in Early 2027?",
+    "source": "Coinpaper",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbWpKRzhDcjNOSXRhbVpOdVVUXzVaRE1Rb1Vhb2prVUdHLUM1LTVaZ2RfUlpfVllJaUtJajBLSG81TlBwcDVwWTNCQmNIekt3VnJHSDBUUXEyZ1NWZ1lkTExtZnhyQWMtVWpJWnRFVEcyc2IyN29Od0V6aEVjZHBvZmxlZGtsSzRyY1E5eVVmVGJTRVVTNG85VWh3?oc=5",
+    "published": "Mon, 28 Dec 2026 15:15:21 GMT"
+   },
+   {
+    "title": "Crypto market outlook: Can Bitcoin reclaim $50K before 2026 ends?",
+    "source": "Crypto News",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE16ejdscm9nU3lhbWdMUlB5em90dDFpbDYycFBTdlVzLW5JdGZVZlJnRFd4WG16UzR5amVZaUM1cEJfdThFMGpiUldBWEhQbm1XaUNwZXZvSzFxbXRmWnFkVGQ0R2c1SHY3b3prQ1FJTkZ1UWtkYlRaU0hR?oc=5",
+    "published": "Mon, 28 Dec 2026 20:26:54 GMT"
+   },
+   {
+    "title": "Bitcoin's Mining Difficulty Has Fallen 14.6% in 2026. Could the Unusual Mining Slowdown Affect BTC's Next Recovery?",
+    "source": "24/7 Wall St.",
+    "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQWUNPLUZVUnRpd3kzcGxvNFgxYmF3bWZSbUlxeFNQNXgxdFE0OVBlMEZHWFh3c0JqbU5yQXFtbldQV1RFVFNFOU5RdlZULXNpLTYxTDMtanNjWmZCQ0tpT2xwV19weHNyalNLNnllR253ckQyRkxGeERvQncwT2VMb2NodE4wajR0THdrdHgzcmpkOXVjMXFrXzhWN0UyVDE3T1ZzMDhZckxLcjFXOGZzMWhTTnpjdlZlWnFhWTlNSG02RjhUTU9Ja0tYdGRLdVNYMGhHX2w3MXRCYmNCMV9uRlRfOGo1NGdKemNPalNrMVA4WVZFdlpDNFlBcjl3Z19XdWlubC1iZDM0UVlJUDZCbzlFQTgwZ0ZteUQtQVY4SHRVQ2dJVlQtWnMzVm8?oc=5",
+    "published": "Mon, 28 Dec 2026 18:35:00 GMT"
+   },
+   {
+    "title": "Bitcoin Price Prediction: Trump’s China Chip Curbs Hit BTC — Can $50,000 Hold Before Year-End?",
+    "source": "CryptoRank",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRTFFNFZic200ZjNMQUp4bVd2cS1ZT2JfVC1ZWThLbGpmNEFFdmdoLUpHMG4wc2ZmQlZBMVZHbVpqOGNNRnJyMzlsSWhpcUQtd3N4bzZLNmpTNG5mVVBVOXgwa0p5eGRQX2hQcGVBT2xVbVBTVXg2UjZUVXo0ek0xRmJKTkZMM0kzbjB2eEJhX3FWWGNzV2JPSTR5TWhtMFFBcllWNFRPT1VwdVY3UjFTcjJJR0R4ZEo4Wno5NjZWRFlLSzg?oc=5",
+    "published": "Mon, 28 Dec 2026 12:29:56 GMT"
+   },
+   {
+    "title": "Bitcoin Forecast: BTC Struggles to Hold $50,000",
+    "source": "www.stonex.com",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcW9ZTjZkNzBTU1pZeG5sMlZWenRzeDdJNVoyM3N0ZkV4LTYxZjJoRWdNcEZqdkJuaDdTUWtGNUR6SVRtRUc5bnVHVUE0c3pBdXRGamtvdjRpOTNUamljelU4VmVuVS1yY0xKWnoteVZRa0hOa1RRZTRiaml3dGVyUFc1UWEzUGp6bXFlSU9nZ0xSRmUwWklOSQ?oc=5",
+    "published": "Mon, 28 Dec 2026 19:40:12 GMT"
+   },
+   {
+    "title": "Old Faithfuls Win the ETF Flows Race",
+    "source": "The Daily Upside",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSjhRSzBMSUFySlFwOXZ3X3FKUUliOG1JNGZORHowdmZ5SzVuX25WQ0dxWjFDc1l4UDF1aElHd2lJdS1udnl1LVBpMlBkaHZNM2RvMmlBa09uTHUtcmtlSGdjUDFDTEVvT3pTQndPaWVsbS12ZmIxQW03TEljb21BV2Rva0lhYmczQUJWSlpLSXRJYnlJ?oc=5",
+    "published": "Mon, 28 Dec 2026 05:01:00 GMT"
+   },
+   {
+    "title": "Bitcoin ETFs Ended Christmas Week With a Surprise Rebound, BTC Faces Pressure",
+    "source": "Coinpaper",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVmR6d1lCb0JRc29MMGFycndHQ0ZZWnNjaXlEdWMtd2MyTFpsaWRQeEcyOHJtRDVmWXhEQXBqckU0WFBBQ2pUQ281eGVWVllxcVlUNURUZGdqQmZ5WklvR201dWJBcUpuVjdYSUpTcGZxdHhxNGsxMzNqcWZqbExMZ29uUDVnbnkwNUFTOEhnd0Q2SFNxSTZaRHp3SUk0RU1RQURBaGJrWmM?oc=5",
+    "published": "Mon, 28 Dec 2026 05:24:58 GMT"
+   },
+   {
+    "title": "Bitcoin ETF Flows: What Do Inflows and Outflows Tell You About BTC?",
+    "source": "Markets.com",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRkpjNmhjUTFnN2x1elNjeHViMnZtcE1NaWhjb1l1NVpSeG9aT05GVjRMeDcybk1yMnVvLU95Z1RfcUdZTUhNMVYxWlhVbVJ3M01vZUNIellLRXBidUs5eVg1X09Uell4OEY2VVJuQnREV3hFYkNNMTBKU2pSZ1NtWExBUTVGVWoxdnc?oc=5",
+    "published": "Sun, 27 Dec 2026 16:02:00 GMT"
+   },
+   {
+    "title": "Bitcoin Ends Year in the $49,800s, Heavy Resistance Just Shy of $50,000 — ETF Inflows Pause",
+    "source": "BigGo Finance",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5idTV1VUZWdDhCd1YwcmY4UWUtd1pwV3pIMEdMNm8wUjZYQWs1LVZKY3ZSUlJaU08wTWNVenFUQ2J1NWtmWmV2S3hENm1RRFRVMFZGWHplWUEwRHFIdEE5QmhLZnMybTRBOVRaT1dreWJkOEw5S1E?oc=5",
+    "published": "Sun, 27 Dec 2026 23:05:00 GMT"
+   },
+   {
+    "title": "Bitcoin Price Nears $50,000 Again After $281.7M in ETF Inflows",
+    "source": "WEEX",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQY25XTXRlVFZZeVlmbUQ1cG1PNTFyNUNCc2twZUFSUFdZTGhMdzR6QmJIRGRQQ3YxZ3QwdDlFY2JPTjN6c2RHd3c4ZHRseENvNEFXVVNJMTNheGplRFBlc1dxZk03X3p5dU1SN19sTHpnR3BMaC02aWJSNUtYSXFGVHo5eEFFUW5PUklReWYyMHhUQzhmTVpsT1QxdzFfc0VYN244NUotRW5xa2JuSmc4eFlzSmRqempuRVZN?oc=5",
+    "published": "Mon, 28 Dec 2026 07:10:54 GMT"
+   },
+   {
+    "title": "What Would Bitcoin Have to Reach to Make 1 Million Satoshis Worth $10,000?",
+    "source": "24/7 Wall St.",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObkRiRVhyY0tIVXY4V2pYQXNKTDhYaVV0LXFQc3NPcnpKd3ROME1KbkVwYk43d0JNblJXaFdHbFl5STVMT04xaWpmTFVOUFRkMkpmNjI5ZUdDUVRkeFNIWTBpc1F2SVh6YUxtdUFNSTVNcTdIcEdhMmJVR0FDV1pUT0NjYUZaeXNEaDVZVlNiUHBKWGFwXzJPOXliUFdWWDBmbVcxQXhadVhoempFemVLV0d0U2hKb3kwLVJ6SFdpMmpHclhkSHZRaWJR?oc=5",
+    "published": "Sun, 27 Dec 2026 21:57:00 GMT"
+   },
+   {
+    "title": "XRP ETFs Rebound in Weekly Flows Following Explosive Santa Rally",
+    "source": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTFN1RkppbzhHTG5ZM1NjSzdEYUZRVXR4YkVUaFg3Rnc5VzBTTXpzc1FUN2FOR0d4N0NxWHQwaTdNVGozemFwcjI5WUxwTU1zMmtrd2V3b080OFlrWC1oVHVqakNKbEVmWXhIZ2NWQkFxWEUxaFZrUjVLWXZ3OTFNcTNoWGlEaEdYdnRnX1ROTTJlUURQbEl3ZnhDVVJWN3Fkdk5yb3FIVHpzekVoNjJjbkViYW5fSHVmOXgzUTZNMA?oc=5",
+    "published": "Sat, 26 Dec 2026 11:08:39 GMT"
+   },
+   {
+    "title": "Crypto: Zcash Crushes XRP and Solana in ETF Inflows",
+    "source": "Cointribune",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZVNEVGp1QVdDWFVzZlJjaDJ1ek8xZ0FGQU5JZjFPbFRYVkY5M2lRZV8tWW1MbnpTdGZmV21uZVZ5a3Q4X2NpRllHVkw2R3ktUno5ZmNCSElQOXRfYmdwZndlMFNfVEU3N0I3R2dLN2UzNDd6S0lLdVJWbDJXSTdCZmN6enl2V1RIaWc?oc=5",
+    "published": "Sat, 26 Dec 2026 10:34:53 GMT"
+   },
+   {
+    "title": "U.S. Bitcoin ETFs saw about $141 million in dai...",
+    "source": "Pluang",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9WNlY4V3M1bGtrVS1jQVM4MTRrb1pnZGdyWFh5MTB0UnVkSmV5eDBzaFQ5Mm1lZVFLdDhFMUd1eldqS3R1anJ0WW9aTnlhMUFYX0RKOE1nTHVjaFRmS004SjdpVFI2UEpsUjJ0YWdhM2FoaDdNMEpETVNYa0Y?oc=5",
+    "published": "Mon, 28 Dec 2026 14:06:50 GMT"
+   },
+   {
+    "title": "XRP ETF Inflows Return After Weeks: Can XRP Price Break Its Downtrend?",
+    "source": "Coinpedia",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORkVKSnRqZm95S3o3dzVkZUFtMTdmQjZid2ZyajdKNTJsblJyZDNPN1BIeVd2enVjUlkzMGh1ejVtcXMzbkxwZXRlWkdYWHlmR2xvT2g0TU1yMmJMaHdFeTVoaUkwWXFrNGtRV0NYSEZ1ejBOOHBNaThtYWJhcUltcXVucno0S3RTNWQ4ZFF6MGFvVGllQ1czRGFyNjltNzRyUTRtVnhSelZoQdIB5gFBVV95cUxOOVZ5cUtXSkxhREozNXhoekVYRW15UzlQMW1Ca2ZFQUdzdE5EbGZYamh4eFZWZUhfNnRCVVdmb1dnd3AwYU5ocklEMUZDRlJkbkJJMUE0S3loSXJxX3FaYm52X0lMTGxKaFBmVFBSd3RuZEZsaEhfZHNZdTBWRFh1R2pTRVlRbjFZdDQ5c1Qyd0QyT0dLQTI1MkNfVnNEeGR1eTQ4SDFSZTFPSENXdGZrcHdrWWJJOHY1UnhTbEdwTjh2Rk5hdEZBTTVheUxNSUZsa25GQTN0MC0yeGh4SGNOanpxX3dfdw?oc=5",
+    "published": "Sat, 26 Dec 2026 16:01:00 GMT"
+   },
+   {
+    "title": "Bitcoin ETFs in 2026: Record Outflows and the First Losing Year",
+    "source": "Bitcoin News",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSXdLYUhscVZ1dllkdUJZVWIwbFowT0hyR3d0ajhKYzZTZDBieURTd1djU3BEekRUUTdOOHMzWl9lT2o2MG9ZRGNyZUZnMG5tcTJqcXNRQ01IOWg1RElobDM1Ny1pUElmZzhHd0J2RmV3X0UyVjVKWm42TnI5QXMwdnVzaDliMTU0YWhTMDMtTDlSbkU?oc=5",
+    "published": "Sat, 26 Dec 2026 16:00:00 GMT"
+   },
+   {
+    "title": "Bitcoin and Ethereum ETFs Turn Green on Christmas Week, but There’s a Catch",
+    "source": "CryptoPotato",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSnduc190ekFUT3RnV2xGZThqbU1MbWdNMU1TcnBmMEVCcXIxNU1DMWZXWmJfZjNjMGdsM04teVRvQjBBYjNCVUpkQ2plbXlTWFJlUXRMWk1jVlNxa1BWaXBBRHk4SEl1b0pJQU5UVW4wQWJfWjZpRTdYQ1RvejRsR3ZTY2tNbEh3T1Fha3R2RHlLM24zWUxzYkM5bFZNVnda?oc=5",
+    "published": "Sun, 27 Dec 2026 12:58:00 GMT"
+   },
+   {
+    "title": "Global ETF Flows: Broad Index Longs Take $410M, IBIT Jumps 5.4%",
+    "source": "KuCoin",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWHJUcE12dUlVTHNXdFVOSkR0d1FNMjdNRkNXUVFTaEtVakoyT3JONFpJZl94bTNJRzRydjRWdXM2VVNPTGE0dFhybGZVSC0td1hSODU1Vl9Tb0MyOEVvYnpTR3FBam0tVE1odDQwcnZ3cGx2UVlXTU5Nemo2UWNEWklKS0tpbjBEb2N0M1FIdVVKVVhwUTk5eQ?oc=5",
+    "published": "Mon, 28 Dec 2026 02:55:52 GMT"
+   },
+   {
+    "title": "Zcash ETF Beats Bitcoin and Ethereum Funds: Can ZEC Reach $1,000?",
+    "source": "Coinpaper",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORlhudzlfZmN2dEI3VnVtMVRINFJwNjdobERnaXFOSzhsWkhvRzlINDJ1QlFzV3d1dmdzMXoyaXBYanhwOHNWUk1JVmhOS3RkVjVGbER1SWt2MDJ6MGlwSF84bVFRcE16dDBqT1hnci1PSDl5RDIyLVlURFZvdGpMUTN1eUQyRU9hal9HdWRLMkZvTFhZ?oc=5",
+    "published": "Sun, 27 Dec 2026 21:29:44 GMT"
+   },
+   {
+    "title": "Bitcoin Price Today: BTC Slips Below $49,000 Ahead of Fed Minutes",
+    "source": "Markets.com",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QT0EwSjI0b1VUUGp4YmM3OWJnQ1AyeGt1QjZHTUVJT0gzV1pGY1NIZWhXMldwbGZEZ0F0TUZEM3hyQjdTaW55T1RDaS1oTDNqWldyWHJFaFlZeTd2ZF9pX3dwVUJZem5EQk9pcg?oc=5",
+    "published": "Sun, 27 Dec 2026 16:03:00 GMT"
+   },
+   {
+    "title": "MILESTONE | For the First Time Ever in 2026, Bitcoin Mining Difficulty is Set to End the Year Lower",
+    "source": "BitKE",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBmdXlzNFRfc0dSSWtibFdKNFlPWkpyQmZiQk45U2VFYkFYN3QtVDB1d3dfSWVkMG9KYTRhUkFrei16RXF1SzdTQmRCRWRudDJJOFdaMTR5T1BLSDZFNkFfOVFFa2h3blRDak1jQ2k0VFNOazF5QkV4SlFnNWJlZw?oc=5",
+    "published": "Mon, 28 Dec 2026 06:00:00 GMT"
+   },
+   {
+    "title": "Bitcoin Mining Difficulty Falls 5.9%, 2026 May Be First Yearly Decline",
+    "source": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSGF5Rk9YNGp0UnR2MEV6ZUpRbGtxdkdqVzBDYjV5ZUN5T1BEdDY2N1o0OVdIeUlCT1NqRUhqXzVWRjZBQjdaRGVHX1JwNnVud2VlSXk2WndubmNua05SVTNIZ2pLejZiLXJIMjJRaUhWRmdBTnhkVkNpNnY3X3VDSkhfM242VjB0ekw5ZnFWVXdFVkg4ZmliS1JIazBrMDlXYTdYdUF5bUw1V2l1cjZmWnI2YWRHZWpUcFhRZlpsRG5ObG9SWVZ4MW05Yw?oc=5",
+    "published": "Sun, 27 Dec 2026 21:30:28 GMT"
+   },
+   {
+    "title": "Bitcoin Miners Face Profitability Crisis as Hashrate Drops Below 1 ZH/s",
+    "source": "Coinpedia",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdDJWajB1bHU0MU8yZmNUcC1rSldITTBuTmNtdUxLblBEMWcydzNaM2JlbVUyTnJVQXUzdE0yeVlvTVRTb1hRR2NQamZfeFhGVjRUZXFJaWlfNkpTbXJEZXRYeWpRQy1HYjZ0R09VenBwTFNNZDBZRFdhenVVdDVvcW5lSXlXZXJ3aW1LTXQwdUNaUU0tdDBRd1RfYmZIaDd60gGmAUFVX3lxTFA3WXhXbG5JQVpRLVNIMlFpX0VRZFFOQV9wTThRR20wYTB3VFE1V05sUnBROXM3S3NFNjZjRVM4NUxUSU1NaXVHVjcwVkQtMG1TaTQ5aEtCTkJoX2FSQVZxUGVzZjlPQWgyQVd5SE1mRWxsNFVLZEFfNnBLTGtVQ0xRRmdUTmpMYWVPeW1DTFFsLVJLblZUS1pRajRMY05sOEUtRHNWbFE?oc=5",
+    "published": "Sat, 26 Dec 2026 11:35:46 GMT"
+   },
+   {
+    "title": "China expands its ban on Bitcoin mining",
+    "source": "Bit2Me News",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE54dEp4elcyNHJvTGtsM1k2blh0M1AtZHE5a0xHRGFtaDBrLWNkTFpxekVJNUlMUU5wbl9JaF96ekhmeS1yd0NNUjJKQVUzRjkzLU1Obk9hQURncVJZMWNwZko3aGl6b2EzWmo4V1E4QkJPRWRYY1htVDd6Zmg?oc=5",
+    "published": "Mon, 28 Dec 2026 13:00:35 GMT"
+   },
+   {
+    "title": "Bitcoin Mining Difficulty Heads for First-Ever Annual Drop — Why Are Miners Switching Off?",
+    "source": "CCN.com",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOWJYTjRMVmhtOWVuMlRIb1hPMko4Vk5lblFNbl8tT19FVlRvUlZjcXM1QlJLOVIwZnpYZTNOV1BXZkQzQTlTWGFDVC00Ujg2MDFSUWkxaVk5RWZBRVRlbF9SUTNuRkJPOHlvWjdINU5uWEp3bFNOck96OU5fU2ZSWHhVR1BYZw?oc=5",
+    "published": "Mon, 28 Dec 2026 12:47:16 GMT"
+   },
+   {
+    "title": "Bitcoin Miners Collected 912 BTC in Fees by Mid-November, vs 1,720 in All of 2025",
+    "source": "PrimeXBT",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM29QVmtZS2VHeTVLelNuWEg2STJrdnBvUlBRaEJoOHd0VFFCYVd6WEM4TmhFODFfdHBJNEJFWWZ4bjdjb0FhQ3h6MXlHVkgzbWNfeENLV3FyZDdXVTJHZFNOVS1VZ3NtVFpGN2QtSUNOTWRHLXQxV08ySXpGb2hhMmlNUjdoWXNOa3p1bS1qRVlLNEZsMUU4UlJqTmxUZzRZUmNpQjJaQnRVZw?oc=5",
+    "published": "Sun, 27 Dec 2026 14:02:16 GMT"
+   },
+   {
+    "title": "Bitcoin Mining in 2026: A Year of Survival, Innovation and Transformation",
+    "source": "Bitcoin News",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOU1MLUNUeFZRYWJpWHhVMkZXNGtIaC1CQVhHTFJkMzFkd2cyY21WVkpFRHNXZ0V4dE1BQnJCTkdVbkc5aUhKT1VsTWdjOFdMZWhLRElydTJvaFRjYWNnWXFaZnNDR2otNC1NN2xCR0NMTDRneVJLa3hjbnN5ZmtoSFJld2h1V01Va0s4a0lBVklpSjVGYXJF?oc=5",
+    "published": "Sun, 27 Dec 2026 16:00:00 GMT"
+   },
+   {
+    "title": "Bitcoin Mining in 2026: Survival, Technological Breakthrough, and Changing Business Models",
+    "source": "CoinSpot.io",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSFJ3ZlVvSV8ydHhuNWMzZTc3UThjMWFKalNUbU5TZmlIYl84YTNTcERuNnc1UUFXV2ZMbDNYT3BackdMRWJhVWM4N3ExYVFPYUUydHAteXRaQVJ4eU9STnBFdUVPT2dnZ1g2TG9fR2c4elRQSndIVkhVanNuS3VQOVhyOW0wc1NTbXE2UHZXLV8ydm5BMU9oaEhQQnlUTUdXRnYwOEdOUDNObmtMeVFFazFNRk5SR09OVDFhLTZYbw?oc=5",
+    "published": "Sun, 27 Dec 2026 20:00:54 GMT"
+   },
+   {
+    "title": "Analysts See Bitcoin’s Next Peak Coming in Late 2029 - logos-pres",
+    "source": "logos-pres",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcHJDSG9rUl9xYVAyekkydEdhaTVBU2xDX2Vfb3g3Z1MyNnVTYUtRWVNiMHpaa1BtUnppNEkxR1cxZFdUR1A4LUJoZXdUZXZvUjVSVGM5MVlOUVZFUHVFQWFKZGVIN0xXY2ktaHFsZkJSUjhGbWEtNWw2SGJLOXZaelNR?oc=5",
+    "published": "Sat, 26 Dec 2026 10:15:48 GMT"
+   },
+   {
+    "title": "Saylor predicts whole-bitcoin ownership will be rare by 2140; miners may rely more on transaction fees.",
+    "source": "Pluang",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMnBYZUhkOTVocXpUNHBvbWNldnRESXNaVXdSUjZhSGltaXhRS3gwOWhBcXRNN01MempSRDRKejFBRXBTUnRvbTVVM1ljUU85YWhGUG1CRnMxN1dXRUpoZUNQUEJ6aElGUXdLeHBOcFdNMnRxOVZxaElXejNVakowUWVjNHdnM1FCWk1rUFEwbVNYRVpXMURsemQ1QQ?oc=5",
+    "published": "Sat, 26 Dec 2026 17:27:43 GMT"
+   },
+   {
+    "title": "Bitcoin mining profitability is squeezed as hashrate falls below 1 ZH/s",
+    "source": "The Cryptonomist",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40aElWdE5CbjZOZEtlYkJpYk44Q3AzY0xWYnBOYmw2T3pIRmZKRUhwaWNrRUZRcDFteHZaWmFxdG9XOVd5YlhPVE5uVVFCSzhiZDQzTG91b0o0cDJXeWJhQ0Zra1JyNzN2RXdUM2p1UGZuOWdiU0E?oc=5",
+    "published": "Sat, 26 Dec 2026 10:38:25 GMT"
+   },
+   {
+    "title": "Bitcoin Halving Returns at Day 979 Drop From +143% to −23%",
+    "source": "Bitcoinist.com",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IWXJDWHV6Mktna0JIWURVTldSd003UEtIOXladTZ3TzJoYlNRZEhMLTJpejEybVRzdnZLRE1lOWtGakdBMmlLV2hfZVZkX3YtS1huSmVGTWM1QzjSAWBBVV95cUxOdm5zclVDeFhILVhnUHM0cWJKVUN6elN2NUg5eXZFeElBbjVudUVRY3F0bGZrMHdzQ3luSm5MdXkzcG4zLXU0Z3dLUGE0T0lCcHZSRHRxS3lOVm9Ha1JEX0w?oc=5",
+    "published": "Sat, 26 Dec 2026 15:28:36 GMT"
+   },
+   {
+    "title": "SEC Proposes Broker-Dealer Financial Responsibility Framework For Tokenized Securities And Non-Security Crypto Assets",
+    "source": "Legal 500",
+    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPUDZTa2NYemdzSlNvWWtsUFdLWUc3Vm1pT29vdjZ4T01lLXdxc0xZdVM5dGptOVoxNGFtNmRhWlhWa3dHdFhDMDVVWHRiRUxaS1NJc0cyWHR6OEV4S2Q0UmRsd0ZtOVVCWHhxcXUtTXFaQm5oNk9rWE05RmVJUEcybEpnVGpWRU1vMHdSWVZ2ajZpLWxMTFVHSTVRN1RGdmpJLWs5V3I2aUhXZ05iQThDNVlWQmJLUTQzNzRBaUhYaERmM0ZrZFNycUNaTFQwWURoeDBuUVhiNS1xb3h1NUVFcUNhU2RXV1FyMFktVFpxbkx1OVRmSXZSeHg4TmROaTZ0d1VmTXEwNDl2MWxB?oc=5",
+    "published": "Mon, 28 Dec 2026 16:39:33 GMT"
+   },
+   {
+    "title": "How the SEC wants to make bitcoin (BTC), stablecoins, tokenized assets part of brokerage accounts",
+    "source": "CoinDesk",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZHU1WTVGU2F5WlJ2VWhzUkExNjJpQURQdHJSam93VHZsbEgyTjE0V0lyY2xBc3pucmRzVDA4azkzeFFpTWhySHF0ZXlEdURoOFZjMXUtdFdzNDZUNUNmWVJnMVR2UEpUbVBNdkU2Zm1pSEgtNUNkVjBHbjE0YXlLeTdSeXp6UUJReGpYNXM5bXBtcEI2ZHJERF9qTUhVb2h5aWxxQXlWRUdncWZYUUFnczctckdtRm1rcHBjb1hlSUtDbjVzVkU3Q3dYeGltT3h2OEdvc0dn?oc=5",
+    "published": "Mon, 28 Dec 2026 20:34:24 GMT"
+   },
+   {
+    "title": "SEC Moves to Ease Broker-Dealer Entry Into Digital Assets, Setting Up Competition With Exchanges",
+    "source": "bloomingbit",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE81SjVYeUtXM0MxU2pOZUZvcFluNWExbGZfZF9ERnNOUUxQRVhVSG01XzEtWlQycko2QzVMbDdVWXlhX1lxcVYtaC1mRmszbjJOMFEwRw?oc=5",
+    "published": "Mon, 28 Dec 2026 21:41:28 GMT"
+   },
+   {
+    "title": "SEC Proposes Letting Brokerages Custody Crypto, Tokenized Shares With Lower Capital Costs",
+    "source": "BigGo Finance",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HRktqM1JtZmpWTG9EblJDVGwycEczaXdVQnRtYmFtN3k5V3N0YXFZUkwwWHNYWVJaYU5LUEdFY2ZhVU5BNGFraVI3ZmMzREVEX3VLV2JCaU5wUzFxOUVkajU0cmhIMDNxMERWYllYY090VVBZWnc?oc=5",
+    "published": "Mon, 28 Dec 2026 23:40:22 GMT"
+   },
+   {
+    "title": "Trump-Era Crypto Rules Face Democrat Reckoning As 2027 Arrives | ZeroHedge",
+    "source": "Howl.Link",
+    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1aODlCREpvaWh6WVNBWGN4aGlVaVZINm5QSnF2TTBiTVFPOGdLdXd6d1l4Nmt6bDRkOF9j?oc=5",
+    "published": "Mon, 28 Dec 2026 20:59:56 GMT"
+   },
+   {
+    "title": "Agencies Accelerated U.S. Crypto Rules in 2026",
+    "source": "Briefs Finance",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdkN4X0lGbGxBeUJldkZXMXYwaFVYS2JadS0zek1oRHc5WnlVNWhqUkMzVnpPN2FjTm55RTFMUjdxOURBSE9pX0ZuRFFpZE5fdU1XMm5EVThlYi1iT256THg4TkFaSXF5ZE1XWkhobUVVQ2FQTWVOcFVBOS1UUGhjU2RnaGtNYzhuOGptLTNnbDE5UQ?oc=5",
+    "published": "Sun, 27 Dec 2026 01:38:00 GMT"
+   },
+   {
+    "title": "US Tops 2026 Crypto Market Influence Ranking; Japan, EU Follow and North Korea Places Fourth",
+    "source": "bloomingbit",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5kd1JHLTZzajhwRmZxV1YxMXRzdVowYVl2Y3ViOE1BQUxnOW5UaHNGSEk2NXFPTUdxTVNoU0FvYXRtWGExbFJpOWs0WjRWbW5pV1JMQQ?oc=5",
+    "published": "Mon, 28 Dec 2026 19:13:30 GMT"
+   },
+   {
+    "title": "Narrative of the Year 2026: The Crypto Ideas That Grabbed Investors and Markets",
+    "source": "Bitcoin News",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdGFsS09Ed25fTEtEaUJiSHhFMFFzQWJ0VFBUN2RNYkM2dE9IenhKZmFmQmwyeEdXTFpiTk9PMEJVUzRFZTNBM0x4RVMtOVh6dFBTSWFmWDU1b2pmQklLU2QxMFJQaGVMZU9YS0U5TjItd0lWQnBYMHVsUllfQlFiaGVqWkp1OW9jekFjbG9GWnhhR3paLUgxTGpTVkZZdlF0QUE?oc=5",
+    "published": "Sun, 27 Dec 2026 20:00:00 GMT"
+   },
+   {
+    "title": "Thailand’s central bank and SEC may soften stablecoin wallet transfer block after Tether and Circle talks",
+    "source": "Cryptonews.net",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBualZKTmxabVd5NUtkd2EyY1AwN2NnR2VUa1cxem9yemhtbVAzYVcwZHFkS2s0TDE4WlBJdW5HQnQxbTFnNHlKRDdjckR5Wk9qMnNEZ0dn?oc=5",
+    "published": "Sat, 26 Dec 2026 11:07:26 GMT"
+   },
+   {
+    "title": "Inside the year the SEC and CFTC moved without the CLARITY Act",
+    "source": "Cryptopolitan",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XcGs3V3g5UDYxMXYxbTJKTnBvZ3dYOEQxdm1rOU5ERks2SUZZLXhqcms1alNla204ejg5YmlMcEsxWHYtMkxJaGNiMmZBQXVyTlBLTzFDNjJHWS1GUmlueXp3YlB4YVE5ZmpkSkNiRjVER00?oc=5",
+    "published": "Sun, 27 Dec 2026 06:25:56 GMT"
+   },
+   {
+    "title": "SEC, CFTC Write 2026 Crypto Rules as CLARITY Act Stalls in Senate",
+    "source": "BigGo Finance",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLYm1zb2NxdHlYckQwdllZU1MyMl9QNjh6RWtGUmpCdzJjQkxJZFF3bDdaM1ljQU1Ib0d0S29jdE9PdDM3RS1aWHVkQzlMTlpSQU45c3l5ZldXUjc0VzlJcjFYWHRnMzk4VVlyYjhiWTJoc0VLM0E?oc=5",
+    "published": "Sun, 27 Dec 2026 07:08:53 GMT"
+   },
+   {
+    "title": "US Crypto Regulation: This Year's Impact On The 2027 Outlook",
+    "source": "Mena FN",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWThGNFRrbE5acEs1S2lSM2x5NU1mbjVDb0tnT0tiUmtQRkRzY1hBMTFpRXo3NHRsX0oyR3FYcDVUQ3dSLWFzTVNfYTVQRDVJOXF1Ui1ZUndoZno0aXhFcUpFZ3ZScThrNFNBdHY0YUs2OEVySl9acG5kaDF3ajYzbGdyVldGRzEyR0dHdm1JcEhOZw?oc=5",
+    "published": "Sat, 26 Dec 2026 08:31:41 GMT"
+   },
+   {
+    "title": "GENIUS Act Stablecoin Rules Take Effect Jan. 18, 2027",
+    "source": "Briefs Finance",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdGdYZklNRDlZRUdpQVNTa0cwMDlBWGJhZUJiYWNRY3duNlNBam5lRXhHbGV0RXNQM2U2RENGamhraGFTak1JdFEza3VYWnEtS1BMNGpiZTcyd2xNbXJVZ0N3Um15UGhYbWc2OGFuSWRJTUhZel85LTQxVXFpTUZjV2VoTmdUZw?oc=5",
+    "published": "Sat, 26 Dec 2026 22:57:00 GMT"
+   },
+   {
+    "title": "Bitcoin Quantum Debate, Stablecoin Rules & Circle’s $300M Deal",
+    "source": "StealthEX",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSE54MnJ4MDBBRm1sVHhJR0JSa3B0ZkRXQ3dpa2haRXFNcGVuLS1IeDVSNHBjcnZmeWlkbDBvbkdBQXY4X0hmRGM3VXpSbXRDVUpPamJHYWxPZnVBSFZuSzA4OTJTYUI1REJsOWowb0V2NE0zSzF6SVJud1dvdWFuR1NGRV85ZVQtRE9EWQ?oc=5",
+    "published": "Mon, 28 Dec 2026 13:42:59 GMT"
+   },
+   {
+    "title": "Tether and Circle Discuss Stablecoin Rules With Thai Regulators as Wallet Transfer Limits Ease",
+    "source": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPaXAySjhSREN4SEJTNnJ1Qm1WY0lBd0hneE9DRkhyX1hYRlh0X0dpWUppVmlQTVMxVFpFeEtHdk9ycWFnSlh4dUFmS29VMG9HZzl0NzdXcWppaE80aGxSeUZVS0Y5T2hXTHFkTTNubDEtWjdGdFZWbzFMcGhCdzRnUERaWXdhNVRWMnFvaXFxdVIxbkxDODNEcU1OMTJXTVRJRlBGR1FzR19kVk1IcWluVS04bHljakVVZmttWTF4WWRlZ3JhUU1EcHVkMTJlN0xXNjNrZWlFMjhPTnZCUlgtNE00aUtpOGVid3cwZXhR?oc=5",
+    "published": "Sat, 26 Dec 2026 00:35:00 GMT"
+   },
+   {
+    "title": "Bitcoin Treasury Companies Shift From Buying To Managing Debt",
+    "source": "Forbes",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdE9Mbm5vUDdQbDFERGRScWlqbUtVZGlkV0EwbFZ4UnFWNmQ0Y1Y5ZkR0SUJ5TGN3VkQ5VjVEYTkycURLWHQ3SjZITHNYZ3h5eTJqT0RiNEZKQUtSS09XWDNEUXNoZG1BMjRkcnd5WENTSTktN201MmUtSHpSOWxCdjJnbW9mOWY3eEE2VUg3TzVJcnlLTjFBdW1nbGdLUENNRVNvcDF4ZF9TV2p3UF9NN2ZYbFJoV0M0?oc=5",
+    "published": "Mon, 28 Dec 2026 19:11:19 GMT"
+   },
+   {
+    "title": "Peter Schiff Sees a Disaster Brewing at MicroStrategy After Latest Bitcoin Move",
+    "source": "Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQejVXR1dfU2U4azhWZlRVREdVY1FlaFJORWRxYVlZeHNsaFBIOUkxWDhNUHcxNWEycTZmajFwZDZFVGNPMkRNUnVmM1NVakRpbU1jWkpzUG9aMWNGd3NTamdvTzkyU1loX0hWWVFwSzN6TkdJLXk0RV9FRjhLdHowSnN2ZXAtRjk2SlczUkVfSWFVbEYyTFBJRy1oSTdSelJu?oc=5",
+    "published": "Mon, 28 Dec 2026 19:51:53 GMT"
+   },
+   {
+    "title": "Strategy skips bitcoin purchases, spends $243 million on STRC buyback as Strive adds 94 BTC",
+    "source": "The Block",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWWR0TnJqekRNRGIzQi1QX0VmMzJKS3NRTmRIUG9hNnBCMVBnMW9TazM0Znptem9MUnlYM1JLN3VEU2dpZWNsOGQtSWF0bnFrMG1LbDBEekpJLWQ5bldjQlJMWGh0OEpITlBFUDNqdFlvX2FWR1dnV3NxUWFaSWtoWVhhenZsZS1uN2NVaWFsdTdrN3ZNWmJjcXpPWnM1NXVqT3ZkYmNRbUVVX25zMzlwaG54OEZJMVBDZ2dJYjA0M0JzSFpJUUZHcF83RXpGaXQwWDA2ZA?oc=5",
+    "published": "Mon, 28 Dec 2026 15:58:28 GMT"
+   },
+   {
+    "title": "Strategy buys $243M of Stretch preferred, adds no bitcoin in past week (MSTR)",
+    "source": "Seeking Alpha",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOWswSG5DZXpOVHNQZzZBTEFLRzU3LUJQZ0FpVG05V1YybUI3ckFqMXV6NHJRcDZJUVFlREJUQXBhSzBSVVhROTNOZDdvV09kVEUwRW5lZ0ZDblBsOWNZUnFsUHVNS3pWZXdNTlVTZnViLVU2S21IcHBueTRjaktXamh2RDNuMWJrbTY0ZEUzQ0hmTl9LV1B1QjlnTVFWaGxZS1hsMTdiZGsyRHNpajdGZQ?oc=5",
+    "published": "Mon, 28 Dec 2026 14:10:27 GMT"
+   },
+   {
+    "title": "MSTR Keeps 855,000 Bitcoin After Week With No Trades",
+    "source": "GuruFocus",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNEJQakZ6WmluSnllUnVNZnBCXzFsVGR1V0s2LTBVNmtWTUFGMWlaUXFzODEteGphOVFmNHpuMHkyYjQxb25IQzVMWWVkVHR4akM4NzJGSWtaNXNwV3pKeFlTd29OT01xcE5YdzJpYTNCSnBCbS1ZTnZRVXZvblZQSmVZOHI3b1RHdGtJNTVpNlZKbkpQ?oc=5",
+    "published": "Mon, 28 Dec 2026 14:36:35 GMT"
+   },
+   {
+    "title": "Strategy Halts Bitcoin Purchases as $243 Million STRC Buyback Targets $29.7 Million in Annual Dividend Savings",
+    "source": "FinanceFeeds",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNT0lWVHV3czg1Y0hPa0FDYUlDOXRveWxDOHpHdnN2NERZNGo2Mlpob1JyUXZwRlJoRC1MeXdnZFZORFY3Z3RUTlh4R2dDYW8wS255eng4WWxNeUsxZ2VxelBacDJSZWJqMXlxaFpOTWwxZDdRWW9BV2hTbmkwLXdrbmdrNHhxRVJkdDZya2FMS3R3cmgwREtUX090ZWxuMHdGeDhpY1Nsbzlwd2EyUkQ4aHpIMzV3UENleFBNRG5rOVdCWlBnanlESE0temF4YU0?oc=5",
+    "published": "Mon, 28 Dec 2026 17:45:59 GMT"
+   },
+   {
+    "title": "Bitcoin Price Below $48K: Why Crypto-Linked Stocks Are Facing Fresh Selling",
+    "source": "CryptoRank",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS29odDNlME43Mk5ObGFzVExoNXBSQXpLWHRWLVh3TG1lUi1Ud1dMQWRzS1Bja015TVlvSWxyTnZFYXNOWEdQNm4yNGtXandwRFhYZXZlQUhXQTRSeXhtck13YWUxbS1yUEZhUUU1U1BUdktUVUxmMW45NERFVU95blpjNzBYSjZDdGZtSFFsUlhscDR2UXVRZVk3MHpVRXNMNE1JaDZLaUZWY0hDNWR1NQ?oc=5",
+    "published": "Mon, 28 Dec 2026 15:38:40 GMT"
+   },
+   {
+    "title": "Public companies’ net Bitcoin purchases totaled $5.07 million last week, down 92.8% from the previous week",
+    "source": "WEEX",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPT09vQTF5U2VxVzJIdkxCTEdDSTFRalJDQUdpX2xWZWZCN2hhVE01dkd4UXJBV0pobGh3d29TeWY0bEVXb0JhdkpHN0ZmVV9fNzhOczRuNHlRc3J2QUR5bjA5YXh1N2pOME95eEd0eUpHQkl3REVYX1RVd05WMkRfSWN0MGdNemxYSGxXNk5xVnV2azlaS1lUUUFtelFzZUVUR2xZZWQzWFYtTzNxdjU1X0NpUFF4RnRwZnNEZ3ozTkttdEx3eVFBNDhGMm9xaWhDRnA4cXNRX3hDTDlXZ3BMMkcyMkpkNFBOWTA1MFByWQ?oc=5",
+    "published": "Mon, 28 Dec 2026 15:59:04 GMT"
+   },
+   {
+    "title": "Strategy Stock Forecast: What Happens to MSTR If BTC Falls to $40,000?",
+    "source": "Coinpaper",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSEphOHdfSUlVODFTN2hUS1EzX3p4QXRUNll1aW9zX2FiMG8tZU5kR3FWYW53S0VHOUNndWxDcmNiTDVLNWZ6Qng5cHFiZmFMQ1k0YnMzZ1JLT1YxRnJZeHgtSVJRcERzUUR1Y0tMV0pJMzFQcXJGUkFiUmVIX0l3ZGQ5b1JWRmhXVEEybW9yYVRaeGJxMGQycTdoVQ?oc=5",
+    "published": "Sun, 27 Dec 2026 23:49:47 GMT"
+   },
+   {
+    "title": "Strategy's 2026 Bitcoin Haul Hits 182,500 BTC, Yet Per-Share Exposure Drops 8.7%",
+    "source": "BigGo Finance",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ETE5nd0dQT2F4NUNkV24zSFY0Qy1YTEk5N2gxU182Z0YzYno0clgyZTdEc2N0M3plTEJ5enBmY0xvYVVpWXJTT09zUTNaRE8wREZ5aFVWUXNiRmxVNjFCTFlyWFZRMi1EUW5QYnlFTElXME9faVE?oc=5",
+    "published": "Sun, 27 Dec 2026 09:05:00 GMT"
+   },
+   {
+    "title": "MSTR Stock: Strategy's 855,000 BTC Sit $22B Below Cost",
+    "source": "FinanceFeeds",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNW5aNG5rTE05ZXVYZU4zZFVwdEtZZUtSQ1VPNklkTnFvSGRvWmswT3BnZmhJVU1pdjZGSjV4NHVLWXoxVnZTejdXM3VRdm1zbmdMbXQ1SzVZaGVXbXA1VnEyTnJaMXZ4aXpObVhYams3eFpTN3pxaEEzdGM3cFBvWWFIRUlXbmc3bTk1UkQzT2VSVm1wZ2VqNTY0c0ZPRGpSZkJJVUo5YjBVTFNxekJFMlRqUHZobE5IelNpVWkwYUlqa2Z1azlidA?oc=5",
+    "published": "Sat, 26 Dec 2026 17:09:12 GMT"
+   },
+   {
+    "title": "Is Strategy (MSTR) Stock Undervalued as Quantum Risks Put Its Bitcoin Holdings in Focus?",
+    "source": "KuCoin",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBMdUQwRXA2Zk5vWGJ3Z29wWDNFN0xUcF9rLUo2LS1oQl9QOWQzYUFyNEI1blpXWkFzVExyVG9LUXNrLWdGMXN3LU5Cb05QclJfa3pIOG83NDdvWF93bmk5LTJyTUVhYWEzN2FRRFVtOEZCd05MdTBZbQ?oc=5",
+    "published": "Sun, 27 Dec 2026 03:51:30 GMT"
+   },
+   {
+    "title": "MicroStrategy Tokenized Stock (Reality) price today, rMSTR to USD chart, marketcap and volume",
+    "source": "CryptoSlate",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pVFd0dEhaNUc3NFVTYV9JY1FySjk5NmZvMUpvQmF3LWdJaGRWQ2o3SWd5bFNPZVRnS3djS1VIQTktdnNaRVJCc3BXUXV0SFEtMU91QXNqUEZ0Q1JVRUNCX2tMMEdzT2Z2MTU4RTFyeXU1ODRhbW5N?oc=5",
+    "published": "Sat, 26 Dec 2026 19:47:48 GMT"
+   },
+   {
+    "title": "MSTR Stock Forecast: Can Strategy’s 500K Bitcoin Holdings Drive a Rally to $189?",
+    "source": "TradingKey",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeHprS1NOV1RZdWVXOGtYZjlSMjV2OW9JR3hiSDdVTXBSS21jcnFXTWU4RlRVNnM1UTZqNHhKMjRpYTgzQ1hsVGE2TEZ0SEN0cWZqcXgyLUlheENuU1EtWGVYNzZqNzhLcXNqTmRTb2VnLWlqY3BtRVpyeFNIX0xyLWY2WkVGRTZHd19zS3JoX0xTRFMzOFdEY3BkOGlodzJqaWpGUnQxNUpaVFhmZ3RmbTdyZFFWSlhiMHdaV0VGM2Y5TWgzaGgxNzVIbkF2UHNodGdxNw?oc=5",
+    "published": "Sun, 27 Dec 2026 01:59:48 GMT"
+   },
+   {
+    "title": "Strategy Bitcoin holdings stay at 855,000 BTC after $242.6m STRC buyback",
+    "source": "Crypto News",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNVp5TDZUX3lUNktaY1BlQXlDRV9qeXZrMEtETWNHZUdnMnFaS3ZDODEwQUtrcUUtY1VYczl4dFhWeHVsTVFNM2YtekYwYkE0eVhFRUVNbDZpTzlOWmRTbm1jeWZGa3ZjaGxxWF9HOGJNaWFWckd0bEVfdW1LMGszY29NbFhKY1Vrdng1S1hERjVpM1VaWGc?oc=5",
+    "published": "Mon, 28 Dec 2026 13:40:00 GMT"
+   },
+   {
+    "title": "Will 2027 be the year of the global euro?",
+    "source": "The Japan Times",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeTZlczJNcXdmQ1ZkTnJBRkNXU08zcmR6M0VVYndPWjIwSG0zODgwVzdGZEdsOEdEOHdNVmMwWHIxNTVrdGJMWHBid2pnSTZDMnRLVTFkWTU2cVNtNnY3RkxtMVEwcEZ3SG5JU0syUzROdjVRMHJjNmlJR01NTTRCM0hRMjVCQQ?oc=5",
+    "published": "Mon, 28 Dec 2026 08:35:00 GMT"
+   },
+   {
+    "title": "Yen nears 163 per dollar as markets weigh intervention risk",
+    "source": "Nation Thailand",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FNVpnYTMxTlNMcHJrM3lhaGUzc1VzVEZUR29WMU44dHNDV0dhaFoxRWZfZzBVUl9RbnUxTFFBeVFKbkZvSXlnNkhmTHR5Z2lYN2R0MW00bDY3WXZpNDZmT2FHRHk0RmM?oc=5",
+    "published": "Mon, 28 Dec 2026 09:50:00 GMT"
+   },
+   {
+    "title": "Bitcoin's 2027 Bull Case Hinges on Fed Easing, Cowen Says, With March and Late-Summer Pullback Risks",
+    "source": "BigGo Finance",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByNEN2cllhY1JDM2tyVUJxZlhMRHpDQnAtTnZUdk1KcXNJTFEzb3NDTHNwd2lfME41TzAxY1FjWDdaVWpwLS1RQUhxTjZ2VW9VamIzNEtBV0tyRTRSWFBLUTBDazF5dTl1Y3dyd3NKYnpTVDlyU0E?oc=5",
+    "published": "Mon, 28 Dec 2026 10:55:00 GMT"
+   },
+   {
+    "title": "Deutsche Bank: The Digital Dollar Is Quietly Rewiring Global Finance",
+    "source": "The Dark Side Of The Boom",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMERULUZsR3lHQkpVWEdqaTVJQlVXTGJmakR3UUVVblJ3b2stQUF3bWFuX1lXakRlTzZHbmFxMnFXei1TNnNXY1ZLeVJlZ29jeHVxbmFaRVNJWUZDSVJJTXdaNEt1R1p1blJvYVJLdDR5ZjhzQ29XMFY5Mmw5ZXFFMDhn?oc=5",
+    "published": "Sat, 26 Dec 2026 21:31:05 GMT"
+   },
+   {
+    "title": "Dollar Reserve Holdings Fell $143.9 Billion as the Yen Gained Share",
+    "source": "CEOWORLD magazine",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOXRxZTY5bTVOSlNFbW5VNFNSRTA3Ymp5TU5nVWJ5YjNaZXUyMzY1U2VWZnpLZEk5aXFycFdrRWkycm5HSjkzSUtPbDYtcHJFU1ZQM3lQSWc2amJydHZDdVd3ZEZWZlA4emplTTZNNFAybjBvVXl3UkMwRHE2Tkc1ZVFHSzdqZHQxdU9WeUxfZHBpX1VaTUIzeEZTVkpoRUhj?oc=5",
+    "published": "Sat, 26 Dec 2026 12:48:43 GMT"
+   },
+   {
+    "title": "USD/CAD Forecast 28/12: Rate Gap Supports Dollar",
+    "source": "Mena FN",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWHUzaGRmTGJFSUhJMlV1aVl3QkRhY3VyWVFvOVZtdDBUc0NsQzJ0NmxxdkhkQ3RaXzZvdUZ5SFVtNkw4LV9ydDdWaE5qMnBIS0pnWjlPakNTNEg1T1BuY3ExUDV2Q3ZEeVJVQzUwUWQ2YXN2dDl2RE90TlNNYnlocw?oc=5",
+    "published": "Mon, 28 Dec 2026 07:16:45 GMT"
+   },
+   {
+    "title": "Rupee Weakens 56 Paise To 93.49 On Month End Dollar Demand",
+    "source": "Deccan Chronicle",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU0JoVEtXSVNnYUNjX2lROEpkaVUzZHEzUzIyRDV4Y3pDb0FYakxob2FBTXNQcTlXMTB5d3AyT3N4RXhaRG9WdE85Vks5b3R3MW11M0I4aGhxcGpXRC01Rk5DWFZFWDdBWk5VUWZRMkg4aGpLeGNhNU5qV3dwN3d4SWxBY0xLRFBYNlJ1azJpaUt2VUZLWWJTTmlPMnBLTF9fZ08yeXFJSdIBrAFBVV95cUxPUXZJOHBRNWNlU3FrY1dpV0RSb3NIUXNlVzZVdFBYQXFycFpJUl9pYTJ6YmpMeWVMQjJRemZVTFpMenh2TDhINmRiTjBFN3h1STlrUDBFWnkwN3pnOC01TmJHdWNnZERxbnNoeU9ySkd1Qkxab0I0Y0N1eTFaS0lvdndNT01raHh3ZkU3RS1abUE4bzFwMDJzaHpmV0RsTXlIV0lVY01fYXlqaEM3?oc=5",
+    "published": "Mon, 28 Dec 2026 15:56:42 GMT"
+   },
+   {
+    "title": "Rupee falls to over one-month closing low amid strong demand for dollar",
+    "source": "Business Standard",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQX0pJbDR6cEdUcXQxZWVMekVQV3JRdWw5Nkd0MUNmdVBnRnBsN0FFb2ZtalUtcDRBWl95ZWJFUl9Kc2FqbmE3UGdSUjdQYW82VVE2bHpxVEVoVHY2aDg5clF2QVllSWdUenp3ZHRQQS1BX2hYUUhJeTBTTXhaVW5QT1NrcmJjVHl6NDZGYWE0b25Ma1FBZVdGckF6SnpBYnRJSzl4MTZXOHNmRDR2Yy1PZktwc29McEg3ZTdDRl83OUFkQnluMkRrX1hyb2EyclRyWURPUNIB2gFBVV95cUxQRTlqUDM2TWRiZGZGUWVVSi1URnpaVHFTLTBzbHkySlB3cDRsMklTaXd0dFZYLXg5SlZhSnVWQkhmd2ZJR29xY0R4bllzNE9JVEMyMnRZSU5VT2Fjel9GSGhZV2ZvNVVJbFZmSllibnBOMnBNcWhBdjdZNnlIYmhDVWlNLV8xc3RlQzdTTGtSNEhJeTdfSTRvcU14NmpiT09XU2plRWxRaUplRTZXSjktM1RjaUZNb1dGOTliNmRfb25ueTRuU3J2U25JV2NDYVF4ZnZiTTNDcm9qZw?oc=5",
+    "published": "Mon, 28 Dec 2026 12:30:16 GMT"
+   },
+   {
+    "title": "Gold faces a dismal close to 2026 as hawkish Fed outlook and strong US Dollar weigh on prices",
+    "source": "www.tmgm.com",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYS1nNTFZUVVqODBRbnU0YXhhTUstRDl1eEkya1VlZ1JnOHV2b0xNdjhISEdNZVdyXzlGb2RxeHh3RWg3c1ZXOWRiYUc5R1MxODkzSVNTdkZKdFloZUlPamI3b0tiLU1LbFRnemtza0IwcG1sbTJfWjFzYTlhZGlUV1ZBOWtMN243ZEJBc1BHcEdiYVlDTDV2czdwdVFpNjFrZndHdFM2ekhGVEJGRFNUNnl5dklEWHg1RzZnZnlPenVoVi14UFdjTlpVQVRCVHRvN0xUdWpCM2NSbjV0LW5j?oc=5",
+    "published": "Mon, 28 Dec 2026 16:28:08 GMT"
+   },
+   {
+    "title": "Brent Crude Crowned With 105% Annual Surge, Silver Plunges 42% at the Bottom, 2027 Allocation Shifts Toward \"Rebalancing\"",
+    "source": "BigGo Finance",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zMzFZMHlsYlR6a2s1TmhzcEN3SmJCeWZsaUNTZlF4X3JxQXdDU05sVHV5UGNnZHJjazNPZjI1R2g0elozeTl3VkFtMWs2UjBoS0pXQWpiQzlxeXFvbTRBbzAweWpoZTFqdFdpYnNzYkZHdGpqWXc?oc=5",
+    "published": "Mon, 28 Dec 2026 13:05:00 GMT"
+   },
+   {
+    "title": "FCR Crypto Had a $2.45 Million Valuation but Only $1,905 in SOL Reserves",
+    "source": "Coinpaper",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUTg2MS1WTEtUTTVYUDdKb1dxSVNNQ0lHRW1keGJqa0c0UFJnRkxjc2xVdXVJMVBJbXFSNnNNb3VHNmFPSW1EdElucHc5a01CSm5DVi1sU3VJd005d3RINDlPQllfWVBHZm1VcDlIS1RiZjFTZ01SR2djbkYyUmJ1bVBKdUh4OUtDbnJRMFFhUk50Sl8wTGZPMVprMEFYY3c?oc=5",
+    "published": "Sat, 26 Dec 2026 23:14:09 GMT"
+   },
+   {
+    "title": "Gold heads for a dismal end to 2026 amid hawkish Fed outlook, strong US Dollar",
+    "source": "www.tmgm.com",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTlpIUGhmX19FTzBkVGNLV0VJdVQ2UG1wUnZWMmNQT1c4T3BwUzVzRVV1QlRxMHpQS3gzN0JTclRFX0xiZWEyTnZicGdXWmVKRmJsdGpCdENjd3F5LVdUaXFqRm1GRXc3LXRYM1pEN0lZUFhiQ0NDOGlTcGxheHc3WFJSU2lNOXJ0V3lybGdPUmJjc05zMFNxeE9ZV0xFUTR2UWVnUWdTR3pDc1U0S1dkbzNsSThwRUVsZU9DSXdHc1VxWGRMNElZY3cwRFNBcFUzNnczcjViUEI5QUk?oc=5",
+    "published": "Mon, 28 Dec 2026 11:21:35 GMT"
+   },
+   {
+    "title": "US Dollar Index Price Forecast: Breakout Takes Shape Near 106.50",
+    "source": "www.tmgm.com",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNS0FjVzE5SDljSlYyTEtndERNSjItQ0oxdEUtbk9zX2ZEbWN1SGJDbVJkWkdtZEhGYnp6VFlFUkdzbnhEZWU1VXp2S2xyZHQtZ2FNa3BXQUdPMjl1VlBzU0V2M2pQeUdSNjJKajFtOEd0T1dtN3c3ZDZaTkJxQXBzY3hQdFVKSDdMTmtGcUVDbTRfR3FFcmxNa2g3aWhDcDdXZEtvc2YyX1k4MmwxdE5PRFB3aHh5OF9pS2stRDBCYzJoZlA1dHpjdg?oc=5",
+    "published": "Mon, 28 Dec 2026 09:13:06 GMT"
+   },
+   {
+    "title": "Canadian Dollar weakens amid fresh geopolitical tensions, hawkish Fed outlook",
+    "source": "www.tmgm.com",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNaF8wLV9HVHhGcnUtNnVZaDdfYTk0N3FjQ0s0STBxV1ZHSWZrTDBFeTdGY0xxbVZqczhCbDhZOUlDXzc0MFhvd3daNWR4UlRkd2Z4YjJwY0tjWDB1ZVNqZXVnUGVJNFhicWN3dlFrd05zVTU0YzQ1bVpEeXBvUzNPNm5vR0IyOFFnRzBEdHVUdFJsZmJqaFhSZkYzWnpkRFF0eTlVRkx6dVBGR2ZzWWNER2lzMl95ekg3VzBsNGEzaEFqUE5CMWJkdmI0ZHRUa3pPRk1Vd0JfVFZmVF80cGc?oc=5",
+    "published": "Mon, 28 Dec 2026 12:53:57 GMT"
+   },
+   {
+    "title": "Swiss Franc gains against US Dollar withstand Fed-SNB rate gap",
+    "source": "www.tmgm.com",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQVVsMXNxRkFlajhvOGlkVzZMTWRtNUw3Q2JPblUxV1FRX3V6WHlqU3d1TE9vQVNvNnp0RFVLaXB2QzN0X1JfY0xORnB1ZHlWZU44dDhKVHpfUUcwWXp0X2xyRUtiRjkzUzJuS1JNOE41NFloRnREOXdBeDRnaHItcWtiWUU0RWl4XzJyRXNqdno0Qm5Ob0lpSENCWG5tQ2NHSXNUNnhjZFlqTGNyek9XYkJiOWJDLVRRTGhNaEhoLUV1SnpvUlBaRmRfLXk0Y2Fa?oc=5",
+    "published": "Mon, 28 Dec 2026 08:59:04 GMT"
+   },
+   {
+    "title": "비트코인 채굴 난이도…2009년 출범 이후 첫 연간 하락 전망",
+    "source": "CoinDesk",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONUNNUTNEMkNMRVkwYU9HUlFYOVdEV084QUR3dFNJN29ZeUNoT05UdWI2QTJseWxlZW1fRERqcVdlVzQtOUQza3BKVE1fTm1PMnNkYXQteGxFcEdybnpyMWQ2TWFGY0JxMjRBWlVsWDZKS3dWSVJrelhZX1JLVHNvX1VqTlZUeTVrdXVUY2x3YkUxU0NJUGl2Z05yaExXSkladVMtZVBGNVg4NUxvN2NyajM0WkdSdjBNUnAybTQtdHpnNENRQ1F3Mw?oc=5",
+    "published": "Mon, 28 Dec 2026 05:44:03 GMT"
+   },
+   {
+    "title": "모건스탠리, 비트코인 상승 전망…2022년 폭락 예측한 업체는 반대",
+    "source": "BeInCrypto",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9sVmtuRlBlOXlIVHQzclRvVnhTOS1yLXlXcmt4dUtpZE43S2hfMHVlMFR2UmNHZkZucXhKNkwyV2xxTFQ3bENDR2dBcVRLVlRtNUJUczUzY1JmczViVTFIejk5Vk1iVHpyOU1uQmVvb0ZfaXZjY256SEJB?oc=5",
+    "published": "Mon, 28 Dec 2026 08:02:57 GMT"
+   },
+   {
+    "title": "스트라이브 CEO “비트코인, 역사적 매수 기회”…2027년 회복 전망",
+    "source": "디지털투데이",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40LWFCSGx1MmtZSFpqZXBXNGYxbHN0cEVEeHVpR05XUFBzQWN3ajBTQ0RCallGb2JqN0dmZC1uX21HeUpKbnFISlZ2bXBtUFZTVmFXMmFyLWpOU3NZbW5UbXNZNFV4QWI4bVRGWmJiM3k1YUU?oc=5",
+    "published": "Mon, 28 Dec 2026 21:05:00 GMT"
+   },
+   {
+    "title": "비트코인 내년 8만달러 전망…양자 위협·긴축 변수",
+    "source": "블록미디어",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZbTFnazAzYXFYclJjQjNNSWt5TjJ4aUE2ajBsOFVHU18wLXhVOWhxWVhMM2tIT3lwVFZqVnJGdEhUdlRzN2VoSW54Qi1kb2dWOGExc09RN0c?oc=5",
+    "published": "Mon, 28 Dec 2026 16:51:37 GMT"
+   },
+   {
+    "title": "AI 위협에 비트코인 창시자 선택은?…\"옮기거나 현금화 가능성\"",
+    "source": "연합뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZbVVRaThZbVFfUUZKcXVoNk5pU0dBS29BYW9UT2k5QzNnZTFRTFc0R1hLYTIxSVdpYjZUR2h4ZmoyV1lYMVhXOFNjX0dib3d5aUhVN0lIMXdMSTTSAWBBVV95cUxOX3VCLVQ0Y0VrWFRGTEFEWlFjaVk1U0JraWNxczY3R0dTalhxWFlvUnlBZ2p4LUgtcEZGdXZXdzhNYjQ3RmFMX2IzdlNUbXFJUWxkeUQ2RnlhdlVVNS13Vkg?oc=5",
+    "published": "Sat, 26 Dec 2026 19:24:50 GMT"
+   },
+   {
+    "title": "비트코인, 2027년 8만 달러 회복할까? 양자컴퓨팅 위협이 최대 변수",
+    "source": "코인리더스",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9BcnctcTVCSklFYkpFSzNtSGtUSU9NWExWS2tjX2d1NDRmZElTVEU2YjdaQ2pCanFua3FPMERxMDhJUUlwR1hLdUxn?oc=5",
+    "published": "Mon, 28 Dec 2026 23:04:00 GMT"
+   },
+   {
+    "title": "금, 2013년 이후 최악의 연간 성적 눈앞…비트코인도 2년 연속 하락 위기",
+    "source": "블루밍비트",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9CYjFucWY4NTh4cXFoYzdEdWVvWnVpcm83SG84WWdmVno2end6Q3o4YUV2Z24ySHdHT1JfZFRJZmZDV2tyM2FoQ2ZPTUJTaXVB?oc=5",
+    "published": "Mon, 28 Dec 2026 19:35:55 GMT"
+   },
+   {
+    "title": "비트코인 연말 반등은 안도 랠리…변동성은 수 분기 높게 유지될 전망",
+    "source": "토큰포스트",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhaTZrQzdBaU53dVZxSnMwQjBLel9Pak5IdDFMUV9TSlpuU0ZsdzNBZDhhRnllWWZhdXlxNE9Fc2lDcy1Td0RyMENZVjZCRFkxV1Z1SDRHdzRPS2YwLWxxTdIBZkFVX3lxTE1Md3hDZ1g1YmVYWmpQejA1ZUdlcGt0dDRDMkZaZ1gta0JYSE40dUxQSTUzMHlBV1FQSHdIUkN2bW5QbGhjNlhWZlhNdTJsWjI4R1JTZW4zNTJMVDAxY0JYMkw0c1VnUQ?oc=5",
+    "published": "Mon, 28 Dec 2026 21:59:01 GMT"
+   },
+   {
+    "title": "디지털엑스 \"내년 비트코인, 금리와 AI가 핵심 변수\"",
+    "source": "라이센스뉴스",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QZnF1cmhTUFo3TmpxTkxNZWF5UVJ5N2hHRU4zZXF6UERkRGFZdTlWVERYd2IxZUQ2NWJZNk52UWpvQnNxOXZBWUFtM0xFQmxSRVdQaFVoVWtYNUZYYW4yTkRUUmdDR2Jnczhn?oc=5",
+    "published": "Mon, 28 Dec 2026 08:06:55 GMT"
+   },
+   {
+    "title": "[코인 시황] 美 대중 반도체 규제에 쿠바 공습까지…비트코인 4만8000달러대로 급락",
+    "source": "뉴스핌",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfWm1pNUEyd0lsRXh1UnFFWVRHQ1lONDU1VDgwbjBFcE04TUZiN1RjZU43VFJ3a3RjdnZNMzBwbFg4YkNhU3hzN3RmSFNYVW1ySDJTSEpnS3J3OHZj?oc=5",
+    "published": "Mon, 28 Dec 2026 12:21:00 GMT"
+   },
+   {
+    "title": "고금리에 흔들린 비트코인…내년 ‘금리·AI’가 향방 가른다",
+    "source": "메트로신문",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56bzdaYmpCbzJRc1l5VmoyaWV2Q1FWY2hKQUMzcTRCV0ZiVmJpNllyTUh1X0lnd3htNVk0M3pfX3pCTERfT0pwM2hUcHpZWXhOeG5JRkE3elZ5ZWlKZ0ZiRA?oc=5",
+    "published": "Mon, 28 Dec 2026 07:03:50 GMT"
+   },
+   {
+    "title": "디지털엑스 \"내년 비트코인 우위 지속…금리·AI 핵심 변수\"",
+    "source": "연합뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kOUYwdzVDdnlWM1Y0MkFJWmhVYnhuUDJ2bHctWVJxR0tjNG5XM0NvNGZwb012Q1Q2d1p0QjFfNDNUelhMRUpFeHBta05Cc1c2SnJPS1lXWlh6NDjSAWBBVV95cUxNMnZpdl9EbjQycTBJejFpQkZ4eW5ETzZyRmpZbnQwQ2VEVGxJUjF0Vk90Ry03RXBmS2RmUFdOemF4c1g4NGk3QnN3Rm1YRDJwWEsxblY0NDhjcUVzZDhNSVo?oc=5",
+    "published": "Mon, 28 Dec 2026 01:45:16 GMT"
+   },
+   {
+    "title": "[2026 결산] 비트코인 15만~25만달러 전망 줄줄이 빗나가⋯주요 리서치 성적표는",
+    "source": "블록미디어",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBVZlFUZ2RfUW1tZENncF9TTy1nWXJLeDk5dUo5bEZUNzRtallBcXExVEZxcEdJUEtmekZKX0N6WnhHUzZJTl94V0N5c3pyczRqSUxuMDdDYnY?oc=5",
+    "published": "Mon, 28 Dec 2026 06:00:01 GMT"
+   },
+   {
+    "title": "비트코인, 내년 말 8만달러 회복 전망",
+    "source": "토큰포스트",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94UHBMWllscUFkYnNNWTVzWDJldlVvNEEwQzVrZGZYM2tES2JpazdJX2s2cFJud1F4dFQxalRScG1tbl9ZMUFhVDdwMVBMZ041R3M3MkFrT29OMVRsbldMSNIBZkFVX3lxTE9yRm9SLWlhend4WThUdU1QTEhtbE9kZ05Bamkxb0VVTXZQM1BabUdTempjd0RDVFl6R0JRZGZQMlpfOXluUURnaHhOQUUyakJCVnZ2aExGRmNaWjNmejVCVVF5SkFOdw?oc=5",
+    "published": "Mon, 28 Dec 2026 17:36:20 GMT"
+   }
+  ]
+ }
+}
