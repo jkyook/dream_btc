@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-31",
+  "headline": "$49.8k, 매파 의사록에도 반등해 실현가 회복",
+  "summary": "비트코인은 $49.8k로 실현가($49.3k)를 다시 넘었지만 200주선($68.9k)의 0.72배, 고점 대비 −60%다(반감기 후 32개월). 12월 의사록은 추가 인상을 예고했고 10년물 5.06%·DXY 107이 누른다. ETF는 12/29 −$0.13억으로 유입이 끊겼다. 12개월은 바닥 다지기, 3년은 2028 반감기 전후 회복이 기본이다.",
+  "regime": "약세장 후반 바닥 다지기 — $41k~51k 박스권 상단 재접근",
+  "industry_score": -0.5,
+  "indicators": [
+    {"name": "현물 ETF 순유입", "value": "12/29 −$0.13억, 직전 3일 +$4.49억", "trend": "flat", "note": "3거래일 유입이 끊겼다(IBIT −$0.14억). 12월 누계는 여전히 큰 순유출이고 연간으로도 첫 순유출 해가 될 전망이다. 12/30 수치는 확인하지 못했다", "source": "KuCoin(SoSoValue 인용)", "url": "https://www.kucoin.com/news/flash/bitcoin-spot-etfs-see-12-7m-net-outflow-on-dec-29-blackrock-s-ibit-leads-with-14-1m-exit"},
+    {"name": "정책금리·유동성", "value": "4.00~4.25%, 거의 전원 추가 인상 전망", "trend": "down", "note": "10월 근원 PCE 3.3%이고 위원 다수가 물가 진전이 멈췄다고 봤다. 시장은 1월 25bp 인상을 가장 유력하게 본다. 지준 관리용 국채 $100억 매입 계획은 작은 완충이다", "source": "FOMC 12월 의사록", "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"},
+    {"name": "달러·장기금리", "value": "DXY 약 107.0, 10년물 5.06%(12/30)", "trend": "up", "note": "1개월 새 달러가 약 2.5% 올랐고 실질금리는 2.89%다. 현금흐름 없는 자산에 가장 큰 역풍이다", "source": "모델 계산(야후·FRED)", "url": "https://finance.yahoo.com/quote/DX-Y.NYB/"},
+    {"name": "현물 수요(온체인)", "value": "주간 현물 CVD −$0.50억→+$0.69억", "trend": "up", "note": "눌림목에서 현물 매수가 돌아왔지만 네트워크 활동은 최저 수준이다. 12월 초 장기보유자의 대량 거래소 입금 뒤라 수요가 이어지는지 확인해야 한다", "source": "Glassnode Market Pulse W53", "url": "https://research.glassnode.com/btc-market-pulse-week-53-2026/"},
+    {"name": "채굴자 매도·해시프라이스", "value": "해시프라이스 약 $25, 12/27 난이도 −5.9%", "trend": "down", "note": "2026년은 첫 연간 난이도 감소가 유력하다. 채산성이 나빠 채굴사 매도와 AI 전환이 이어진다", "source": "The Block", "url": "https://theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880"},
+    {"name": "기업 보유(트레저리)", "value": "Strategy 85.5만 BTC, 주간 매수 0", "trend": "flat", "note": "12/21~27 증자 $3.0억 중 $2.43억을 우선주(STRC) 재매입에 썼다. 평균 매입가 $75,340으로 평가손이며 최대 매수자가 쉬고 있다", "source": "SEC 8-K", "url": "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526509243/mstr-20261228.htm"},
+    {"name": "나스닥 상관(1년)", "value": "0.29 (금 상관 0.19)", "trend": "flat", "note": "장기 상관은 낮은 편이다. 12/30에는 의사록 뒤에도 비트코인이 반등했지만 하루 움직임이라 주식과의 분리로 보긴 이르다", "source": "모델 계산(야후)", "url": "https://finance.yahoo.com/quote/BTC-USD/"}
+  ],
+  "drivers_bull": [
+    "매파 재료 선반영: 의사록이 추가 인상을 예고했는데도 $49.8k 부근까지 올랐다. 1월 인상은 시장에 대부분 반영돼 있다",
+    "가치 지표 바닥권: MVRV 0.97(12/29, 실현가 $49.3k), Puell 0.60이다. 2018년 이후 MVRV<1 뒤 12개월 상승은 11/11개월이었다. 단 독립 바닥 표본은 2018·2022 두 번뿐이다",
+    "현물 매수 복귀: 글래스노드 기준 주간 현물 CVD가 순매수로 돌아섰고 ETF 유출이 크게 줄었다",
+    "양자 대응 일정: 개발자들이 2027년 1월 말 양자 내성 서명 초안 공개를 목표로 한다. 아직 활성화된 것은 없다"
+  ],
+  "drivers_bear": [
+    "긴축 지속: 의사록에서 거의 모든 위원이 추가 인상이 적절할 것으로 봤고 물가 위험은 상방이다. 10년물 5.06%, DXY 약 107, 실질금리 2.89%다",
+    "ETF·기업 수요 약화: 12/29 ETF는 −$0.13억으로 돌아섰고 Strategy는 주간 매수가 없었다. 스테이블코인 시총은 90일 −7.8%다",
+    "상단 매물: $50k~51k에서 반복해서 막혔고, 선물 미결제약정(글래스노드 주간 53.9만 BTC)이 2025년 10월 이후 최대라 레버리지 되돌림 위험이 있다",
+    "공급 부담: Mt. Gox 관련 지갑이 12/28 약 34,358 BTC를 새 주소로 옮겼다. 매도는 확인되지 않았다",
+    "낙폭의 여지: 고점 대비 −60%는 과거 약세장 바닥(−75~−85%, 약 $19k~31k)에 못 미친다"
+  ],
+  "watch": [
+    "12/30~31 현물 ETF 흐름과 2026년 연간 순유출 확정 규모",
+    "1/8 미국 고용보고서, 1/9 채굴 난이도 조정(+7.6% 추정)",
+    "2027-01-26~27 FOMC(인상 여부·폭)",
+    "1월 말 양자 내성 서명 제안 초안 공개 여부",
+    "주봉 $51k 돌파 안착 또는 $45k 이탈"
+  ],
+  "scores": {
+    "BTC": {"name_ko": "비트코인", "news": -0.5, "comment": "매파 의사록을 넘기고 실현가를 되찾은 것은 긍정적이지만, 연말 얇은 호가에서의 하루 반등이고 $51k 저항 아래다. 상향 조건(주봉 $51k 안착)과 하향 조건($45k 주봉 이탈)이 모두 충족되지 않아 시나리오 확률과 가격은 어제와 같다.", "scenarios": {
+      "bull": {"p": 0.2, "p12": 82000, "p36": 155000, "why": "2027년 상반기 물가 정점과 긴축 중단, ETF 재유입, 양자 내성 업그레이드 합의로 200주선($68.9k) 회복, 2028 반감기 전후 신고가"},
+      "base": {"p": 0.5, "p12": 48000, "p36": 75000, "why": "긴축 정점 확인까지 $35~60k 박스권(저점 재시험 포함), 실현가 안착 뒤 완만한 반등"},
+      "bear": {"p": 0.3, "p12": 25000, "p36": 30000, "why": "연준 연쇄 인상과 주식 약세장에 트레저리 기업·채굴사 매도가 겹쳐 과거 약세장 낙폭(−80%) 재현"}
+    }}
+  },
+  "experts": {"summary": "CNBC의 2027년 전망 모음(12/30)은 $25k~150k로 갈린다. 메이플 파이낸스는 고점 $150k·연말 $120k, 스탠다드차타드 $100k, 넥소 $70k~95k, 코인셰어즈 $60k~90k, 서식스대 캐럴 알렉산더 교수는 $25k~75k다. 앞서 BofA $65k, TD코웬 $104k, 씨티 12개월 $72.6k가 나왔고 12월 들어 눈높이는 낮아졌다. 우리 12개월 기본값 $48k는 추가 인상과 저점 재시험 가능성을 더 무겁게 봐 다수 전망보다 낮다."},
+  "news": [
+    {"date": "2026-12-30", "company": "INDUSTRY", "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026", "source": "Federal Reserve", "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm", "summary": "거의 모든 위원이 추가 인상이 적절할 것으로 봤고 물가 위험은 상방이라고 평가했다. 긴축 지속은 비트코인에 역풍이다.", "impact": -1},
+    {"date": "2026-12-30", "company": "BTC", "title": "Bitcoin Price Prediction: BTC Nears $50,000 Despite Hawkish Fed Minutes", "source": "FX Leaders", "url": "https://www.fxleaders.com/news/2026/12/30/bitcoin-price-prediction-fed-minutes-etf-outflows/", "summary": "아시아 시간 12/31에 약 $49.8k로 24시간 3.5% 올랐다. 인상이 이미 예상돼 매도 재료가 새롭지 않았다는 해석이다.", "impact": 0.5},
+    {"date": "2026-12-29", "company": "BTC", "title": "Bitcoin Spot ETFs See $12.7M Net Outflow on Dec 29, BlackRock's IBIT Leads with $14.1M Exit", "source": "KuCoin", "url": "https://www.kucoin.com/news/flash/bitcoin-spot-etfs-see-12-7m-net-outflow-on-dec-29-blackrock-s-ibit-leads-with-14-1m-exit", "summary": "3거래일 유입 뒤 소폭 유출로 돌아섰다. 기관 수요의 추세 회복은 아직 확인되지 않는다.", "impact": -0.5},
+    {"date": "2026-12-30", "company": "BTC", "title": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000", "source": "CNBC", "url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html", "summary": "2027년 전망이 $25k~150k로 크게 갈린다. 금리, AI 주식과의 자금 경쟁, 보안 우려가 눈높이를 낮췄다.", "impact": 0},
+    {"date": "2026-12-28", "company": "BTC", "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/crypto/articles/mt-gox-wallets-move-1-165801902.html", "summary": "약 34,358 BTC가 표시 없는 새 주소로 이동했다. 매도 여부는 확인되지 않았지만 공급 우려를 키운다.", "impact": -0.5},
+    {"date": "2026-12-28", "company": "BTC", "title": "Strategy Inc Form 8-K (December 28, 2026)", "source": "SEC", "url": "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526509243/mstr-20261228.htm", "summary": "12/21~27 비트코인 매수·매도 없이 STRC를 $2.43억어치 재매입했다. 최대 기업 수요가 멈췄다.", "impact": -0.5},
+    {"date": "2026-12-28", "company": "BTC", "title": "BTC Market Pulse: Week 53", "source": "Glassnode", "url": "https://research.glassnode.com/btc-market-pulse-week-53-2026/", "summary": "현물 매수가 반등을 이끌고 ETF 유출은 멈췄지만 네트워크 활동은 최저 수준이다.", "impact": 0},
+    {"date": "2026-12-29", "company": "BTC", "title": "The Week On-chain Week 52, 2026: Range High", "source": "Glassnode", "url": "https://research.glassnode.com/the-week-onchain-week-52-2026/", "summary": "$41k~51k 박스 상단에서 매도 호가에 막혔다. $51k 위 종가 안착이 긍정 신호라고 봤다.", "impact": 0},
+    {"date": "2026-12-28", "company": "BTC", "title": "Dollar gains and stocks falter as US strike on Cuba rattles investor sentiment", "source": "The National", "url": "https://www.thenationalnews.com/business/markets/2026/12/28/dollar-gains-and-stocks-falter-as-us-strike-on-cuba-rattles-investor-sentiment/", "summary": "쿠바 공습으로 비트코인이 장중 $47.9k까지 밀리고 달러가 올랐다. 위험회피 때 안전자산으로 움직이지 않았다.", "impact": -0.5},
+    {"date": "2026-12-27", "company": "INDUSTRY", "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever", "source": "The Block", "url": "https://theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880", "summary": "채산성 악화로 채굴기가 꺼지고 채굴사 매도가 이어진다. 난이도 하락은 남은 채굴자에겐 완충이다.", "impact": -0.5},
+    {"date": "2026-12-08", "company": "INDUSTRY", "title": "SEC Proposes Framework for Broker-Dealers to Custody and Trade Securities, Tokenized Securities", "source": "Sidley", "url": "https://www.sidley.com/en/insights/newsupdates/2026/12/sec-proposes-framework-for-broker-dealers-to-custody-and-trade-securities-tokenized-securities", "summary": "증권사가 암호자산을 함께 보관할 수 있게 하는 SEC 규칙안이다. 아직 제안 단계지만 기관 접근성에는 긍정적이다.", "impact": 0.5},
+    {"date": "2026-12-22", "company": "BTC", "title": "CoinShares Bi-Weekly Digest, 22nd December 2026", "source": "CoinShares", "url": "https://coinshares.com/insights/research-data/digital-asset-bi-weekly-digest-22-12-2026/", "summary": "과매도와 MVRV가 과거 저점 수준이며 양자 대응 합의가 진전되면 부담이 줄 것으로 봤다.", "impact": 0.5},
+    {"date": "2026-12-26", "company": "BTC", "title": "Bitcoin 2027 Outlook: AI Security Narrative Set to Weigh Throughout Q1?", "source": "StoneX(Investing.com)", "url": "https://www.investing.com/analysis/bitcoin-2027-outlook-ai-security-narrative-set-to-weigh-throughout-q1-200694124", "summary": "ETF 매수 정지와 양자 전환 계획 부재로 당분간 하방이 쉽다고 봤다. 지지 $39k, 강세 전환 기준 $53k다.", "impact": -0.5},
+    {"date": "2026-12-26", "company": "INDUSTRY", "title": "Bitcoin's 'Santa rally' reputation is mostly a myth, an 11-year review finds", "source": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds", "summary": "Kaiko 기준 호가 깊이가 약 29% 줄었다. 연말에는 작은 주문에도 가격이 크게 움직일 수 있다.", "impact": -0.5},
+    {"date": "2026-12-25", "company": "BTC", "title": "Coinbase exploited for more than $80 million through deposit-processing bug", "source": "CoinDesk", "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million", "summary": "회사 자금이 빠진 사고로 고객 자산 피해는 없다고 밝혔다. 신뢰에는 부정적이다.", "impact": -0.5},
+    {"date": "2026-12-25", "company": "INDUSTRY", "title": "Crypto DATs in 2026: A year of reckoning and changing business models", "source": "The Block", "url": "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765", "summary": "비트코인 보유 기업들이 매수에서 부채 관리·매도로 돌아서는 사례가 늘었다.", "impact": -0.5},
+    {"date": "2026-12-23", "company": "BTC", "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand", "source": "CNBC", "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html", "summary": "금리 인상과 양자 우려가 4년 주기 회복을 시험하고 있다.", "impact": -0.5},
+    {"date": "2026-12-23", "company": "INDUSTRY", "title": "China drafts rule extending its crypto mining ban to rig production and mining pools", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/crypto/articles/china-drafts-rule-extending-crypto-122317418.html", "summary": "채굴기 생산과 풀까지 금지하는 초안이다. 장비 공급망 위험이다.", "impact": -0.5},
+    {"date": "2026-12-21", "company": "BTC", "title": "Bank of America Forecasts a Long Road to Bitcoin Recovery", "source": "Longbridge", "url": "https://longbridge.com/en/news/309408829", "summary": "2027년 말 전망을 $65k로 낮췄다. 긴축과 양자 우려를 이유로 들었다.", "impact": -0.5}
+  ]
+}
